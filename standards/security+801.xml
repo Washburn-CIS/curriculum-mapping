@@ -1,0 +1,46 @@
+<curriculumStandard
+        xmlns="https://csmp.missouriwestern.edu"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://csmp.missouriwestern.edu/xml/curriculum/standard.xsd">
+  <name>CompTIA Security+ SY0-801 Exam Objectives</name>
+  <body>CompTIA</body>
+  <version>801</version>
+  <documentUrl>https://www.comptia.org/certifications/security</documentUrl>
+  <knowledgeArea name="General Security Concepts"  id="1">
+      <topic>Explain security concepts and controls.</topic>
+      <topic>Given a scenario, demonstrate the impact of change management processes on security.</topic>
+      <topic>Explain the importance of using appropriate cryptographic solutions.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Threats, Vulnerabilities, and Attacks"  id="2">
+      <topic>Explain characteristics of threats and vulnerabilities.</topic>
+      <topic>Describe common threat actors and motivations.</topic>
+      <topic>Describe threat vectors and sources.</topic>
+      <topic>Explain types of vulnerabilities and attack surfaces.</topic>
+      <topic>Given a scenario, analyze indicators of malicious activity.</topic>
+      <topic>Summarize threats and vulnerabilities associated with artificial intelligence (AI) usage.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Security Architecture"  id="3">
+      <topic>Compare and contrast security implications of different architecture models.</topic>
+      <topic>Given a scenario, manage the security architecture to best protect the infrastructure.</topic>
+      <topic>Summarize concepts and strategies used to protect data.</topic>
+      <topic>Explain the importance of resilience and recovery in security architecture.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Security Operations"  id="4">
+      <topic>Given a scenario, apply mitigating controls, techniques, and solutions to secure the environment.</topic>
+      <topic>Explain the security implications of proper hardware, software, and data asset management.</topic>
+      <topic>Given a scenario, perform tasks associated with vulnerability management.</topic>
+      <topic>Explain security alerting and monitoring concepts and tools.</topic>
+      <topic>Given a scenario, apply concepts related to identity and access management.</topic>
+      <topic>Given a scenario, apply automation and orchestration solutions to secure operations.</topic>
+      <topic>Summarize concepts associated with incident response activities.</topic>
+      <topic>Given a scenario, use data, artifacts and sources to support a security investigation.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Security Program Management and Oversight"  id="5">
+      <topic>Explain the importance of governance, risk, and compliance artifacts.</topic>
+      <topic>Explain the impact of risk management processes on the security of the organization.</topic>
+      <topic>Explain the assessment and management processes associated with third-party risk.</topic>
+      <topic>Summarize elements of effective security compliance.</topic>
+      <topic>Explain concepts associated with audit and assessment activities.</topic>
+      <topic>Given a scenario, apply security awareness concepts to improve organizational security.</topic>
+  </knowledgeArea>
+</curriculumStandard>

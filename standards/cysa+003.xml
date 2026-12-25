@@ -1,0 +1,32 @@
+<curriculumStandard
+        xmlns="https://csmp.missouriwestern.edu"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://csmp.missouriwestern.edu/xml/curriculum/standard.xsd">
+  <name>CompTIA CySA+ CS0-003 Exam Objectives</name>
+  <body>CompTIA</body>
+  <version>003</version>
+  <documentUrl>https://www.comptia.org/certifications/cybersecurity-analyst</documentUrl>
+  <knowledgeArea name="Security Operations"  id="1">
+      <topic>Explain the importance of system and network architecture concepts in security operations.</topic>
+      <topic>Given a scenario, analyze indicators of potentially malicious activity.</topic>
+      <topic>Given a scenario, use appropriate tools or techniques to determine malicious activity.</topic>
+      <topic>Compare and contrast threat-intelligence and threat-hunting concepts.</topic>
+      <topic>Explain the importance of efficiency and process improvement in security operations.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Vulnerability Management"  id="2">
+      <topic>Given a scenario, implement vulnerability scanning methods and concepts.</topic>
+      <topic>Given a scenario, analyze output from vulnerability assessment tools.</topic>
+      <topic>Given a scenario, analyze data to prioritize vulnerabilities.</topic>
+      <topic>Given a scenario, recommend controls to mitigate attacks and software vulnerabilities.</topic>
+      <topic>Explain concepts related to vulnerability response, handling, and management.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Incident Response and Management"  id="3">
+      <topic>Explain concepts related to attack methodology frameworks.</topic>
+      <topic>Given a scenario, perform incident response activities.</topic>
+      <topic>Explain the preparation and post-incident activity phases of the incident management life cycle.</topic>
+  </knowledgeArea>
+  <knowledgeArea name="Reporting and Communication"  id="4">
+      <topic>Explain the importance of vulnerability management reporting and communication.</topic>
+      <topic>Explain the importance of incident response reporting and communication.</topic>
+  </knowledgeArea>
+</curriculumStandard>
