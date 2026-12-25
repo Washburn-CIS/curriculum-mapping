@@ -29,7 +29,17 @@ from xml.sax.saxutils import escape, quoteattr
 
 import pymupdf
 
-BULLETS = "•o\uf0a7♦\uf0d8▪◦-"  # keep "-" last: used inside regex character classes
+# Bullet glyphs seen so far. "−" is U+2212; "գ" and "ը" are substituted-font glyphs (PT0-003);
+# any private-use character (U+E000-U+F8FF, e.g. Wingdings) is treated as a bullet too.
+# Keep "-" last: BULLET_CLASS is used inside regex character classes.
+BULLETS = "•o♦▪◦°−գը-"
+BULLET_CLASS = BULLETS[:-1] + "\ue000-\uf8ff-"
+
+
+def is_bullet(c):
+    return c in BULLETS or 0xE000 <= ord(c) <= 0xF8FF
+
+
 OBJ_RE = re.compile(r"^\s*(\d)\.(\d+)\s*(.*)$")
 
 
@@ -52,7 +62,7 @@ def titles(pdf):
             j = i + 1
             while (not text or not text.endswith(".")) and j < len(lines):
                 nxt = lines[j].strip()
-                if re.match(r"^[" + BULLETS + r"](\s|$)", nxt):
+                if re.match(r"^[" + BULLET_CLASS + r"](\s|$)", nxt):
                     break
                 if nxt:
                     text = (text + ("" if text.endswith("-") else " ") + nxt).strip()
@@ -68,13 +78,17 @@ def titles(pdf):
 
 def page_lines(page):
     out = []
-    for b in page.get_text("dict")["blocks"]:
+    for b in page.get_text("rawdict")["blocks"]:
         for l in b.get("lines", []):
-            text = "".join(s["text"] for s in l["spans"])
+            chars = [c for s in l["spans"] for c in s["chars"]]
+            text = "".join(c["c"] for c in chars)
             if not text.strip():
                 continue
+            # indent = where the text itself starts, after any bullet glyph and whitespace
+            tx = next((c["bbox"][0] for c in chars if not c["c"].isspace() and not is_bullet(c["c"])),
+                      l["bbox"][0])
             f = l["spans"][0]
-            out.append({"x": l["bbox"][0], "y": l["bbox"][1], "y1": l["bbox"][3], "size": f["size"],
+            out.append({"x": tx, "y": l["bbox"][1], "y1": l["bbox"][3], "size": f["size"],
                         "bold": "Bold" in f["font"], "text": text})
     return out
 
@@ -82,9 +96,9 @@ def page_lines(page):
 def split_marker(text):
     """Return (has_inline_marker, text without marker, is_marker_only)."""
     t = text.strip()
-    if t and all(c in BULLETS or c.isspace() for c in t) and len(t) <= 2:
+    if t and all(is_bullet(c) or c.isspace() for c in t) and len(t) <= 2:
         return False, "", True
-    m = re.match(r"^[" + BULLETS + r"][\s\t]+(.*)$", t)
+    m = re.match(r"^[" + BULLET_CLASS + r"]\s+(.*)$", t) or re.match(r"^−(\S.*)$", t)
     if m:
         return True, m.group(1).strip(), False
     return False, t, False
@@ -115,16 +129,26 @@ def collect(pdf):
             if only:
                 markers.append(l)
             else:
-                items.append(dict(l, text=text, inline=inline))
+                items.append(dict(l, text=text, inline=inline, raw=l["text"]))
         for it in items:
-            it["new"] = it["inline"] or any(abs(m["y"] - it["y"]) <= 3 and 0 < it["x"] - m["x"] <= 30 for m in markers)
+            near = [m for m in markers if abs(m["y"] - it["y"]) <= 3 and 0 < it["x"] - m["x"] <= 30]
+            it["new"] = it["inline"] or bool(near)
+            raw = (it["raw"] if it["inline"] else near[0]["text"] if near else "").strip()
+            it["glyph"] = raw[:1]
         pages.append({"heads": [(OBJ_RE.match(h["text"]).group(1), OBJ_RE.match(h["text"]).group(2), h["y"]) for h in heads],
                       "items": items})
     return pages
 
 
 def level_grid(pages):
-    xs = sorted({round(it["x"]) for p in pages for it in p["items"] if it["new"]})
+    """Map (indent, glyph) -> (column start, level).
+
+    Indents closer than 4pt are one group. Within a group, glyphs whose text
+    consistently starts at different positions (median more than 0.7pt apart)
+    are different levels: PT0-003 puts "•" text at 67.0pt and "−" text at 68.5pt.
+    """
+    news = [it for p in pages for it in p["items"] if it["new"]]
+    xs = sorted({round(it["x"]) for it in news})
     columns, cur = [], []
     for x in xs:
         if cur and x - cur[-1] > 60:
@@ -141,9 +165,21 @@ def level_grid(pages):
                 levels[-1].append(x)
             else:
                 levels.append([x])
-        for lv, group in enumerate(levels):
-            for x in group:
-                grid[x] = (col[0], lv)
+        lv = 0
+        for group in levels:
+            members = [it for it in news if round(it["x"]) in group]
+            medians = {}
+            for g in {it["glyph"] for it in members}:
+                vals = sorted(it["x"] for it in members if it["glyph"] == g)
+                medians[g] = vals[len(vals) // 2]
+            prev = None
+            for g in sorted(medians, key=medians.get):
+                if prev is not None and medians[g] - prev > 0.7:
+                    lv += 1
+                prev = medians[g]
+                for x in group:
+                    grid[(x, g)] = (col[0], lv)
+            lv += 1
     return grid
 
 
@@ -160,14 +196,14 @@ def build(pdf):
         for k, (obj, ytop) in enumerate(segments):
             ybot = segments[k + 1][1] if k + 1 < len(segments) else 1e9
             seg = [it for it in p["items"] if ytop < it["y"] < ybot]
-            seg.sort(key=lambda it: (grid.get(round(it["x"]), (round(it["x"]), 0))[0] if it["new"]
+            seg.sort(key=lambda it: (grid.get((round(it["x"]), it["glyph"]), (round(it["x"]), 0))[0] if it["new"]
                                      else nearest_col(grid, it["x"]), it["y"]))
             stack = []  # (level, node)
             for it in seg:
                 if obj is None:
                     continue
                 if it["new"]:
-                    lv = grid.get(round(it["x"]), (0, 0))[1]
+                    lv = grid.get((round(it["x"]), it["glyph"]), (0, 0))[1]
                     node = {"text": it["text"], "children": []}
                     while stack and stack[-1][0] >= lv:
                         stack.pop()

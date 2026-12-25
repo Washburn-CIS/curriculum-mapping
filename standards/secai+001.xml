@@ -1,0 +1,325 @@
+<curriculumStandard
+        xmlns="https://csmp.missouriwestern.edu"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://csmp.missouriwestern.edu/xml/curriculum/standard.xsd">
+  <name>CompTIA SecAI+ CY0-001 Exam Objectives</name>
+  <body>CompTIA</body>
+  <version>001</version>
+  <documentUrl>https://www.comptia.org/certifications/secai</documentUrl>
+  <knowledgeArea name="Basic AI Concepts Related to Cybersecurity"  id="1">
+      <topic>Compare and contrast various AI types and techniques used in cybersecurity.
+        <topic>Types of AI
+          <topic>Generative AI</topic>
+          <topic>Machine learning</topic>
+          <topic>Statistical learning</topic>
+          <topic>Transformers</topic>
+          <topic>Deep learning</topic>
+          <topic>Generative adversarial networks (GANs)</topic>
+          <topic>Natural language processing (NLP)
+            <topic>Large language models (LLMs)</topic>
+            <topic>Small language models (SLMs)</topic>
+          </topic>
+        </topic>
+        <topic>Model training techniques
+          <topic>Model validation</topic>
+          <topic>Supervised learning</topic>
+          <topic>Unsupervised learning</topic>
+          <topic>Reinforcement learning</topic>
+          <topic>Federated learning</topic>
+          <topic>Fine-tuning
+            <topic>Epoch</topic>
+            <topic>Pruning</topic>
+            <topic>Quantization</topic>
+          </topic>
+        </topic>
+        <topic>Prompt engineering
+          <topic>System prompts</topic>
+          <topic>User prompts</topic>
+          <topic>One-shot prompting</topic>
+          <topic>Multi-shot prompting</topic>
+          <topic>Zero-shot prompting</topic>
+          <topic>System roles</topic>
+          <topic>Templates</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of data security in relation to AI.
+        <topic>Data processing
+          <topic>Data cleansing</topic>
+          <topic>Data verification</topic>
+          <topic>Data lineage</topic>
+          <topic>Data integrity</topic>
+          <topic>Data provenance</topic>
+          <topic>Data augmentation</topic>
+          <topic>Data balancing</topic>
+        </topic>
+        <topic>Data types
+          <topic>Structured data</topic>
+          <topic>Semi-structured data</topic>
+          <topic>Unstructured data</topic>
+        </topic>
+        <topic>Watermarking</topic>
+        <topic>Retrieval-augmented generation (RAG)
+          <topic>Vector storage</topic>
+          <topic>Embeddings</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of security throughout the life cycle of AI.
+        <topic>Business use case
+          <topic>Alignment with corporate objectives</topic>
+        </topic>
+        <topic>Data collection
+          <topic>Trustworthiness</topic>
+          <topic>Authenticity</topic>
+        </topic>
+        <topic>Data preparation</topic>
+        <topic>Model development/selection</topic>
+        <topic>Model evaluation</topic>
+        <topic>Deployment</topic>
+        <topic>Validation</topic>
+        <topic>Monitoring and maintenance</topic>
+        <topic>Feedback and iteration</topic>
+        <topic>Human-centric AI design principles
+          <topic>Human-in-the-loop</topic>
+          <topic>Human oversight</topic>
+          <topic>Human validation</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="Securing AI Systems"  id="2">
+      <topic>Given a scenario, use AI threat-modeling resources.
+        <topic>Open Worldwide Application Security Project (OWASP) Top 10
+          <topic>LLM Top 10</topic>
+          <topic>Machine Learning (ML) Security Top 10</topic>
+        </topic>
+        <topic>Massachusetts Institute of Technology (MIT) AI Risk Repository</topic>
+        <topic>MITRE Adversarial Threat Landscape for Artificial-Intelligence Systems (ATLAS)</topic>
+        <topic>Common Vulnerabilities and Exposures (CVE) AI Working Group</topic>
+        <topic>Threat-modeling frameworks</topic>
+      </topic>
+      <topic>Given a set of requirements, implement security controls for AI systems.
+        <topic>Model controls
+          <topic>Model evaluation</topic>
+          <topic>Model guardrails
+            <topic>Prompt templates</topic>
+          </topic>
+        </topic>
+        <topic>Gateway controls
+          <topic>Prompt firewalls</topic>
+          <topic>Rate limits</topic>
+          <topic>Token limits</topic>
+          <topic>Input quotas
+            <topic>Data size</topic>
+            <topic>Quantity</topic>
+          </topic>
+          <topic>Modality limits</topic>
+          <topic>Endpoint access controls</topic>
+        </topic>
+        <topic>Guardrail testing and validation</topic>
+      </topic>
+      <topic>Given a scenario, implement appropriate access controls for AI systems.
+        <topic>Model access</topic>
+        <topic>Data access</topic>
+        <topic>Agent access</topic>
+        <topic>Network/application programming interface (API) access</topic>
+      </topic>
+      <topic>Given a scenario, implement data security controls for AI systems.
+        <topic>Encryption requirements
+          <topic>In transit</topic>
+          <topic>At rest</topic>
+          <topic>In use</topic>
+        </topic>
+        <topic>Data safety
+          <topic>Data anonymization</topic>
+          <topic>Data classification labels</topic>
+          <topic>Data redaction</topic>
+          <topic>Data masking</topic>
+          <topic>Data minimization</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, implement monitoring and auditing for AI systems.
+        <topic>Prompt monitoring
+          <topic>Query</topic>
+          <topic>Response</topic>
+        </topic>
+        <topic>Log monitoring</topic>
+        <topic>Log sanitization</topic>
+        <topic>Log protection</topic>
+        <topic>Response confidence level</topic>
+        <topic>Rate monitoring</topic>
+        <topic>AI cost monitoring
+          <topic>Prompts</topic>
+          <topic>Storage</topic>
+          <topic>Response</topic>
+          <topic>Processing</topic>
+        </topic>
+        <topic>Auditing for quality and compliance
+          <topic>Hallucinations</topic>
+          <topic>Accuracy</topic>
+          <topic>Bias and fairness</topic>
+          <topic>Access</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, analyze the evidence of an attack and suggest compensating controls for AI systems.
+        <topic>Attacks
+          <topic>Backdoor attacks</topic>
+          <topic>Trojan attacks</topic>
+          <topic>Prompt injection</topic>
+          <topic>Poisoning
+            <topic>Model poisoning</topic>
+            <topic>Data poisoning</topic>
+          </topic>
+          <topic>Jailbreaking</topic>
+          <topic>Input manipulation</topic>
+          <topic>Introducing biases</topic>
+          <topic>Circumventing AI guardrails</topic>
+          <topic>Manipulating application integrations</topic>
+          <topic>Model inversion</topic>
+          <topic>Model theft</topic>
+          <topic>AI supply chain attacks</topic>
+          <topic>Transfer learning attacks</topic>
+          <topic>Model skewing</topic>
+          <topic>Output integrity attacks</topic>
+          <topic>Membership inference</topic>
+          <topic>Insecure output handling</topic>
+          <topic>Model denial of service (DoS)</topic>
+          <topic>Sensitive information disclosure</topic>
+          <topic>Insecure plug-in design</topic>
+          <topic>Excessive agency</topic>
+          <topic>Overreliance</topic>
+        </topic>
+        <topic>Compensating controls
+          <topic>Prompt firewalls</topic>
+          <topic>Model guardrails</topic>
+          <topic>Access controls</topic>
+          <topic>Data integrity controls</topic>
+          <topic>Encryption</topic>
+          <topic>Prompt templates</topic>
+          <topic>Rate limiting</topic>
+          <topic>Least privilege</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="AI-assisted Security"  id="3">
+      <topic>Given a scenario, use AI-enabled tools to facilitate security tasks.
+        <topic>Tools/applications
+          <topic>Integrated development environment (IDE) plug-ins</topic>
+          <topic>Browser plug-ins</topic>
+          <topic>Command-line interface (CLI) plug-ins</topic>
+          <topic>Chatbots</topic>
+          <topic>Personal assistants</topic>
+          <topic>Model Context Protocol (MCP) server</topic>
+        </topic>
+        <topic>Use cases
+          <topic>Signature matching</topic>
+          <topic>Code quality and linting</topic>
+          <topic>Vulnerability analysis</topic>
+          <topic>Automated penetration testing</topic>
+          <topic>Anomaly detection</topic>
+          <topic>Pattern recognition</topic>
+          <topic>Incident management</topic>
+          <topic>Threat modeling</topic>
+          <topic>Fraud detection</topic>
+          <topic>Translation</topic>
+          <topic>Summarization</topic>
+        </topic>
+      </topic>
+      <topic>Explain how AI enables or enhances attack vectors.
+        <topic>AI-generated content (deepfake)
+          <topic>Impersonation</topic>
+          <topic>Misinformation</topic>
+          <topic>Disinformation</topic>
+        </topic>
+        <topic>Adversarial networks</topic>
+        <topic>Reconnaissance</topic>
+        <topic>Social engineering</topic>
+        <topic>Obfuscation</topic>
+        <topic>Automated data correlation</topic>
+        <topic>Automated attack generation
+          <topic>Attack vector discovery</topic>
+          <topic>Payloads</topic>
+          <topic>Malware</topic>
+          <topic>Honeypot</topic>
+          <topic>Distributed denial of service (DDoS)</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use AI to automate security tasks.
+        <topic>Scripting tools
+          <topic>Low-code</topic>
+          <topic>No-code</topic>
+        </topic>
+        <topic>Document synthesis and summarization</topic>
+        <topic>Incident response ticket management</topic>
+        <topic>Change management
+          <topic>AI-assisted approvals</topic>
+          <topic>Automated deployment/rollback</topic>
+        </topic>
+        <topic>AI agents</topic>
+        <topic>Continuous integration and continuous deployment (CI/CD)
+          <topic>Code scanning</topic>
+          <topic>Software composition analysis</topic>
+          <topic>Unit testing</topic>
+          <topic>Regression testing</topic>
+          <topic>Model testing</topic>
+          <topic>Automated deployment/rollback</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="AI Governance, Risk, and Compliance"  id="4">
+      <topic>Explain organizational governance structures that support AI.
+        <topic>Organizational structures
+          <topic>AI Center of Excellence</topic>
+          <topic>AI policies and procedures</topic>
+        </topic>
+        <topic>AI-related roles
+          <topic>Data scientist</topic>
+          <topic>AI architect</topic>
+          <topic>Machine learning engineer</topic>
+          <topic>Platform engineer</topic>
+          <topic>MLOps engineer</topic>
+          <topic>AI security architect</topic>
+          <topic>AI governance engineer</topic>
+          <topic>AI risk analyst</topic>
+          <topic>AI auditor</topic>
+          <topic>Data engineer</topic>
+        </topic>
+      </topic>
+      <topic>Explain risks associated with AI.
+        <topic>Responsible AI
+          <topic>Fairness</topic>
+          <topic>Reliability and safety</topic>
+          <topic>Transparency</topic>
+          <topic>Privacy and security</topic>
+          <topic>Differential privacy</topic>
+          <topic>Explainability</topic>
+          <topic>Inclusiveness</topic>
+          <topic>Accountability</topic>
+          <topic>Consistency</topic>
+          <topic>Awareness training</topic>
+        </topic>
+        <topic>Risks
+          <topic>Introduction of bias</topic>
+          <topic>Accidental data leakage</topic>
+          <topic>Reputational loss</topic>
+          <topic>Accuracy and performance of the model</topic>
+          <topic>Intellectual Property (IP)-related risks</topic>
+          <topic>Autonomous systems</topic>
+        </topic>
+        <topic>Shadow IT
+          <topic>Shadow AI</topic>
+        </topic>
+      </topic>
+      <topic>Summarize the impact of compliance on business use and development of AI.
+        <topic>European Union (EU) AI Act</topic>
+        <topic>Organisation for Economic Co-operation and Development (OECD) standards</topic>
+        <topic>International Organization for Standardization (ISO) AI standards</topic>
+        <topic>National Institute of Standards and Technology (NIST) AI Risk Management Framework (AIRMF)</topic>
+        <topic>Corporate policies
+          <topic>Sanctioned vs. unsanctioned</topic>
+          <topic>Private vs. public models</topic>
+          <topic>Sensitive data governance</topic>
+        </topic>
+        <topic>Third-party compliance evaluations</topic>
+        <topic>Data sovereignty</topic>
+      </topic>
+  </knowledgeArea>
+</curriculumStandard>

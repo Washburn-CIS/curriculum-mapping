@@ -216,9 +216,10 @@
         <topic>Application
           <topic>Memory injection</topic>
           <topic>Buffer overflow</topic>
-          <topic>Race conditions</topic>
-          <topic>Time-of-check (TOC)</topic>
-          <topic>Time-of-use (TOU)</topic>
+          <topic>Race conditions
+            <topic>Time-of-check (TOC)</topic>
+            <topic>Time-of-use (TOU)</topic>
+          </topic>
           <topic>Malicious update</topic>
         </topic>
         <topic>Operating system (OS)-based</topic>
@@ -267,9 +268,10 @@
           <topic>Environmental</topic>
         </topic>
         <topic>Network attacks
-          <topic>Distributed denial-of-service (DDoS)</topic>
-          <topic>Amplified</topic>
-          <topic>Reflected</topic>
+          <topic>Distributed denial-of-service (DDoS)
+            <topic>Amplified</topic>
+            <topic>Reflected</topic>
+          </topic>
           <topic>Domain Name System (DNS) attacks</topic>
           <topic>Wireless</topic>
           <topic>On-path</topic>
@@ -342,10 +344,12 @@
           <topic>Serverless</topic>
           <topic>Microservices</topic>
           <topic>Network infrastructure
-            <topic>Physical isolation ° Air-gapped</topic>
+            <topic>Physical isolation
+              <topic>Air-gapped</topic>
+            </topic>
+            <topic>Logical segmentation</topic>
+            <topic>Software-defined networking (SDN)</topic>
           </topic>
-          <topic>Logical segmentation</topic>
-          <topic>Software-defined networking (SDN)</topic>
           <topic>On-premises</topic>
           <topic>Centralized vs. decentralized</topic>
           <topic>Containerization</topic>
@@ -377,33 +381,39 @@
           <topic>Security zones</topic>
           <topic>Attack surface</topic>
           <topic>Connectivity</topic>
-          <topic>Failure modes</topic>
-          <topic>Fail-open</topic>
-          <topic>Fail-closed</topic>
-          <topic>Device attribute</topic>
-          <topic>Active vs. passive</topic>
-          <topic>Inline vs. tap/monitor</topic>
-          <topic>Network appliances</topic>
-          <topic>Jump server</topic>
-          <topic>Proxy server</topic>
-          <topic>Intrusion prevention system (IPS)/intrusion detection system (IDS)</topic>
-          <topic>Load balancer</topic>
-          <topic>Sensors</topic>
-          <topic>Port security</topic>
-          <topic>802.1X</topic>
-          <topic>Extensible Authentication Protocol (EAP)</topic>
-          <topic>Firewall types</topic>
-          <topic>Web application firewall (WAF)</topic>
-          <topic>Unified threat management (UTM)</topic>
-          <topic>Next-generation firewall (NGFW)</topic>
-          <topic>Layer 4/Layer 7</topic>
+          <topic>Failure modes
+            <topic>Fail-open</topic>
+            <topic>Fail-closed</topic>
+          </topic>
+          <topic>Device attribute
+            <topic>Active vs. passive</topic>
+            <topic>Inline vs. tap/monitor</topic>
+          </topic>
+          <topic>Network appliances
+            <topic>Jump server</topic>
+            <topic>Proxy server</topic>
+            <topic>Intrusion prevention system (IPS)/intrusion detection system (IDS)</topic>
+            <topic>Load balancer</topic>
+            <topic>Sensors</topic>
+          </topic>
+          <topic>Port security
+            <topic>802.1X</topic>
+            <topic>Extensible Authentication Protocol (EAP)</topic>
+          </topic>
+          <topic>Firewall types
+            <topic>Web application firewall (WAF)</topic>
+            <topic>Unified threat management (UTM)</topic>
+            <topic>Next-generation firewall (NGFW)</topic>
+            <topic>Layer 4/Layer 7</topic>
+          </topic>
         </topic>
         <topic>Secure communication/access
           <topic>Virtual private network (VPN)</topic>
           <topic>Remote access</topic>
-          <topic>Tunneling</topic>
-          <topic>Transport Layer Security (TLS)</topic>
-          <topic>Internet protocol security (IPSec)</topic>
+          <topic>Tunneling
+            <topic>Transport Layer Security (TLS)</topic>
+            <topic>Internet protocol security (IPSec)</topic>
+          </topic>
           <topic>Software-defined wide area network (SD-WAN)</topic>
           <topic>Secure access service edge (SASE)</topic>
           <topic>Selection of effective controls</topic>
@@ -427,10 +437,11 @@
           <topic>Critical</topic>
         </topic>
         <topic>General data considerations
-          <topic>Data states</topic>
-          <topic>Data at rest</topic>
-          <topic>Data in transit</topic>
-          <topic>Data in use</topic>
+          <topic>Data states
+            <topic>Data at rest</topic>
+            <topic>Data in transit</topic>
+            <topic>Data in use</topic>
+          </topic>
           <topic>Data sovereignty</topic>
           <topic>Geolocation</topic>
         </topic>
@@ -504,20 +515,23 @@
           <topic>IoT devices</topic>
         </topic>
         <topic>Wireless devices
-          <topic>Installation considerations</topic>
-          <topic>Site surveys</topic>
-          <topic>Heat maps</topic>
+          <topic>Installation considerations
+            <topic>Site surveys</topic>
+            <topic>Heat maps</topic>
+          </topic>
         </topic>
         <topic>Mobile solutions
           <topic>Mobile device management (MDM)</topic>
-          <topic>Deployment models</topic>
-          <topic>Bring your own device (BYOD)</topic>
-          <topic>Corporate-owned, personally enabled (COPE)</topic>
-          <topic>Choose your own device (CYOD)</topic>
-          <topic>Connection methods</topic>
-          <topic>Cellular</topic>
-          <topic>Wi-Fi</topic>
-          <topic>Bluetooth</topic>
+          <topic>Deployment models
+            <topic>Bring your own device (BYOD)</topic>
+            <topic>Corporate-owned, personally enabled (COPE)</topic>
+            <topic>Choose your own device (CYOD)</topic>
+          </topic>
+          <topic>Connection methods
+            <topic>Cellular</topic>
+            <topic>Wi-Fi</topic>
+            <topic>Bluetooth</topic>
+          </topic>
         </topic>
         <topic>Wireless security settings
           <topic>Wi-Fi Protected Access 3 (WPA3)</topic>
@@ -554,24 +568,28 @@
       <topic>Explain various activities associated with vulnerability management.
         <topic>Identification methods
           <topic>Vulnerability scan</topic>
-          <topic>Application security</topic>
-          <topic>Static analysis</topic>
-          <topic>Dynamic analysis</topic>
-          <topic>Package monitoring</topic>
-          <topic>Threat feed</topic>
-          <topic>Open-source intelligence (OSINT)</topic>
-          <topic>Proprietary/third-party</topic>
-          <topic>Information-sharing organization</topic>
-          <topic>Dark web</topic>
+          <topic>Application security
+            <topic>Static analysis</topic>
+            <topic>Dynamic analysis</topic>
+            <topic>Package monitoring</topic>
+          </topic>
+          <topic>Threat feed
+            <topic>Open-source intelligence (OSINT)</topic>
+            <topic>Proprietary/third-party</topic>
+            <topic>Information-sharing organization</topic>
+            <topic>Dark web</topic>
+          </topic>
           <topic>Penetration testing</topic>
-          <topic>Responsible disclosure program</topic>
-          <topic>Bug bounty program</topic>
+          <topic>Responsible disclosure program
+            <topic>Bug bounty program</topic>
+          </topic>
           <topic>System/process audit</topic>
         </topic>
         <topic>Analysis
-          <topic>Confirmation</topic>
-          <topic>False positive</topic>
-          <topic>False negative</topic>
+          <topic>Confirmation
+            <topic>False positive</topic>
+            <topic>False negative</topic>
+          </topic>
           <topic>Prioritize</topic>
           <topic>Common Vulnerability Scoring System (CVSS)</topic>
           <topic>Common Vulnerability Enumeration (CVE)</topic>
@@ -607,9 +625,10 @@
           <topic>Scanning</topic>
           <topic>Reporting</topic>
           <topic>Archiving</topic>
-          <topic>Alert response and remediation/validation</topic>
-          <topic>Quarantine</topic>
-          <topic>Alert tuning</topic>
+          <topic>Alert response and remediation/validation
+            <topic>Quarantine</topic>
+            <topic>Alert tuning</topic>
+          </topic>
         </topic>
         <topic>Tools
           <topic>Security Content Automation Protocol (SCAP)</topic>
@@ -686,23 +705,26 @@
           <topic>Least privilege</topic>
         </topic>
         <topic>Multifactor authentication
-          <topic>Implementations</topic>
-          <topic>Biometrics</topic>
-          <topic>Hard/soft authentication tokens</topic>
-          <topic>Security keys</topic>
-          <topic>Factors</topic>
-          <topic>Something you know</topic>
-          <topic>Something you have</topic>
-          <topic>Something you are</topic>
-          <topic>Somewhere you are</topic>
+          <topic>Implementations
+            <topic>Biometrics</topic>
+            <topic>Hard/soft authentication tokens</topic>
+            <topic>Security keys</topic>
+          </topic>
+          <topic>Factors
+            <topic>Something you know</topic>
+            <topic>Something you have</topic>
+            <topic>Something you are</topic>
+            <topic>Somewhere you are</topic>
+          </topic>
         </topic>
         <topic>Password concepts
-          <topic>Password best practices</topic>
-          <topic>Length</topic>
-          <topic>Complexity</topic>
-          <topic>Reuse</topic>
-          <topic>Expiration</topic>
-          <topic>Age</topic>
+          <topic>Password best practices
+            <topic>Length</topic>
+            <topic>Complexity</topic>
+            <topic>Reuse</topic>
+            <topic>Expiration</topic>
+            <topic>Age</topic>
+          </topic>
           <topic>Password managers</topic>
           <topic>Passwordless</topic>
         </topic>
@@ -862,9 +884,10 @@
         </topic>
         <topic>Risk management strategies
           <topic>Transfer</topic>
-          <topic>Accept</topic>
-          <topic>Exemption</topic>
-          <topic>Exception</topic>
+          <topic>Accept
+            <topic>Exemption</topic>
+            <topic>Exception</topic>
+          </topic>
           <topic>Avoid</topic>
           <topic>Mitigate</topic>
         </topic>
@@ -920,10 +943,11 @@
           <topic>Automation</topic>
         </topic>
         <topic>Privacy
-          <topic>Legal implications</topic>
-          <topic>Local/regional</topic>
-          <topic>National</topic>
-          <topic>Global</topic>
+          <topic>Legal implications
+            <topic>Local/regional</topic>
+            <topic>National</topic>
+            <topic>Global</topic>
+          </topic>
           <topic>Data subject</topic>
           <topic>Controller vs. processor</topic>
           <topic>Ownership</topic>
@@ -952,9 +976,10 @@
           <topic>Known environment</topic>
           <topic>Partially known environment</topic>
           <topic>Unknown environment</topic>
-          <topic>Reconnaissance</topic>
-          <topic>Passive</topic>
-          <topic>Active</topic>
+          <topic>Reconnaissance
+            <topic>Passive</topic>
+            <topic>Active</topic>
+          </topic>
         </topic>
       </topic>
       <topic>Given a scenario, implement security awareness practices.
