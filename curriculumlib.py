@@ -102,16 +102,17 @@ class KnowledgeArea:
       self.name = dt.attrib['name'] if 'name' in dt.attrib else ''
       self.kas = {}
       for kat in dt.findall(ns + 'knowledgeArea'):
-        ka = KnowledgeArea(kat, self.id, standardid)
+        ka = KnowledgeArea(kat, self.fullid, standardid)
         self.kas[ka.id] = ka
 
       self.topics = list()
       for topict in dt.findall(ns + 'topic'):
-        self.topics.append(Topic(topict, str(len(self.topics)+1), self.fullid, standardid))
+        # an explicit id (the label printed in the standard) overrides position
+        self.topics.append(Topic(topict, topict.get('id', str(len(self.topics)+1)), self.fullid, standardid))
 
       self.outcomes = list()
       for outcomet in dt.findall(ns + 'outcome'):
-        self.outcomes.append(Outcome(outcomet, len(self.outcomes)+1, self.fullid, standardid))
+        self.outcomes.append(Outcome(outcomet, outcomet.get('id', len(self.outcomes)+1), self.fullid, standardid))
 
     def outcome_lookup(self, kas, oid):
         """find topic in this ka"""
@@ -119,8 +120,9 @@ class KnowledgeArea:
           if not self.kas or kas[0] not in self.kas:
             return None
           return self.kas[kas[0]].outcome_lookup(kas[1:], oid)
-        if oid <= len(self.outcomes):
-          return self.outcomes[oid-1]
+        for outcome in self.outcomes:
+          if str(outcome.id) == str(oid):
+            return outcome
 
     def topic_lookup(self, kas = (), topics = ()):
         """find topic in this ka"""
@@ -129,7 +131,14 @@ class KnowledgeArea:
             return None
           return self.kas[kas[0]].topic_lookup(kas[1:], topics)
         topic = None
-        search_topics = self.topics
+        # first level matches by id (explicit or positional), deeper levels by position
+        matches = [t for t in self.topics if str(t.id) == str(topics[0])] if topics else []
+        if topics:
+          if not matches:
+            return None
+          topic = matches[0]
+          topics = topics[1:]
+        search_topics = topic.subtopics if topic else self.topics
         while topics:
           id = int(topics[0])
           if not search_topics or id > len(search_topics):

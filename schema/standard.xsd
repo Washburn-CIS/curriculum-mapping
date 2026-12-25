@@ -21,6 +21,10 @@
           <xs:enumeration value='tier1'/>
           <xs:enumeration value='tier2'/>
           <xs:enumeration value='elective'/>
+          <!-- CS2023 -->
+          <xs:enumeration value='cs-core'/>
+          <xs:enumeration value='ka-core'/>
+          <xs:enumeration value='non-core'/>
         </xs:restriction>
   </xs:simpleType>
 
@@ -44,13 +48,17 @@
       <xs:element name="subsumes" type="reference" minOccurs="0" maxOccurs="unbounded"/>
       <xs:element name="topic" type="topic" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
+    <!-- optional label as printed in the standard; when absent, position is used -->
+    <xs:attribute name="id" type="xs:string"/>
     <xs:attribute name="importance" type="importance"/>
   </xs:complexType>
 
   <xs:complexType name="outcome" mixed="true">
     <xs:sequence>
       <xs:element name="subsumes" type="reference" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="outcome" type="outcome" minOccurs="0" maxOccurs="unbounded"/>
     </xs:sequence>
+    <xs:attribute name="id" type="xs:string"/>
     <xs:attribute name="importance" type="importance"/>
     <xs:attribute name="mastery_level" type="mastery_level"/>
   </xs:complexType>
