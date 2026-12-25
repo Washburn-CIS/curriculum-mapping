@@ -1,0 +1,305 @@
+"""Build a standard definition from a CompTIA exam objectives PDF.
+
+Exam domains become knowledge areas (id 1, 2, ...), objectives become topics
+(objective 4.4 is knowledgeArea 4, topic 4), and the bulleted content examples
+under each objective become nested sub-topics.
+
+Usage (from the repo root):
+  python3 -P tools/comptia/comptia_objectives.py OBJECTIVES.pdf OUT.xml \
+      --name "CompTIA Security+ SY0-701 Exam Objectives" --version 701 \
+      --url https://www.comptia.org/certifications/security
+  python3 -P tools/comptia/comptia_objectives.py OBJECTIVES.pdf --dump   # print the tree
+
+Requires pdftotext (poppler) and PyMuPDF (pip install pymupdf).
+
+How it works: domain and objective titles come from `pdftotext -layout`. The
+bullets are read with PyMuPDF from text positions, because the PDFs lay them
+out in up to three columns. A line is a new item if it starts with a bullet
+glyph (inline, as in SY0-701/CS0-003) or has a separate glyph just to its left
+on the same baseline (as in SY0-801); otherwise it continues the item above.
+The nesting level comes from the indent, not the glyph: the item indents found
+in the document are grouped into columns (large gaps) and the distinct indents
+within a column are the levels.
+"""
+import argparse
+import re
+import subprocess
+import sys
+from xml.sax.saxutils import escape, quoteattr
+
+import pymupdf
+
+BULLETS = "•o\uf0a7♦\uf0d8▪◦-"  # keep "-" last: used inside regex character classes
+OBJ_RE = re.compile(r"^\s*(\d)\.(\d+)\s*(.*)$")
+
+
+# ---------- titles (pdftotext) ----------
+
+def titles(pdf):
+    text = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True, check=True).stdout
+    lines = text.replace("\f", "\n").split("\n")
+    domains = {}
+    for line in lines[:150]:
+        m = re.match(r"^\s*(\d)\.0\s+(.+?)\s+\d+%\s*$", line)
+        if m:
+            domains[m.group(1)] = m.group(2).strip()
+    objectives = {}
+    i = 0
+    while i < len(lines):
+        m = OBJ_RE.match(lines[i])
+        if m and m.group(2) != "0" and m.group(1) in domains and "%" not in lines[i]:
+            text = m.group(3).strip()
+            j = i + 1
+            while (not text or not text.endswith(".")) and j < len(lines):
+                nxt = lines[j].strip()
+                if re.match(r"^[" + BULLETS + r"](\s|$)", nxt):
+                    break
+                if nxt:
+                    text = (text + ("" if text.endswith("-") else " ") + nxt).strip()
+                j += 1
+            objectives.setdefault((m.group(1), m.group(2)), re.sub(r"\s+", " ", text))
+            i = j
+        else:
+            i += 1
+    return domains, objectives
+
+
+# ---------- bullets (PyMuPDF) ----------
+
+def page_lines(page):
+    out = []
+    for b in page.get_text("dict")["blocks"]:
+        for l in b.get("lines", []):
+            text = "".join(s["text"] for s in l["spans"])
+            if not text.strip():
+                continue
+            f = l["spans"][0]
+            out.append({"x": l["bbox"][0], "y": l["bbox"][1], "y1": l["bbox"][3], "size": f["size"],
+                        "bold": "Bold" in f["font"], "text": text})
+    return out
+
+
+def split_marker(text):
+    """Return (has_inline_marker, text without marker, is_marker_only)."""
+    t = text.strip()
+    if t and all(c in BULLETS or c.isspace() for c in t) and len(t) <= 2:
+        return False, "", True
+    m = re.match(r"^[" + BULLETS + r"][\s\t]+(.*)$", t)
+    if m:
+        return True, m.group(1).strip(), False
+    return False, t, False
+
+
+def collect(pdf):
+    doc = pymupdf.open(pdf)
+    pages = []
+    started = False
+    for page in doc:
+        lines = page_lines(page)
+        heads = [l for l in lines if l["bold"] and OBJ_RE.match(l["text"]) and re.match(r"^\s*\d\.[1-9]", l["text"])]
+        if heads:
+            started = True
+        if not started:
+            continue
+        if any("Acronym" in l["text"] and l["size"] >= 14 for l in lines) and not heads:
+            break
+        if any("sample list of hardware" in l["text"] for l in lines) and not heads:
+            break
+        body = [l for l in lines if 8.5 <= l["size"] <= 9.5 or l["size"] < 5]  # 9pt text; tiny Wingdings lines
+        markers = []
+        items = []
+        for l in body:
+            if l in heads:
+                continue
+            inline, text, only = split_marker(l["text"])
+            if only:
+                markers.append(l)
+            else:
+                items.append(dict(l, text=text, inline=inline))
+        for it in items:
+            it["new"] = it["inline"] or any(abs(m["y"] - it["y"]) <= 3 and 0 < it["x"] - m["x"] <= 30 for m in markers)
+        pages.append({"heads": [(OBJ_RE.match(h["text"]).group(1), OBJ_RE.match(h["text"]).group(2), h["y"]) for h in heads],
+                      "items": items})
+    return pages
+
+
+def level_grid(pages):
+    xs = sorted({round(it["x"]) for p in pages for it in p["items"] if it["new"]})
+    columns, cur = [], []
+    for x in xs:
+        if cur and x - cur[-1] > 60:
+            columns.append(cur)
+            cur = []
+        cur.append(x)
+    if cur:
+        columns.append(cur)
+    grid = {}
+    for col in columns:
+        levels = []
+        for x in col:
+            if levels and x - levels[-1][-1] <= 4:
+                levels[-1].append(x)
+            else:
+                levels.append([x])
+        for lv, group in enumerate(levels):
+            for x in group:
+                grid[x] = (col[0], lv)
+    return grid
+
+
+def build(pdf):
+    domains, objectives = titles(pdf)
+    pages = collect(pdf)
+    grid = level_grid(pages)
+    tree = {k: [] for k in objectives}  # objective -> list of nodes {text, children}
+    current = None
+    for p in pages:
+        bands = sorted(p["heads"], key=lambda h: h[2])
+        # items above the first heading continue the previous page's objective
+        segments = [(current, -1)] + [((d, n), y) for d, n, y in bands]
+        for k, (obj, ytop) in enumerate(segments):
+            ybot = segments[k + 1][1] if k + 1 < len(segments) else 1e9
+            seg = [it for it in p["items"] if ytop < it["y"] < ybot]
+            seg.sort(key=lambda it: (grid.get(round(it["x"]), (round(it["x"]), 0))[0] if it["new"]
+                                     else nearest_col(grid, it["x"]), it["y"]))
+            stack = []  # (level, node)
+            for it in seg:
+                if obj is None:
+                    continue
+                if it["new"]:
+                    lv = grid.get(round(it["x"]), (0, 0))[1]
+                    node = {"text": it["text"], "children": []}
+                    while stack and stack[-1][0] >= lv:
+                        stack.pop()
+                    if stack:
+                        stack[-1][1]["children"].append(node)
+                    else:
+                        if lv > 0 and tree[obj]:  # column starts mid-list: attach under last top item
+                            parent = last_at_level(tree[obj], lv - 1)
+                            parent["children"].append(node)
+                            stack = rebuild_stack(tree[obj], lv)
+                            stack.append((lv, node))
+                            continue
+                        tree[obj].append(node)
+                    stack.append((lv, node))
+                else:
+                    target = stack[-1][1] if stack else (deepest_last(tree[obj]) if tree[obj] else None)
+                    if target is not None:
+                        sep = "" if target["text"].endswith(("-", "/")) else " "
+                        target["text"] = target["text"].rstrip() + sep + it["text"]
+            if obj is not None:
+                current = obj
+        if bands:
+            current = (bands[-1][0], bands[-1][1])
+    return domains, objectives, tree
+
+
+def nearest_col(grid, x):
+    starts = sorted({c for c, _ in grid.values()})
+    best = starts[0] if starts else 0
+    for s in starts:
+        if s <= x + 1:
+            best = s
+    return best
+
+
+def last_at_level(nodes, lv):
+    node = nodes[-1]
+    for _ in range(lv):
+        if not node["children"]:
+            break
+        node = node["children"][-1]
+    return node
+
+
+def rebuild_stack(nodes, lv):
+    stack, node, level = [], nodes[-1], 0
+    while level < lv:
+        stack.append((level, node))
+        if not node["children"] or level + 1 >= lv:
+            break
+        node = node["children"][-1]
+        level += 1
+    return stack
+
+
+def deepest_last(nodes):
+    node = nodes[-1]
+    while node["children"]:
+        node = node["children"][-1]
+    return node
+
+
+# ---------- output ----------
+
+def clean(s):
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def emit(out, nodes, indent):
+    for n in nodes:
+        pad = " " * indent
+        if n["children"]:
+            out.append(f"{pad}<topic>{escape(clean(n['text']))}")
+            emit(out, n["children"], indent + 2)
+            out.append(f"{pad}</topic>")
+        else:
+            out.append(f"{pad}<topic>{escape(clean(n['text']))}</topic>")
+
+
+def to_xml(domains, objectives, tree, name, version, url):
+    out = ["<curriculumStandard",
+           '        xmlns="https://csmp.missouriwestern.edu"',
+           '        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"',
+           '        xsi:schemaLocation="https://csmp.missouriwestern.edu/xml/curriculum/standard.xsd">',
+           f"  <name>{escape(name)}</name>", "  <body>CompTIA</body>",
+           f"  <version>{escape(version)}</version>", f"  <documentUrl>{escape(url)}</documentUrl>"]
+    for d, dname in domains.items():
+        out.append(f"  <knowledgeArea name={quoteattr(dname)}  id=\"{d}\">")
+        for (od, on), otext in sorted(objectives.items(), key=lambda kv: (int(kv[0][0]), int(kv[0][1]))):
+            if od != d:
+                continue
+            if tree[(od, on)]:
+                out.append(f"      <topic>{escape(otext)}")
+                emit(out, tree[(od, on)], 8)
+                out.append("      </topic>")
+            else:
+                out.append(f"      <topic>{escape(otext)}</topic>")
+        out.append("  </knowledgeArea>")
+    out.append("</curriculumStandard>")
+    return "\n".join(out) + "\n"
+
+
+def dump(nodes, depth=1):
+    for n in nodes:
+        print("  " * depth + "- " + clean(n["text"]))
+        dump(n["children"], depth + 1)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("pdf")
+    ap.add_argument("out", nargs="?")
+    ap.add_argument("--name")
+    ap.add_argument("--version")
+    ap.add_argument("--url", default="")
+    ap.add_argument("--dump", action="store_true")
+    a = ap.parse_args()
+    domains, objectives, tree = build(a.pdf)
+    if a.dump or not a.out:
+        for (d, n), t in sorted(objectives.items(), key=lambda kv: (int(kv[0][0]), int(kv[0][1]))):
+            print(f"{d}.{n} {t}")
+            dump(tree[(d, n)])
+        return
+    with open(a.out, "w", encoding="utf-8") as f:
+        f.write(to_xml(domains, objectives, tree, a.name, a.version, a.url))
+    print(f"{a.out}: {len(domains)} domains, {len(objectives)} objectives, "
+          f"{sum(count(tree[k]) for k in tree)} sub-topics", file=sys.stderr)
+
+
+def count(nodes):
+    return sum(1 + count(n["children"]) for n in nodes)
+
+
+if __name__ == "__main__":
+    main()

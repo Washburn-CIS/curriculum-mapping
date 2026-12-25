@@ -7,26 +7,500 @@
   <version>003</version>
   <documentUrl>https://www.comptia.org/certifications/cybersecurity-analyst</documentUrl>
   <knowledgeArea name="Security Operations"  id="1">
-      <topic>Explain the importance of system and network architecture concepts in security operations.</topic>
-      <topic>Given a scenario, analyze indicators of potentially malicious activity.</topic>
-      <topic>Given a scenario, use appropriate tools or techniques to determine malicious activity.</topic>
-      <topic>Compare and contrast threat-intelligence and threat-hunting concepts.</topic>
-      <topic>Explain the importance of efficiency and process improvement in security operations.</topic>
+      <topic>Explain the importance of system and network architecture concepts in security operations.
+        <topic>Log ingestion
+          <topic>Time synchronization</topic>
+          <topic>Logging levels</topic>
+        </topic>
+        <topic>Operating system (OS) concepts
+          <topic>Windows Registry</topic>
+          <topic>System hardening</topic>
+          <topic>File structure
+            <topic>Configuration file locations</topic>
+          </topic>
+          <topic>System processes</topic>
+          <topic>Hardware architecture</topic>
+        </topic>
+        <topic>Infrastructure concepts
+          <topic>Serverless</topic>
+          <topic>Virtualization</topic>
+          <topic>Containerization</topic>
+        </topic>
+        <topic>Network architecture
+          <topic>On-premises</topic>
+          <topic>Cloud</topic>
+          <topic>Hybrid</topic>
+          <topic>Network segmentation</topic>
+          <topic>Zero trust</topic>
+          <topic>Secure access secure edge (SASE)</topic>
+          <topic>Software-defined networking (SDN)</topic>
+        </topic>
+        <topic>Identity and access management
+          <topic>Multifactor authentication (MFA)</topic>
+          <topic>Single sign-on (SSO)</topic>
+          <topic>Federation</topic>
+          <topic>Privileged access management (PAM)</topic>
+          <topic>Passwordless</topic>
+          <topic>Cloud access security broker (CASB)</topic>
+        </topic>
+        <topic>Encryption
+          <topic>Public key infrastructure (PKI)</topic>
+          <topic>Secure sockets layer (SSL) inspection</topic>
+        </topic>
+        <topic>Sensitive data protection
+          <topic>Data loss prevention (DLP)</topic>
+          <topic>Personally identifiable information (PII)</topic>
+          <topic>Cardholder data (CHD)</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, analyze indicators of potentially malicious activity.
+        <topic>Network-related
+          <topic>Bandwidth consumption</topic>
+          <topic>Beaconing</topic>
+          <topic>Irregular peer-to-peer communication</topic>
+          <topic>Rogue devices on the network</topic>
+          <topic>Scans/sweeps</topic>
+          <topic>Unusual traffic spikes</topic>
+          <topic>Activity on unexpected ports</topic>
+        </topic>
+        <topic>Host-related
+          <topic>Processor consumption</topic>
+          <topic>Memory consumption</topic>
+          <topic>Drive capacity consumption</topic>
+          <topic>Unauthorized software</topic>
+          <topic>Malicious processes</topic>
+          <topic>Unauthorized changes</topic>
+          <topic>Unauthorized privileges</topic>
+          <topic>Data exfiltration</topic>
+          <topic>Abnormal OS process behavior</topic>
+          <topic>File system changes or anomalies</topic>
+          <topic>Registry changes or anomalies</topic>
+          <topic>Unauthorized scheduled tasks</topic>
+        </topic>
+        <topic>Application-related
+          <topic>Anomalous activity</topic>
+          <topic>Introduction of new accounts</topic>
+          <topic>Unexpected output</topic>
+          <topic>Unexpected outbound communication</topic>
+          <topic>Service interruption</topic>
+          <topic>Application logs</topic>
+        </topic>
+        <topic>Other
+          <topic>Social engineering attacks</topic>
+          <topic>Obfuscated links</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use appropriate tools or techniques to determine malicious activity.
+        <topic>Tools
+          <topic>Packet capture
+            <topic>Wireshark</topic>
+            <topic>tcpdump</topic>
+          </topic>
+          <topic>Log analysis/correlation
+            <topic>Security information and event management (SIEM)</topic>
+            <topic>Security orchestration, automation, and response (SOAR)</topic>
+          </topic>
+          <topic>Endpoint security
+            <topic>Endpoint detection and response (EDR)</topic>
+          </topic>
+          <topic>Domain name service (DNS) and Internet Protocol (IP) reputation
+            <topic>WHOIS</topic>
+            <topic>AbuseIPDB</topic>
+          </topic>
+          <topic>File analysis
+            <topic>Strings</topic>
+            <topic>VirusTotal</topic>
+          </topic>
+          <topic>Sandboxing
+            <topic>Joe Sandbox</topic>
+            <topic>Cuckoo Sandbox</topic>
+          </topic>
+        </topic>
+        <topic>Common techniques
+          <topic>Pattern recognition
+            <topic>Command and control</topic>
+          </topic>
+          <topic>Interpreting suspicious commands</topic>
+          <topic>Email analysis
+            <topic>Header</topic>
+            <topic>Impersonation</topic>
+            <topic>DomainKeys Identified Mail (DKIM)</topic>
+            <topic>Domain-based Message Authentication, Reporting, and Conformance (DMARC)</topic>
+            <topic>Sender Policy Framework (SPF)</topic>
+            <topic>Embedded links</topic>
+          </topic>
+          <topic>File analysis
+            <topic>Hashing</topic>
+          </topic>
+          <topic>User behavior analysis
+            <topic>Abnormal account activity</topic>
+            <topic>Impossible travel</topic>
+          </topic>
+        </topic>
+        <topic>Programming languages/scripting
+          <topic>JavaScript Object Notation (JSON)</topic>
+          <topic>Extensible Markup Language (XML)</topic>
+          <topic>Python</topic>
+          <topic>PowerShell</topic>
+          <topic>Shell script</topic>
+          <topic>Regular expressions</topic>
+        </topic>
+      </topic>
+      <topic>Compare and contrast threat-intelligence and threat-hunting concepts.
+        <topic>Threat actors
+          <topic>Advanced persistent threat (APT)</topic>
+          <topic>Hacktivists</topic>
+          <topic>Organized crime</topic>
+          <topic>Nation-state</topic>
+          <topic>Script kiddie</topic>
+          <topic>Insider threat
+            <topic>Intentional</topic>
+            <topic>Unintentional</topic>
+          </topic>
+          <topic>Supply chain</topic>
+        </topic>
+        <topic>Tactics, techniques, and procedures (TTP)</topic>
+        <topic>Confidence levels
+          <topic>Timeliness</topic>
+          <topic>Relevancy</topic>
+          <topic>Accuracy</topic>
+        </topic>
+        <topic>Collection methods and sources
+          <topic>Open source
+            <topic>Social media</topic>
+            <topic>Blogs/forums</topic>
+            <topic>Government bulletins</topic>
+            <topic>Computer emergency response team (CERT)</topic>
+            <topic>Cybersecurity incident response team (CSIRT)</topic>
+            <topic>Deep/dark web</topic>
+          </topic>
+          <topic>Closed source
+            <topic>Paid feeds</topic>
+            <topic>Information sharing organizations</topic>
+            <topic>Internal sources</topic>
+          </topic>
+        </topic>
+        <topic>Threat intelligence sharing
+          <topic>Incident response</topic>
+          <topic>Vulnerability management</topic>
+          <topic>Risk management</topic>
+          <topic>Security engineering</topic>
+          <topic>Detection and monitoring</topic>
+        </topic>
+        <topic>Threat hunting
+          <topic>Indicators of compromise (IoC)
+            <topic>Collection</topic>
+            <topic>Analysis</topic>
+            <topic>Application</topic>
+          </topic>
+          <topic>Focus areas
+            <topic>Configurations/misconfigurations</topic>
+            <topic>Isolated networks</topic>
+            <topic>Business-critical assets and processes</topic>
+          </topic>
+          <topic>Active defense</topic>
+          <topic>Honeypot</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of efficiency and process improvement in security operations.
+        <topic>Standardize processes
+          <topic>Identification of tasks suitable for automation
+            <topic>Repeatable/do not require human interaction</topic>
+          </topic>
+          <topic>Team coordination to manage and facilitate automation</topic>
+        </topic>
+        <topic>Streamline operations
+          <topic>Automation and orchestration
+            <topic>Security orchestration, automation, and response (SOAR)</topic>
+          </topic>
+          <topic>Orchestrating threat intelligence data
+            <topic>Data enrichment</topic>
+            <topic>Threat feed combination</topic>
+          </topic>
+          <topic>Minimize human engagement</topic>
+        </topic>
+        <topic>Technology and tool integration
+          <topic>Application programming interface (API)</topic>
+          <topic>Webhooks</topic>
+          <topic>Plugins</topic>
+        </topic>
+        <topic>Single pane of glass</topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Vulnerability Management"  id="2">
-      <topic>Given a scenario, implement vulnerability scanning methods and concepts.</topic>
-      <topic>Given a scenario, analyze output from vulnerability assessment tools.</topic>
-      <topic>Given a scenario, analyze data to prioritize vulnerabilities.</topic>
-      <topic>Given a scenario, recommend controls to mitigate attacks and software vulnerabilities.</topic>
-      <topic>Explain concepts related to vulnerability response, handling, and management.</topic>
+      <topic>Given a scenario, implement vulnerability scanning methods and concepts.
+        <topic>Asset discovery
+          <topic>Map scans</topic>
+          <topic>Device fingerprinting</topic>
+        </topic>
+        <topic>Special considerations
+          <topic>Scheduling</topic>
+          <topic>Operations</topic>
+          <topic>Performance</topic>
+          <topic>Sensitivity levels</topic>
+          <topic>Segmentation</topic>
+          <topic>Regulatory requirements</topic>
+        </topic>
+        <topic>Internal vs. external scanning</topic>
+        <topic>Agent vs. agentless</topic>
+        <topic>Credentialed vs. non-credentialed</topic>
+        <topic>Passive vs. active</topic>
+        <topic>Static vs. dynamic
+          <topic>Reverse engineering</topic>
+          <topic>Fuzzing</topic>
+        </topic>
+        <topic>Critical infrastructure
+          <topic>Operational technology (OT)</topic>
+          <topic>Industrial control systems (ICS)</topic>
+          <topic>Supervisory control and data acquisition (SCADA)</topic>
+        </topic>
+        <topic>Security baseline scanning</topic>
+        <topic>Industry frameworks
+          <topic>Payment Card Industry Data Security Standard (PCI DSS)</topic>
+          <topic>Center for Internet Security (CIS) benchmarks</topic>
+          <topic>Open Web Application Security Project (OWASP)</topic>
+          <topic>International Organization for Standardization (ISO) 27000 series</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, analyze output from vulnerability assessment tools.
+        <topic>Tools
+          <topic>Network scanning and mapping
+            <topic>Angry IP Scanner</topic>
+            <topic>Maltego</topic>
+          </topic>
+          <topic>Web application scanners
+            <topic>Burp Suite</topic>
+            <topic>Zed Attack Proxy (ZAP)</topic>
+            <topic>Arachni</topic>
+            <topic>Nikto</topic>
+          </topic>
+          <topic>Vulnerability scanners
+            <topic>Nessus</topic>
+            <topic>OpenVAS</topic>
+          </topic>
+          <topic>Debuggers
+            <topic>Immunity debugger</topic>
+            <topic>GNU debugger (GDB)</topic>
+          </topic>
+          <topic>Multipurpose
+            <topic>Nmap</topic>
+            <topic>Metasploit framework (MSF)</topic>
+            <topic>Recon-ng</topic>
+          </topic>
+          <topic>Cloud infrastructure assessment tools
+            <topic>Scout Suite</topic>
+            <topic>Prowler</topic>
+            <topic>Pacu</topic>
+          </topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, analyze data to prioritize vulnerabilities.
+        <topic>Common Vulnerability Scoring System (CVSS) interpretation
+          <topic>Attack vectors</topic>
+          <topic>Attack complexity</topic>
+          <topic>Privileges required</topic>
+          <topic>User interaction</topic>
+          <topic>Scope</topic>
+          <topic>Impact
+            <topic>Confidentiality</topic>
+            <topic>Integrity</topic>
+            <topic>Availability</topic>
+          </topic>
+        </topic>
+        <topic>Validation
+          <topic>True/false positives</topic>
+          <topic>True/false negatives</topic>
+        </topic>
+        <topic>Context awareness
+          <topic>Internal</topic>
+          <topic>External</topic>
+          <topic>Isolated</topic>
+        </topic>
+        <topic>Exploitability/weaponization</topic>
+        <topic>Asset value</topic>
+        <topic>Zero-day</topic>
+      </topic>
+      <topic>Given a scenario, recommend controls to mitigate attacks and software vulnerabilities.
+        <topic>Cross-site scripting
+          <topic>Reflected</topic>
+          <topic>Persistent</topic>
+        </topic>
+        <topic>Overflow vulnerabilities
+          <topic>Buffer</topic>
+          <topic>Integer</topic>
+          <topic>Heap</topic>
+          <topic>Stack</topic>
+        </topic>
+        <topic>Data poisoning</topic>
+        <topic>Broken access control</topic>
+        <topic>Cryptographic failures</topic>
+        <topic>Injection flaws</topic>
+        <topic>Cross-site request forgery</topic>
+        <topic>Directory traversal</topic>
+        <topic>Insecure design</topic>
+        <topic>Security misconfiguration</topic>
+        <topic>End-of-life or outdated components</topic>
+        <topic>Identification and authentication failures</topic>
+        <topic>Server-side request forgery</topic>
+        <topic>Remote code execution</topic>
+        <topic>Privilege escalation</topic>
+        <topic>Local file inclusion (LFI)/remote file inclusion (RFI)</topic>
+      </topic>
+      <topic>Explain concepts related to vulnerability response, handling, and management.
+        <topic>Compensating control</topic>
+        <topic>Control types
+          <topic>Managerial</topic>
+          <topic>Operational</topic>
+          <topic>Technical</topic>
+          <topic>Preventative</topic>
+          <topic>Detective</topic>
+          <topic>Responsive</topic>
+          <topic>Corrective</topic>
+        </topic>
+        <topic>Patching and configuration management
+          <topic>Testing</topic>
+          <topic>Implementation</topic>
+          <topic>Rollback</topic>
+          <topic>Validation</topic>
+        </topic>
+        <topic>Maintenance windows</topic>
+        <topic>Exceptions</topic>
+        <topic>Risk management principles
+          <topic>Accept</topic>
+          <topic>Transfer</topic>
+          <topic>Avoid</topic>
+          <topic>Mitigate</topic>
+        </topic>
+        <topic>Policies, governance, and service-level objectives (SLOs)</topic>
+        <topic>Prioritization and escalation</topic>
+        <topic>Attack surface management
+          <topic>Edge discovery</topic>
+          <topic>Passive discovery</topic>
+          <topic>Security controls testing</topic>
+          <topic>Penetration testing and adversary emulation</topic>
+          <topic>Bug bounty</topic>
+          <topic>Attack surface reduction</topic>
+        </topic>
+        <topic>Secure coding best practices
+          <topic>Input validation</topic>
+          <topic>Output encoding</topic>
+          <topic>Session management</topic>
+          <topic>Authentication</topic>
+          <topic>Data protection</topic>
+          <topic>Parameterized queries</topic>
+        </topic>
+        <topic>Secure software development life cycle (SDLC)</topic>
+        <topic>Threat modeling</topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Incident Response and Management"  id="3">
-      <topic>Explain concepts related to attack methodology frameworks.</topic>
-      <topic>Given a scenario, perform incident response activities.</topic>
-      <topic>Explain the preparation and post-incident activity phases of the incident management life cycle.</topic>
+      <topic>Explain concepts related to attack methodology frameworks.
+        <topic>Cyber kill chains</topic>
+        <topic>Diamond Model of Intrusion Analysis</topic>
+        <topic>MITRE ATT&amp;CK</topic>
+        <topic>Open Source Security Testing Methodology Manual (OSS TMM)</topic>
+        <topic>OWASP Testing Guide</topic>
+      </topic>
+      <topic>Given a scenario, perform incident response activities.
+        <topic>Detection and analysis
+          <topic>IoC</topic>
+          <topic>Evidence acquisitions
+            <topic>Chain of custody</topic>
+            <topic>Validating data integrity</topic>
+            <topic>Preservation</topic>
+            <topic>Legal hold</topic>
+          </topic>
+          <topic>Data and log analysis</topic>
+        </topic>
+        <topic>Containment, eradication, and recovery
+          <topic>Scope</topic>
+          <topic>Impact</topic>
+          <topic>Isolation</topic>
+          <topic>Remediation</topic>
+          <topic>Re-imaging</topic>
+          <topic>Compensating controls</topic>
+        </topic>
+      </topic>
+      <topic>Explain the preparation and post-incident activity phases of the incident management life cycle.
+        <topic>Preparation
+          <topic>Incident response plan</topic>
+          <topic>Tools</topic>
+          <topic>Playbooks</topic>
+          <topic>Tabletop</topic>
+          <topic>Training</topic>
+          <topic>Business continuity (BC)/disaster recovery (DR)</topic>
+        </topic>
+        <topic>Post-incident activity
+          <topic>Forensic analysis</topic>
+          <topic>Root cause analysis</topic>
+          <topic>Lessons learned</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Reporting and Communication"  id="4">
-      <topic>Explain the importance of vulnerability management reporting and communication.</topic>
-      <topic>Explain the importance of incident response reporting and communication.</topic>
+      <topic>Explain the importance of vulnerability management reporting and communication.
+        <topic>Vulnerability management reporting
+          <topic>Vulnerabilities</topic>
+          <topic>Affected hosts</topic>
+          <topic>Risk score</topic>
+          <topic>Mitigation</topic>
+          <topic>Recurrence</topic>
+          <topic>Prioritization</topic>
+        </topic>
+        <topic>Compliance reports</topic>
+        <topic>Action plans
+          <topic>Configuration management</topic>
+          <topic>Patching</topic>
+          <topic>Compensating controls</topic>
+          <topic>Awareness, education, and training</topic>
+          <topic>Changing business requirements</topic>
+        </topic>
+        <topic>Inhibitors to remediation
+          <topic>Memorandum of understanding (MOU)</topic>
+          <topic>Service-level agreement (SLA)</topic>
+          <topic>Organizational governance</topic>
+          <topic>Business process interruption</topic>
+          <topic>Degrading functionality</topic>
+          <topic>Legacy systems</topic>
+          <topic>Proprietary systems</topic>
+        </topic>
+        <topic>Metrics and key performance indicators (KPIs)
+          <topic>Trends</topic>
+          <topic>Top 10</topic>
+          <topic>Critical vulnerabilities and zero-days</topic>
+          <topic>SLOs</topic>
+        </topic>
+        <topic>Stakeholder identification and communication</topic>
+      </topic>
+      <topic>Explain the importance of incident response reporting and communication.
+        <topic>Stakeholder identification and communication</topic>
+        <topic>Incident declaration and escalation</topic>
+        <topic>Incident response reporting
+          <topic>Executive summary</topic>
+          <topic>Who, what, when, where, and why</topic>
+          <topic>Recommendations</topic>
+          <topic>Timeline</topic>
+          <topic>Impact</topic>
+          <topic>Scope</topic>
+          <topic>Evidence</topic>
+        </topic>
+        <topic>Communications
+          <topic>Legal</topic>
+          <topic>Public relations
+            <topic>Customer communication</topic>
+            <topic>Media</topic>
+          </topic>
+          <topic>Regulatory reporting</topic>
+          <topic>Law enforcement</topic>
+        </topic>
+        <topic>Root cause analysis</topic>
+        <topic>Lessons learned</topic>
+        <topic>Metrics and KPIs
+          <topic>Mean time to detect</topic>
+          <topic>Mean time to respond</topic>
+          <topic>Mean time to remediate</topic>
+          <topic>Alert volume</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
 </curriculumStandard>

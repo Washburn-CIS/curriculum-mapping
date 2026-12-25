@@ -7,41 +7,983 @@
   <version>701</version>
   <documentUrl>https://www.comptia.org/certifications/security</documentUrl>
   <knowledgeArea name="General Security Concepts"  id="1">
-      <topic>Compare and contrast various types of security controls.</topic>
-      <topic>Summarize fundamental security concepts.</topic>
-      <topic>Explain the importance of change management processes and the impact to security.</topic>
-      <topic>Explain the importance of using appropriate cryptographic solutions.</topic>
+      <topic>Compare and contrast various types of security controls.
+        <topic>Categories
+          <topic>Technical</topic>
+          <topic>Managerial</topic>
+          <topic>Operational</topic>
+          <topic>Physical</topic>
+        </topic>
+        <topic>Control types
+          <topic>Preventive</topic>
+          <topic>Deterrent</topic>
+          <topic>Detective</topic>
+          <topic>Corrective</topic>
+          <topic>Compensating</topic>
+          <topic>Directive</topic>
+        </topic>
+      </topic>
+      <topic>Summarize fundamental security concepts.
+        <topic>Confidentiality, Integrity, and Availability (CIA)</topic>
+        <topic>Non-repudiation</topic>
+        <topic>Authentication, Authorization, and Accounting (AAA)
+          <topic>Authenticating people</topic>
+          <topic>Authenticating systems</topic>
+          <topic>Authorization models</topic>
+        </topic>
+        <topic>Gap analysis</topic>
+        <topic>Zero Trust
+          <topic>Control Plane
+            <topic>Adaptive identity</topic>
+            <topic>Threat scope reduction</topic>
+            <topic>Policy-driven access control</topic>
+            <topic>Policy Administrator</topic>
+            <topic>Policy Engine</topic>
+          </topic>
+          <topic>Data Plane
+            <topic>Implicit trust zones</topic>
+            <topic>Subject/System</topic>
+            <topic>Policy Enforcement Point</topic>
+          </topic>
+        </topic>
+        <topic>Physical security
+          <topic>Bollards</topic>
+          <topic>Access control vestibule</topic>
+          <topic>Fencing</topic>
+          <topic>Video surveillance</topic>
+          <topic>Security guard</topic>
+          <topic>Access badge</topic>
+          <topic>Lighting</topic>
+          <topic>Sensors
+            <topic>Infrared</topic>
+            <topic>Pressure</topic>
+            <topic>Microwave</topic>
+            <topic>Ultrasonic</topic>
+          </topic>
+        </topic>
+        <topic>Deception and disruption technology
+          <topic>Honeypot</topic>
+          <topic>Honeynet</topic>
+          <topic>Honeyfile</topic>
+          <topic>Honeytoken</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of change management processes and the impact to security.
+        <topic>Business processes impacting security operation
+          <topic>Approval process</topic>
+          <topic>Ownership</topic>
+          <topic>Stakeholders</topic>
+          <topic>Impact analysis</topic>
+          <topic>Test results</topic>
+          <topic>Backout plan</topic>
+          <topic>Maintenance window</topic>
+          <topic>Standard operating procedure</topic>
+        </topic>
+        <topic>Technical implications
+          <topic>Allow lists/deny lists</topic>
+          <topic>Restricted activities</topic>
+          <topic>Downtime</topic>
+          <topic>Service restart</topic>
+          <topic>Application restart</topic>
+          <topic>Legacy applications</topic>
+          <topic>Dependencies</topic>
+        </topic>
+        <topic>Documentation
+          <topic>Updating diagrams</topic>
+          <topic>Updating policies/procedures</topic>
+        </topic>
+        <topic>Version control</topic>
+      </topic>
+      <topic>Explain the importance of using appropriate cryptographic solutions.
+        <topic>Public key infrastructure (PKI)
+          <topic>Public key</topic>
+          <topic>Private key</topic>
+          <topic>Key escrow</topic>
+        </topic>
+        <topic>Encryption
+          <topic>Level
+            <topic>Full-disk</topic>
+            <topic>Partition</topic>
+            <topic>File</topic>
+            <topic>Volume</topic>
+            <topic>Database</topic>
+            <topic>Record</topic>
+          </topic>
+          <topic>Transport/communication</topic>
+          <topic>Asymmetric</topic>
+          <topic>Symmetric</topic>
+          <topic>Key exchange</topic>
+          <topic>Algorithms</topic>
+          <topic>Key length</topic>
+        </topic>
+        <topic>Tools
+          <topic>Trusted Platform Module (TPM)</topic>
+          <topic>Hardware security module (HSM)</topic>
+          <topic>Key management system</topic>
+          <topic>Secure enclave</topic>
+        </topic>
+        <topic>Obfuscation
+          <topic>Steganography</topic>
+          <topic>Tokenization</topic>
+          <topic>Data masking</topic>
+        </topic>
+        <topic>Hashing</topic>
+        <topic>Salting</topic>
+        <topic>Digital signatures</topic>
+        <topic>Key stretching</topic>
+        <topic>Blockchain</topic>
+        <topic>Open public ledger</topic>
+        <topic>Certificates
+          <topic>Certificate authorities</topic>
+          <topic>Certificate revocation lists (CRLs)</topic>
+          <topic>Online Certificate Status Protocol (OCSP)</topic>
+          <topic>Self-signed</topic>
+          <topic>Third-party</topic>
+          <topic>Root of trust</topic>
+          <topic>Certificate signing request (CSR) generation</topic>
+          <topic>Wildcard</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Threats, Vulnerabilities, and Mitigations"  id="2">
-      <topic>Compare and contrast common threat actors and motivations.</topic>
-      <topic>Explain common threat vectors and attack surfaces.</topic>
-      <topic>Explain various types of vulnerabilities.</topic>
-      <topic>Given a scenario, analyze indicators of malicious activity.</topic>
-      <topic>Explain the purpose of mitigation techniques used to secure the enterprise.</topic>
+      <topic>Compare and contrast common threat actors and motivations.
+        <topic>Threat actors
+          <topic>Nation-state</topic>
+          <topic>Unskilled attacker</topic>
+          <topic>Hacktivist</topic>
+          <topic>Insider threat</topic>
+          <topic>Organized crime</topic>
+          <topic>Shadow IT</topic>
+        </topic>
+        <topic>Attributes of actors
+          <topic>Internal/external</topic>
+          <topic>Resources/funding</topic>
+          <topic>Level of sophistication/capability</topic>
+        </topic>
+        <topic>Motivations
+          <topic>Data exfiltration</topic>
+          <topic>Espionage</topic>
+          <topic>Service disruption</topic>
+          <topic>Blackmail</topic>
+          <topic>Financial gain</topic>
+          <topic>Philosophical/political beliefs</topic>
+          <topic>Ethical</topic>
+          <topic>Revenge</topic>
+          <topic>Disruption/chaos</topic>
+          <topic>War</topic>
+        </topic>
+      </topic>
+      <topic>Explain common threat vectors and attack surfaces.
+        <topic>Message-based
+          <topic>Email</topic>
+          <topic>Short Message Service (SMS)</topic>
+          <topic>Instant messaging (IM)</topic>
+        </topic>
+        <topic>Image-based</topic>
+        <topic>File-based</topic>
+        <topic>Voice call</topic>
+        <topic>Removable device</topic>
+        <topic>Vulnerable software
+          <topic>Client-based vs. agentless</topic>
+        </topic>
+        <topic>Unsupported systems and applications</topic>
+        <topic>Unsecure networks
+          <topic>Wireless</topic>
+          <topic>Wired</topic>
+          <topic>Bluetooth</topic>
+        </topic>
+        <topic>Open service ports</topic>
+        <topic>Default credentials</topic>
+        <topic>Supply chain
+          <topic>Managed service providers (MSPs)</topic>
+          <topic>Vendors</topic>
+          <topic>Suppliers</topic>
+        </topic>
+        <topic>Human vectors/social engineering
+          <topic>Phishing</topic>
+          <topic>Vishing</topic>
+          <topic>Smishing</topic>
+          <topic>Misinformation/disinformation</topic>
+          <topic>Impersonation</topic>
+          <topic>Business email compromise</topic>
+          <topic>Pretexting</topic>
+          <topic>Watering hole</topic>
+          <topic>Brand impersonation</topic>
+          <topic>Typosquatting</topic>
+        </topic>
+      </topic>
+      <topic>Explain various types of vulnerabilities.
+        <topic>Application
+          <topic>Memory injection</topic>
+          <topic>Buffer overflow</topic>
+          <topic>Race conditions</topic>
+          <topic>Time-of-check (TOC)</topic>
+          <topic>Time-of-use (TOU)</topic>
+          <topic>Malicious update</topic>
+        </topic>
+        <topic>Operating system (OS)-based</topic>
+        <topic>Web-based
+          <topic>Structured Query Language injection (SQLi)</topic>
+          <topic>Cross-site scripting (XSS)</topic>
+        </topic>
+        <topic>Hardware
+          <topic>Firmware</topic>
+          <topic>End-of-life</topic>
+          <topic>Legacy</topic>
+        </topic>
+        <topic>Virtualization
+          <topic>Virtual machine (VM) escape</topic>
+          <topic>Resource reuse</topic>
+        </topic>
+        <topic>Cloud-specific</topic>
+        <topic>Supply chain
+          <topic>Service provider</topic>
+          <topic>Hardware provider</topic>
+          <topic>Software provider</topic>
+        </topic>
+        <topic>Cryptographic</topic>
+        <topic>Misconfiguration</topic>
+        <topic>Mobile device
+          <topic>Side loading</topic>
+          <topic>Jailbreaking</topic>
+        </topic>
+        <topic>Zero-day</topic>
+      </topic>
+      <topic>Given a scenario, analyze indicators of malicious activity.
+        <topic>Malware attacks
+          <topic>Ransomware</topic>
+          <topic>Trojan</topic>
+          <topic>Worm</topic>
+          <topic>Spyware</topic>
+          <topic>Bloatware</topic>
+          <topic>Virus</topic>
+          <topic>Keylogger</topic>
+          <topic>Logic bomb</topic>
+          <topic>Rootkit</topic>
+        </topic>
+        <topic>Physical attacks
+          <topic>Brute force</topic>
+          <topic>Radio frequency identification (RFID) cloning</topic>
+          <topic>Environmental</topic>
+        </topic>
+        <topic>Network attacks
+          <topic>Distributed denial-of-service (DDoS)</topic>
+          <topic>Amplified</topic>
+          <topic>Reflected</topic>
+          <topic>Domain Name System (DNS) attacks</topic>
+          <topic>Wireless</topic>
+          <topic>On-path</topic>
+          <topic>Credential replay</topic>
+          <topic>Malicious code</topic>
+        </topic>
+        <topic>Application attacks
+          <topic>Injection</topic>
+          <topic>Buffer overflow</topic>
+          <topic>Replay</topic>
+          <topic>Privilege escalation</topic>
+          <topic>Forgery</topic>
+          <topic>Directory traversal</topic>
+        </topic>
+        <topic>Cryptographic attacks
+          <topic>Downgrade</topic>
+          <topic>Collision</topic>
+          <topic>Birthday</topic>
+        </topic>
+        <topic>Password attacks
+          <topic>Spraying</topic>
+          <topic>Brute force</topic>
+        </topic>
+        <topic>Indicators
+          <topic>Account lockout</topic>
+          <topic>Concurrent session usage</topic>
+          <topic>Blocked content</topic>
+          <topic>Impossible travel</topic>
+          <topic>Resource consumption</topic>
+          <topic>Resource inaccessibility</topic>
+          <topic>Out-of-cycle logging</topic>
+          <topic>Published/documented</topic>
+          <topic>Missing logs</topic>
+        </topic>
+      </topic>
+      <topic>Explain the purpose of mitigation techniques used to secure the enterprise.
+        <topic>Segmentation</topic>
+        <topic>Access control
+          <topic>Access control list (ACL)</topic>
+          <topic>Permissions</topic>
+        </topic>
+        <topic>Application allow list</topic>
+        <topic>Isolation</topic>
+        <topic>Patching</topic>
+        <topic>Encryption</topic>
+        <topic>Monitoring</topic>
+        <topic>Least privilege</topic>
+        <topic>Configuration enforcement</topic>
+        <topic>Decommissioning</topic>
+        <topic>Hardening techniques
+          <topic>Encryption</topic>
+          <topic>Installation of endpoint protection</topic>
+          <topic>Host-based firewall</topic>
+          <topic>Host-based intrusion prevention system (HIPS)</topic>
+          <topic>Disabling ports/protocols</topic>
+          <topic>Default password changes</topic>
+          <topic>Removal of unnecessary software</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Security Architecture"  id="3">
-      <topic>Compare and contrast security implications of different architecture models.</topic>
-      <topic>Given a scenario, apply security principles to secure enterprise infrastructure.</topic>
-      <topic>Compare and contrast concepts and strategies to protect data.</topic>
-      <topic>Explain the importance of resilience and recovery in security architecture.</topic>
+      <topic>Compare and contrast security implications of different architecture models.
+        <topic>Architecture and infrastructure concepts
+          <topic>Cloud
+            <topic>Responsibility matrix</topic>
+            <topic>Hybrid considerations</topic>
+            <topic>Third-party vendors</topic>
+          </topic>
+          <topic>Infrastructure as code (IaC)</topic>
+          <topic>Serverless</topic>
+          <topic>Microservices</topic>
+          <topic>Network infrastructure
+            <topic>Physical isolation ° Air-gapped</topic>
+          </topic>
+          <topic>Logical segmentation</topic>
+          <topic>Software-defined networking (SDN)</topic>
+          <topic>On-premises</topic>
+          <topic>Centralized vs. decentralized</topic>
+          <topic>Containerization</topic>
+          <topic>Virtualization</topic>
+          <topic>IoT</topic>
+          <topic>Industrial control systems (ICS)/supervisory control and data acquisition (SCADA)</topic>
+          <topic>Real-time operating system (RTOS)</topic>
+          <topic>Embedded systems</topic>
+          <topic>High availability</topic>
+        </topic>
+        <topic>Considerations
+          <topic>Availability</topic>
+          <topic>Resilience</topic>
+          <topic>Cost</topic>
+          <topic>Responsiveness</topic>
+          <topic>Scalability</topic>
+          <topic>Ease of deployment</topic>
+          <topic>Risk transference</topic>
+          <topic>Ease of recovery</topic>
+          <topic>Patch availability</topic>
+          <topic>Inability to patch</topic>
+          <topic>Power</topic>
+          <topic>Compute</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, apply security principles to secure enterprise infrastructure.
+        <topic>Infrastructure considerations
+          <topic>Device placement</topic>
+          <topic>Security zones</topic>
+          <topic>Attack surface</topic>
+          <topic>Connectivity</topic>
+          <topic>Failure modes</topic>
+          <topic>Fail-open</topic>
+          <topic>Fail-closed</topic>
+          <topic>Device attribute</topic>
+          <topic>Active vs. passive</topic>
+          <topic>Inline vs. tap/monitor</topic>
+          <topic>Network appliances</topic>
+          <topic>Jump server</topic>
+          <topic>Proxy server</topic>
+          <topic>Intrusion prevention system (IPS)/intrusion detection system (IDS)</topic>
+          <topic>Load balancer</topic>
+          <topic>Sensors</topic>
+          <topic>Port security</topic>
+          <topic>802.1X</topic>
+          <topic>Extensible Authentication Protocol (EAP)</topic>
+          <topic>Firewall types</topic>
+          <topic>Web application firewall (WAF)</topic>
+          <topic>Unified threat management (UTM)</topic>
+          <topic>Next-generation firewall (NGFW)</topic>
+          <topic>Layer 4/Layer 7</topic>
+        </topic>
+        <topic>Secure communication/access
+          <topic>Virtual private network (VPN)</topic>
+          <topic>Remote access</topic>
+          <topic>Tunneling</topic>
+          <topic>Transport Layer Security (TLS)</topic>
+          <topic>Internet protocol security (IPSec)</topic>
+          <topic>Software-defined wide area network (SD-WAN)</topic>
+          <topic>Secure access service edge (SASE)</topic>
+          <topic>Selection of effective controls</topic>
+        </topic>
+      </topic>
+      <topic>Compare and contrast concepts and strategies to protect data.
+        <topic>Data types
+          <topic>Regulated</topic>
+          <topic>Trade secret</topic>
+          <topic>Intellectual property</topic>
+          <topic>Legal information</topic>
+          <topic>Financial information</topic>
+          <topic>Human- and non-human-readable</topic>
+        </topic>
+        <topic>Data classifications
+          <topic>Sensitive</topic>
+          <topic>Confidential</topic>
+          <topic>Public</topic>
+          <topic>Restricted</topic>
+          <topic>Private</topic>
+          <topic>Critical</topic>
+        </topic>
+        <topic>General data considerations
+          <topic>Data states</topic>
+          <topic>Data at rest</topic>
+          <topic>Data in transit</topic>
+          <topic>Data in use</topic>
+          <topic>Data sovereignty</topic>
+          <topic>Geolocation</topic>
+        </topic>
+        <topic>Methods to secure data
+          <topic>Geographic restrictions</topic>
+          <topic>Encryption</topic>
+          <topic>Hashing</topic>
+          <topic>Masking</topic>
+          <topic>Tokenization</topic>
+          <topic>Obfuscation</topic>
+          <topic>Segmentation</topic>
+          <topic>Permission restrictions</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of resilience and recovery in security architecture.
+        <topic>High availability
+          <topic>Load balancing vs. clustering</topic>
+        </topic>
+        <topic>Site considerations
+          <topic>Hot</topic>
+          <topic>Cold</topic>
+          <topic>Warm</topic>
+          <topic>Geographic dispersion</topic>
+        </topic>
+        <topic>Platform diversity</topic>
+        <topic>Multi-cloud systems</topic>
+        <topic>Continuity of operations</topic>
+        <topic>Capacity planning
+          <topic>People</topic>
+          <topic>Technology</topic>
+          <topic>Infrastructure</topic>
+        </topic>
+        <topic>Testing
+          <topic>Tabletop exercises</topic>
+          <topic>Fail over</topic>
+          <topic>Simulation</topic>
+          <topic>Parallel processing</topic>
+        </topic>
+        <topic>Backups
+          <topic>Onsite/offsite</topic>
+          <topic>Frequency</topic>
+          <topic>Encryption</topic>
+          <topic>Snapshots</topic>
+          <topic>Recovery</topic>
+          <topic>Replication</topic>
+          <topic>Journaling</topic>
+        </topic>
+        <topic>Power
+          <topic>Generators</topic>
+          <topic>Uninterruptible power supply (UPS)</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Security Operations"  id="4">
-      <topic>Given a scenario, apply common security techniques to computing resources.</topic>
-      <topic>Explain the security implications of proper hardware, software, and data asset management.</topic>
-      <topic>Explain various activities associated with vulnerability management.</topic>
-      <topic>Explain security alerting and monitoring concepts and tools.</topic>
-      <topic>Given a scenario, modify enterprise capabilities to enhance security.</topic>
-      <topic>Given a scenario, implement and maintain identity and access management.</topic>
-      <topic>Explain the importance of automation and orchestration related to secure operations.</topic>
-      <topic>Explain appropriate incident response activities.</topic>
-      <topic>Given a scenario, use data sources to support an investigation.</topic>
+      <topic>Given a scenario, apply common security techniques to computing resources.
+        <topic>Secure baselines
+          <topic>Establish</topic>
+          <topic>Deploy</topic>
+          <topic>Maintain</topic>
+        </topic>
+        <topic>Hardening targets
+          <topic>Mobile devices</topic>
+          <topic>Workstations</topic>
+          <topic>Switches</topic>
+          <topic>Routers</topic>
+          <topic>Cloud infrastructure</topic>
+          <topic>Servers</topic>
+          <topic>ICS/SCADA</topic>
+          <topic>Embedded systems</topic>
+          <topic>RTOS</topic>
+          <topic>IoT devices</topic>
+        </topic>
+        <topic>Wireless devices
+          <topic>Installation considerations</topic>
+          <topic>Site surveys</topic>
+          <topic>Heat maps</topic>
+        </topic>
+        <topic>Mobile solutions
+          <topic>Mobile device management (MDM)</topic>
+          <topic>Deployment models</topic>
+          <topic>Bring your own device (BYOD)</topic>
+          <topic>Corporate-owned, personally enabled (COPE)</topic>
+          <topic>Choose your own device (CYOD)</topic>
+          <topic>Connection methods</topic>
+          <topic>Cellular</topic>
+          <topic>Wi-Fi</topic>
+          <topic>Bluetooth</topic>
+        </topic>
+        <topic>Wireless security settings
+          <topic>Wi-Fi Protected Access 3 (WPA3)</topic>
+          <topic>AAA/Remote Authentication Dial-In User Service (RADIUS)</topic>
+          <topic>Cryptographic protocols</topic>
+          <topic>Authentication protocols</topic>
+        </topic>
+        <topic>Application security
+          <topic>Input validation</topic>
+          <topic>Secure cookies</topic>
+          <topic>Static code analysis</topic>
+          <topic>Code signing</topic>
+        </topic>
+        <topic>Sandboxing</topic>
+        <topic>Monitoring</topic>
+      </topic>
+      <topic>Explain the security implications of proper hardware, software, and data asset management.
+        <topic>Acquisition/procurement process</topic>
+        <topic>Assignment/accounting
+          <topic>Ownership</topic>
+          <topic>Classification</topic>
+        </topic>
+        <topic>Monitoring/asset tracking
+          <topic>Inventory</topic>
+          <topic>Enumeration</topic>
+        </topic>
+        <topic>Disposal/decommissioning
+          <topic>Sanitization</topic>
+          <topic>Destruction</topic>
+          <topic>Certification</topic>
+          <topic>Data retention</topic>
+        </topic>
+      </topic>
+      <topic>Explain various activities associated with vulnerability management.
+        <topic>Identification methods
+          <topic>Vulnerability scan</topic>
+          <topic>Application security</topic>
+          <topic>Static analysis</topic>
+          <topic>Dynamic analysis</topic>
+          <topic>Package monitoring</topic>
+          <topic>Threat feed</topic>
+          <topic>Open-source intelligence (OSINT)</topic>
+          <topic>Proprietary/third-party</topic>
+          <topic>Information-sharing organization</topic>
+          <topic>Dark web</topic>
+          <topic>Penetration testing</topic>
+          <topic>Responsible disclosure program</topic>
+          <topic>Bug bounty program</topic>
+          <topic>System/process audit</topic>
+        </topic>
+        <topic>Analysis
+          <topic>Confirmation</topic>
+          <topic>False positive</topic>
+          <topic>False negative</topic>
+          <topic>Prioritize</topic>
+          <topic>Common Vulnerability Scoring System (CVSS)</topic>
+          <topic>Common Vulnerability Enumeration (CVE)</topic>
+          <topic>Vulnerability classification</topic>
+          <topic>Exposure factor</topic>
+          <topic>Environmental variables</topic>
+          <topic>Industry/organizational impact</topic>
+          <topic>Risk tolerance</topic>
+        </topic>
+        <topic>Vulnerability response and remediation
+          <topic>Patching</topic>
+          <topic>Insurance</topic>
+          <topic>Segmentation</topic>
+          <topic>Compensating controls</topic>
+          <topic>Exceptions and exemptions</topic>
+        </topic>
+        <topic>Validation of remediation
+          <topic>Rescanning</topic>
+          <topic>Audit</topic>
+          <topic>Verification</topic>
+        </topic>
+        <topic>Reporting</topic>
+      </topic>
+      <topic>Explain security alerting and monitoring concepts and tools.
+        <topic>Monitoring computing resources
+          <topic>Systems</topic>
+          <topic>Applications</topic>
+          <topic>Infrastructure</topic>
+        </topic>
+        <topic>Activities
+          <topic>Log aggregation</topic>
+          <topic>Alerting</topic>
+          <topic>Scanning</topic>
+          <topic>Reporting</topic>
+          <topic>Archiving</topic>
+          <topic>Alert response and remediation/validation</topic>
+          <topic>Quarantine</topic>
+          <topic>Alert tuning</topic>
+        </topic>
+        <topic>Tools
+          <topic>Security Content Automation Protocol (SCAP)</topic>
+          <topic>Benchmarks</topic>
+          <topic>Agents/agentless</topic>
+          <topic>Security information and event management (SIEM)</topic>
+          <topic>Antivirus</topic>
+          <topic>Data loss prevention (DLP)</topic>
+          <topic>Simple Network Management Protocol (SNMP) traps</topic>
+          <topic>NetFlow</topic>
+          <topic>Vulnerability scanners</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, modify enterprise capabilities to enhance security.
+        <topic>Firewall
+          <topic>Rules</topic>
+          <topic>Access lists</topic>
+          <topic>Ports/protocols</topic>
+          <topic>Screened subnets</topic>
+        </topic>
+        <topic>IDS/IPS
+          <topic>Trends</topic>
+          <topic>Signatures</topic>
+        </topic>
+        <topic>Web filter
+          <topic>Agent-based</topic>
+          <topic>Centralized proxy</topic>
+          <topic>Universal Resource Locator (URL) scanning</topic>
+          <topic>Content categorization</topic>
+          <topic>Block rules</topic>
+          <topic>Reputation</topic>
+        </topic>
+        <topic>Operating system security
+          <topic>Group Policy</topic>
+          <topic>SELinux</topic>
+        </topic>
+        <topic>Implementation of secure protocols
+          <topic>Protocol selection</topic>
+          <topic>Port selection</topic>
+          <topic>Transport method</topic>
+        </topic>
+        <topic>DNS filtering</topic>
+        <topic>Email security
+          <topic>Domain-based Message Authentication Reporting and Conformance (DMARC)</topic>
+          <topic>DomainKeys Identified Mail (DKIM)</topic>
+          <topic>Sender Policy Framework (SPF)</topic>
+          <topic>Gateway</topic>
+        </topic>
+        <topic>File integrity monitoring</topic>
+        <topic>DLP</topic>
+        <topic>Network access control (NAC)</topic>
+        <topic>Endpoint detection and response (EDR)/extended detection and response (XDR)</topic>
+        <topic>User behavior analytics</topic>
+      </topic>
+      <topic>Given a scenario, implement and maintain identity and access management.
+        <topic>Provisioning/de-provisioning user accounts</topic>
+        <topic>Permission assignments and implications</topic>
+        <topic>Identity proofing</topic>
+        <topic>Federation</topic>
+        <topic>Single sign-on (SSO)
+          <topic>Lightweight Directory Access Protocol (LDAP)</topic>
+          <topic>Open authorization (OAuth)</topic>
+          <topic>Security Assertions Markup Language (SAML)</topic>
+        </topic>
+        <topic>Interoperability</topic>
+        <topic>Attestation</topic>
+        <topic>Access controls
+          <topic>Mandatory</topic>
+          <topic>Discretionary</topic>
+          <topic>Role-based</topic>
+          <topic>Rule-based</topic>
+          <topic>Attribute-based</topic>
+          <topic>Time-of-day restrictions</topic>
+          <topic>Least privilege</topic>
+        </topic>
+        <topic>Multifactor authentication
+          <topic>Implementations</topic>
+          <topic>Biometrics</topic>
+          <topic>Hard/soft authentication tokens</topic>
+          <topic>Security keys</topic>
+          <topic>Factors</topic>
+          <topic>Something you know</topic>
+          <topic>Something you have</topic>
+          <topic>Something you are</topic>
+          <topic>Somewhere you are</topic>
+        </topic>
+        <topic>Password concepts
+          <topic>Password best practices</topic>
+          <topic>Length</topic>
+          <topic>Complexity</topic>
+          <topic>Reuse</topic>
+          <topic>Expiration</topic>
+          <topic>Age</topic>
+          <topic>Password managers</topic>
+          <topic>Passwordless</topic>
+        </topic>
+        <topic>Privileged access management tools
+          <topic>Just-in-time permissions</topic>
+          <topic>Password vaulting</topic>
+          <topic>Ephemeral credentials</topic>
+        </topic>
+      </topic>
+      <topic>Explain the importance of automation and orchestration related to secure operations.
+        <topic>Use cases of automation and scripting
+          <topic>User provisioning</topic>
+          <topic>Resource provisioning</topic>
+          <topic>Guard rails</topic>
+          <topic>Security groups</topic>
+          <topic>Ticket creation</topic>
+          <topic>Escalation</topic>
+          <topic>Enabling/disabling services and access</topic>
+          <topic>Continuous integration and testing</topic>
+          <topic>Integrations and Application programming interfaces (APIs)</topic>
+        </topic>
+        <topic>Benefits
+          <topic>Efficiency/time saving</topic>
+          <topic>Enforcing baselines</topic>
+          <topic>Standard infrastructure configurations</topic>
+          <topic>Scaling in a secure manner</topic>
+          <topic>Employee retention</topic>
+          <topic>Reaction time</topic>
+          <topic>Workforce multiplier</topic>
+        </topic>
+        <topic>Other considerations
+          <topic>Complexity</topic>
+          <topic>Cost</topic>
+          <topic>Single point of failure</topic>
+          <topic>Technical debt</topic>
+          <topic>Ongoing supportability</topic>
+        </topic>
+      </topic>
+      <topic>Explain appropriate incident response activities.
+        <topic>Process
+          <topic>Preparation</topic>
+          <topic>Detection</topic>
+          <topic>Analysis</topic>
+          <topic>Containment</topic>
+          <topic>Eradication</topic>
+          <topic>Recovery</topic>
+          <topic>Lessons learned</topic>
+        </topic>
+        <topic>Training</topic>
+        <topic>Testing
+          <topic>Tabletop exercise</topic>
+          <topic>Simulation</topic>
+        </topic>
+        <topic>Root cause analysis</topic>
+        <topic>Threat hunting</topic>
+        <topic>Digital forensics
+          <topic>Legal hold</topic>
+          <topic>Chain of custody</topic>
+          <topic>Acquisition</topic>
+          <topic>Reporting</topic>
+          <topic>Preservation</topic>
+          <topic>E-discovery</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use data sources to support an investigation.
+        <topic>Log data
+          <topic>Firewall logs</topic>
+          <topic>Application logs</topic>
+          <topic>Endpoint logs</topic>
+          <topic>OS-specific security logs</topic>
+          <topic>IPS/IDS logs</topic>
+          <topic>Network logs</topic>
+          <topic>Metadata</topic>
+        </topic>
+        <topic>Data sources
+          <topic>Vulnerability scans</topic>
+          <topic>Automated reports</topic>
+          <topic>Dashboards</topic>
+          <topic>Packet captures</topic>
+        </topic>
+      </topic>
   </knowledgeArea>
   <knowledgeArea name="Security Program Management and Oversight"  id="5">
-      <topic>Summarize elements of effective security governance.</topic>
-      <topic>Explain elements of the risk management process.</topic>
-      <topic>Explain the processes associated with third-party risk assessment and management.</topic>
-      <topic>Summarize elements of effective security compliance.</topic>
-      <topic>Explain types and purposes of audits and assessments.</topic>
-      <topic>Given a scenario, implement security awareness practices.</topic>
+      <topic>Summarize elements of effective security governance.
+        <topic>Guidelines</topic>
+        <topic>Policies
+          <topic>Acceptable use policy (AUP)</topic>
+          <topic>Information security policies</topic>
+          <topic>Business continuity</topic>
+          <topic>Disaster recovery</topic>
+          <topic>Incident response</topic>
+          <topic>Software development lifecycle (SDLC)</topic>
+          <topic>Change management</topic>
+        </topic>
+        <topic>Standards
+          <topic>Password</topic>
+          <topic>Access control</topic>
+          <topic>Physical security</topic>
+          <topic>Encryption</topic>
+        </topic>
+        <topic>Procedures
+          <topic>Change management</topic>
+          <topic>Onboarding/offboarding</topic>
+          <topic>Playbooks</topic>
+        </topic>
+        <topic>External considerations
+          <topic>Regulatory</topic>
+          <topic>Legal</topic>
+          <topic>Industry</topic>
+          <topic>Local/regional</topic>
+          <topic>National</topic>
+          <topic>Global</topic>
+        </topic>
+        <topic>Monitoring and revision</topic>
+        <topic>Types of governance structures
+          <topic>Boards</topic>
+          <topic>Committees</topic>
+          <topic>Government entities</topic>
+          <topic>Centralized/decentralized</topic>
+        </topic>
+        <topic>Roles and responsibilities for systems and data
+          <topic>Owners</topic>
+          <topic>Controllers</topic>
+          <topic>Processors</topic>
+          <topic>Custodians/stewards</topic>
+        </topic>
+      </topic>
+      <topic>Explain elements of the risk management process.
+        <topic>Risk identification</topic>
+        <topic>Risk assessment
+          <topic>Ad hoc</topic>
+          <topic>Recurring</topic>
+          <topic>One-time</topic>
+          <topic>Continuous</topic>
+        </topic>
+        <topic>Risk analysis
+          <topic>Qualitative</topic>
+          <topic>Quantitative</topic>
+          <topic>Single loss expectancy (SLE)</topic>
+          <topic>Annualized loss expectancy (ALE)</topic>
+          <topic>Annualized rate of occurrence (ARO)</topic>
+          <topic>Probability</topic>
+          <topic>Likelihood</topic>
+          <topic>Exposure factor</topic>
+          <topic>Impact</topic>
+        </topic>
+        <topic>Risk register
+          <topic>Key risk indicators</topic>
+          <topic>Risk owners</topic>
+          <topic>Risk threshold</topic>
+        </topic>
+        <topic>Risk tolerance</topic>
+        <topic>Risk appetite
+          <topic>Expansionary</topic>
+          <topic>Conservative</topic>
+          <topic>Neutral</topic>
+        </topic>
+        <topic>Risk management strategies
+          <topic>Transfer</topic>
+          <topic>Accept</topic>
+          <topic>Exemption</topic>
+          <topic>Exception</topic>
+          <topic>Avoid</topic>
+          <topic>Mitigate</topic>
+        </topic>
+        <topic>Risk reporting</topic>
+        <topic>Business impact analysis
+          <topic>Recovery time objective (RTO)</topic>
+          <topic>Recovery point objective (RPO)</topic>
+          <topic>Mean time to repair (MTTR)</topic>
+          <topic>Mean time between failures (MTBF)</topic>
+        </topic>
+      </topic>
+      <topic>Explain the processes associated with third-party risk assessment and management.
+        <topic>Vendor assessment
+          <topic>Penetration testing</topic>
+          <topic>Right-to-audit clause</topic>
+          <topic>Evidence of internal audits</topic>
+          <topic>Independent assessments</topic>
+          <topic>Supply chain analysis</topic>
+        </topic>
+        <topic>Vendor selection
+          <topic>Due diligence</topic>
+          <topic>Conflict of interest</topic>
+        </topic>
+        <topic>Agreement types
+          <topic>Service-level agreement (SLA)</topic>
+          <topic>Memorandum of agreement (MOA)</topic>
+          <topic>Memorandum of understanding (MOU)</topic>
+          <topic>Master service agreement (MSA)</topic>
+          <topic>Work order (WO)/statement of work (SOW)</topic>
+          <topic>Non-disclosure agreement (NDA)</topic>
+          <topic>Business partners agreement (BPA)</topic>
+        </topic>
+        <topic>Vendor monitoring</topic>
+        <topic>Questionnaires</topic>
+        <topic>Rules of engagement</topic>
+      </topic>
+      <topic>Summarize elements of effective security compliance.
+        <topic>Compliance reporting
+          <topic>Internal</topic>
+          <topic>External</topic>
+        </topic>
+        <topic>Consequences of non-compliance
+          <topic>Fines</topic>
+          <topic>Sanctions</topic>
+          <topic>Reputational damage</topic>
+          <topic>Loss of license</topic>
+          <topic>Contractual impacts</topic>
+        </topic>
+        <topic>Compliance monitoring
+          <topic>Due diligence/care</topic>
+          <topic>Attestation and acknowledgement</topic>
+          <topic>Internal and external</topic>
+          <topic>Automation</topic>
+        </topic>
+        <topic>Privacy
+          <topic>Legal implications</topic>
+          <topic>Local/regional</topic>
+          <topic>National</topic>
+          <topic>Global</topic>
+          <topic>Data subject</topic>
+          <topic>Controller vs. processor</topic>
+          <topic>Ownership</topic>
+          <topic>Data inventory and retention</topic>
+          <topic>Right to be forgotten</topic>
+        </topic>
+      </topic>
+      <topic>Explain types and purposes of audits and assessments.
+        <topic>Attestation</topic>
+        <topic>Internal
+          <topic>Compliance</topic>
+          <topic>Audit committee</topic>
+          <topic>Self-assessments</topic>
+        </topic>
+        <topic>External
+          <topic>Regulatory</topic>
+          <topic>Examinations</topic>
+          <topic>Assessment</topic>
+          <topic>Independent third-party audit</topic>
+        </topic>
+        <topic>Penetration testing
+          <topic>Physical</topic>
+          <topic>Offensive</topic>
+          <topic>Defensive</topic>
+          <topic>Integrated</topic>
+          <topic>Known environment</topic>
+          <topic>Partially known environment</topic>
+          <topic>Unknown environment</topic>
+          <topic>Reconnaissance</topic>
+          <topic>Passive</topic>
+          <topic>Active</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, implement security awareness practices.
+        <topic>Phishing
+          <topic>Campaigns</topic>
+          <topic>Recognizing a phishing attempt</topic>
+          <topic>Responding to reported suspicious messages</topic>
+        </topic>
+        <topic>Anomalous behavior recognition
+          <topic>Risky</topic>
+          <topic>Unexpected</topic>
+          <topic>Unintentional</topic>
+        </topic>
+        <topic>User guidance and training
+          <topic>Policy/handbooks</topic>
+          <topic>Situational awareness</topic>
+          <topic>Insider threat</topic>
+          <topic>Password management</topic>
+          <topic>Removable media and cables</topic>
+          <topic>Social engineering</topic>
+          <topic>Operational security</topic>
+          <topic>Hybrid/remote work environments</topic>
+        </topic>
+        <topic>Reporting and monitoring
+          <topic>Initial</topic>
+          <topic>Recurring</topic>
+        </topic>
+        <topic>Development</topic>
+        <topic>Execution</topic>
+      </topic>
   </knowledgeArea>
 </curriculumStandard>
