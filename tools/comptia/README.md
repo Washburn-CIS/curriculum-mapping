@@ -3,8 +3,12 @@
 `comptia_objectives.py` turns a CompTIA exam objectives PDF into a standard
 definition: domains become knowledge areas, objectives become topics, and the
 bulleted content examples become nested sub-topics. It handles both the
-multi-column layout (SY0-701, CS0-003, PT0-003, CY0-001) and the single-column
+multi-column layout (SY0-701, CS0-003, PT0-003, CY0-001, N10-009) and the single-column
 one with separate bullet glyphs (SY0-801). Use `--dump` to print the tree for checking.
+
+Tables of three or more rows (e.g. the protocol/port table in N10-009 1.4)
+become one sub-topic with a child per row. Text the script cannot place is
+reported as a warning rather than silently dropped.
 
 Requires `pdftotext` (poppler) and PyMuPDF (`pip install pymupdf`). The PDFs
 themselves are not kept in the repository.
@@ -27,6 +31,9 @@ python3 -P tools/comptia/comptia_objectives.py "references/CompTIA PenTest+ PT0-
 python3 -P tools/comptia/comptia_objectives.py "references/CompTIA SecAI+ CY0-001 Exam Objectives (4.0)-1.pdf" \
     standards/secai+001.xml --name "CompTIA SecAI+ CY0-001 Exam Objectives" --version 001 \
     --url https://www.comptia.org/certifications/secai
+python3 -P tools/comptia/comptia_objectives.py "references/CompTIA Network+ N10-009 Exam Objectives (5.0).pdf" \
+    standards/network+009.xml --name "CompTIA Network+ N10-009 Exam Objectives" --version 009 \
+    --url https://www.comptia.org/certifications/network
 ```
 
 Checks worth doing on a new PDF (new layouts tend to bring new bullet glyphs;

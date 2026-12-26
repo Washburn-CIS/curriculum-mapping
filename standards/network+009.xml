@@ -1,0 +1,724 @@
+<curriculumStandard
+        xmlns="https://csmp.missouriwestern.edu"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://csmp.missouriwestern.edu/xml/curriculum/standard.xsd">
+  <name>CompTIA Network+ N10-009 Exam Objectives</name>
+  <body>CompTIA</body>
+  <version>009</version>
+  <documentUrl>https://www.comptia.org/certifications/network</documentUrl>
+  <knowledgeArea name="Networking Concepts"  id="1">
+      <topic>Explain concepts related to the Open Systems Interconnection (OSI) reference model.
+        <topic>Layer 1 - Physical</topic>
+        <topic>Layer 2 - Data link</topic>
+        <topic>Layer 3 - Network</topic>
+        <topic>Layer 4 - Transport</topic>
+        <topic>Layer 5 - Session</topic>
+        <topic>Layer 6 - Presentation</topic>
+        <topic>Layer 7 - Application</topic>
+      </topic>
+      <topic>Compare and contrast networking appliances, applications, and functions.
+        <topic>Physical and virtual appliances
+          <topic>Router</topic>
+          <topic>Switch</topic>
+          <topic>Firewall</topic>
+          <topic>Intrusion detection system (IDS)/intrusion prevention system (IPS)</topic>
+          <topic>Load balancer</topic>
+          <topic>Proxy</topic>
+          <topic>Network-attached storage (NAS)</topic>
+          <topic>Storage area network (SAN)</topic>
+          <topic>Wireless
+            <topic>Access point (AP)</topic>
+            <topic>Controller</topic>
+          </topic>
+        </topic>
+        <topic>Applications
+          <topic>Content delivery network (CDN)</topic>
+        </topic>
+        <topic>Functions
+          <topic>Virtual private network (VPN)</topic>
+          <topic>Quality of service (QoS)</topic>
+          <topic>Time to live (TTL)</topic>
+        </topic>
+      </topic>
+      <topic>Summarize cloud concepts and connectivity options.
+        <topic>Network functions virtualization (NFV)</topic>
+        <topic>Virtual private cloud (VPC)</topic>
+        <topic>Network security groups</topic>
+        <topic>Network security lists</topic>
+        <topic>Cloud gateways
+          <topic>Internet gateway</topic>
+          <topic>Network address translation (NAT) gateway</topic>
+        </topic>
+        <topic>Cloud connectivity options
+          <topic>VPN</topic>
+          <topic>Direct Connect</topic>
+        </topic>
+        <topic>Deployment models
+          <topic>Public</topic>
+          <topic>Private</topic>
+          <topic>Hybrid</topic>
+        </topic>
+        <topic>Service models
+          <topic>Software as a service (SaaS)</topic>
+          <topic>Infrastructure as a service (IaaS)</topic>
+          <topic>Platform as a service (PaaS)</topic>
+        </topic>
+        <topic>Scalability</topic>
+        <topic>Elasticity</topic>
+        <topic>Multitenancy</topic>
+      </topic>
+      <topic>Explain common networking ports, protocols, services, and traffic types.
+        <topic>Protocols / Ports
+          <topic>File Transfer Protocol (FTP): 20/21</topic>
+          <topic>Secure File Transfer Protocol (SFTP): 22</topic>
+          <topic>Secure Shell (SSH): 22</topic>
+          <topic>Telnet: 23</topic>
+          <topic>Simple Mail Transfer Protocol (SMTP): 25</topic>
+          <topic>Domain Name System (DNS): 53</topic>
+          <topic>Dynamic Host Configuration Protocol (DHCP): 67/68</topic>
+          <topic>Trivial File Transfer Protocol (TFTP): 69</topic>
+          <topic>Hypertext Transfer Protocol (HTTP): 80</topic>
+          <topic>Network Time Protocol (NTP): 123</topic>
+          <topic>Simple Network Management Protocol (SNMP): 161/162</topic>
+          <topic>Lightweight Directory Access Protocol (LDAP): 389</topic>
+          <topic>Hypertext Transfer Protocol Secure (HTTPS): 443</topic>
+          <topic>Server Message Block (SMB): 445</topic>
+          <topic>Syslog: 514</topic>
+          <topic>Simple Mail Transfer Protocol Secure (SMTPS): 587</topic>
+          <topic>Lightweight Directory Access Protocol over SSL (LDAPS): 636</topic>
+          <topic>Structured Query Language (SQL) Server: 1433</topic>
+          <topic>Remote Desktop Protocol (RDP): 3389</topic>
+          <topic>Session Initiation Protocol (SIP): 5060/5061</topic>
+        </topic>
+        <topic>Internet Protocol (IP) types
+          <topic>Internet Control Message Protocol (ICMP)</topic>
+          <topic>Transmission Control Protocol (TCP)</topic>
+          <topic>User Datagram Protocol (UDP)</topic>
+          <topic>Generic Routing Encapsulation (GRE)</topic>
+          <topic>Internet Protocol Security (IPSec)
+            <topic>Authentication Header (AH)</topic>
+            <topic>Encapsulating Security Payload (ESP)</topic>
+            <topic>Internet Key Exchange (IKE)</topic>
+          </topic>
+        </topic>
+        <topic>Traffic types
+          <topic>Unicast</topic>
+          <topic>Multicast</topic>
+          <topic>Anycast</topic>
+          <topic>Broadcast</topic>
+        </topic>
+      </topic>
+      <topic>Compare and contrast transmission media and transceivers.
+        <topic>Wireless
+          <topic>802.11 standards</topic>
+          <topic>Cellular</topic>
+          <topic>Satellite</topic>
+        </topic>
+        <topic>Wired
+          <topic>802.3 standards</topic>
+          <topic>Single-mode vs. multimode fiber</topic>
+          <topic>Direct attach copper (DAC) cable
+            <topic>Twinaxial cable</topic>
+          </topic>
+          <topic>Coaxial cable</topic>
+          <topic>Cable speeds</topic>
+          <topic>Plenum vs. non-plenum cable</topic>
+        </topic>
+        <topic>Transceivers
+          <topic>Protocol
+            <topic>Ethernet</topic>
+            <topic>Fibre Channel (FC)</topic>
+          </topic>
+          <topic>Form factors
+            <topic>Small form-factor pluggable (SFP)</topic>
+            <topic>Quad small form-factor pluggable (QSFP)</topic>
+          </topic>
+        </topic>
+        <topic>Connector types
+          <topic>Subscriber connector (SC)</topic>
+          <topic>Local connector (LC)</topic>
+          <topic>Straight tip (ST)</topic>
+          <topic>Multi-fiber push on (MPO)</topic>
+          <topic>Registered jack (RJ)11</topic>
+          <topic>RJ45</topic>
+          <topic>F-type</topic>
+          <topic>Bayonet Neill–Concelman (BNC)</topic>
+        </topic>
+      </topic>
+      <topic>Compare and contrast network topologies, architectures, and types.
+        <topic>Mesh</topic>
+        <topic>Hybrid</topic>
+        <topic>Star/hub and spoke</topic>
+        <topic>Spine and leaf</topic>
+        <topic>Point to point</topic>
+        <topic>Three-tier hierarchical model
+          <topic>Core</topic>
+          <topic>Distribution</topic>
+          <topic>Access</topic>
+        </topic>
+        <topic>Collapsed core</topic>
+        <topic>Traffic flows
+          <topic>North-south</topic>
+          <topic>East-west</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use appropriate IPv4 network addressing.
+        <topic>Public vs. private
+          <topic>Automatic Private IP Addressing (APIPA)</topic>
+          <topic>RFC1918</topic>
+          <topic>Loopback/localhost</topic>
+        </topic>
+        <topic>Subnetting
+          <topic>Variable Length Subnet Mask (VLSM)</topic>
+          <topic>Classless Inter-domain Routing (CIDR)</topic>
+        </topic>
+        <topic>IPv4 address classes
+          <topic>Class A</topic>
+          <topic>Class B</topic>
+          <topic>Class C</topic>
+          <topic>Class D</topic>
+          <topic>Class E</topic>
+        </topic>
+      </topic>
+      <topic>Summarize evolving use cases for modern network environments.
+        <topic>Software-defined network (SDN) and software-defined wide area network (SD-WAN)
+          <topic>Application aware</topic>
+          <topic>Zero-touch provisioning</topic>
+          <topic>Transport agnostic</topic>
+          <topic>Central policy management</topic>
+        </topic>
+        <topic>Virtual Extensible Local Area Network (VXLAN)
+          <topic>Data center interconnect (DCI)</topic>
+          <topic>Layer 2 encapsulation</topic>
+        </topic>
+        <topic>Zero trust architecture (ZTA)
+          <topic>Policy-based authentication</topic>
+          <topic>Authorization</topic>
+          <topic>Least privilege access</topic>
+        </topic>
+        <topic>Secure Access Secure Edge (SASE)/Security Service Edge (SSE)</topic>
+        <topic>Infrastructure as code (IaC)
+          <topic>Automation
+            <topic>Playbooks/templates/reusable tasks</topic>
+            <topic>Configuration drift/compliance</topic>
+            <topic>Upgrades</topic>
+            <topic>Dynamic inventories</topic>
+          </topic>
+          <topic>Source control
+            <topic>Version control</topic>
+            <topic>Central repository</topic>
+            <topic>Conflict identification</topic>
+            <topic>Branching</topic>
+          </topic>
+        </topic>
+        <topic>IPv6 addressing
+          <topic>Mitigating address exhaustion</topic>
+          <topic>Compatibility requirements
+            <topic>Tunneling</topic>
+            <topic>Dual stack</topic>
+            <topic>NAT64</topic>
+          </topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="Network Implementation"  id="2">
+      <topic>Explain characteristics of routing technologies.
+        <topic>Static routing</topic>
+        <topic>Dynamic routing
+          <topic>Border Gateway Protocol (BGP)</topic>
+          <topic>Enhanced Interior Gateway Routing Protocol (EIGRP)</topic>
+          <topic>Open Shortest Path First (OSPF)</topic>
+        </topic>
+        <topic>Route selection
+          <topic>Administrative distance</topic>
+          <topic>Prefix length</topic>
+          <topic>Metric</topic>
+        </topic>
+        <topic>Address translation
+          <topic>NAT</topic>
+          <topic>Port address translation (PAT)</topic>
+        </topic>
+        <topic>First Hop Redundancy Protocol (FHRP)</topic>
+        <topic>Virtual IP (VIP)</topic>
+        <topic>Subinterfaces</topic>
+      </topic>
+      <topic>Given a scenario, configure switching technologies and features.
+        <topic>Virtual Local Area Network (VLAN)
+          <topic>VLAN database</topic>
+          <topic>Switch Virtual Interface (SVI)</topic>
+        </topic>
+        <topic>Interface configuration
+          <topic>Native VLAN</topic>
+          <topic>Voice VLAN</topic>
+          <topic>802.1Q tagging</topic>
+          <topic>Link aggregation</topic>
+          <topic>Speed</topic>
+          <topic>Duplex</topic>
+        </topic>
+        <topic>Spanning tree</topic>
+        <topic>Maximum transmission unit (MTU)
+          <topic>Jumbo frames</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, select and configure wireless devices and technologies.
+        <topic>Channels
+          <topic>Channel width</topic>
+          <topic>Non-overlapping channels</topic>
+          <topic>Regulatory impacts
+            <topic>802.11h</topic>
+          </topic>
+        </topic>
+        <topic>Frequency options
+          <topic>2.4GHz</topic>
+          <topic>5GHz</topic>
+          <topic>6GHz</topic>
+          <topic>Band steering</topic>
+        </topic>
+        <topic>Service set identifier (SSID)
+          <topic>Basic service set identifier (BSSID)</topic>
+          <topic>Extended service set identifier (ESSID)</topic>
+        </topic>
+        <topic>Network types
+          <topic>Mesh networks</topic>
+          <topic>Ad hoc</topic>
+          <topic>Point to point</topic>
+          <topic>Infrastructure</topic>
+        </topic>
+        <topic>Encryption
+          <topic>Wi-Fi Protected Access 2 (WPA2)</topic>
+          <topic>WPA3</topic>
+        </topic>
+        <topic>Guest networks
+          <topic>Captive portals</topic>
+        </topic>
+        <topic>Authentication
+          <topic>Pre-shared key (PSK) vs. Enterprise</topic>
+        </topic>
+        <topic>Antennas
+          <topic>Omnidirectional vs. directional</topic>
+        </topic>
+        <topic>Autonomous vs. lightweight access point</topic>
+      </topic>
+      <topic>Explain important factors of physical installations.
+        <topic>Important installation implications
+          <topic>Locations
+            <topic>Intermediate distribution frame (IDF)</topic>
+            <topic>Main distribution frame (MDF)</topic>
+          </topic>
+          <topic>Rack size</topic>
+          <topic>Port-side exhaust/intake</topic>
+          <topic>Cabling
+            <topic>Patch panel</topic>
+            <topic>Fiber distribution panel</topic>
+          </topic>
+          <topic>Lockable</topic>
+        </topic>
+        <topic>Power
+          <topic>Uninterruptible power supply (UPS)</topic>
+          <topic>Power distribution unit (PDU)</topic>
+          <topic>Power load</topic>
+          <topic>Voltage</topic>
+        </topic>
+        <topic>Environmental factors
+          <topic>Humidity</topic>
+          <topic>Fire suppression</topic>
+          <topic>Temperature</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="Network Operations"  id="3">
+      <topic>Explain the purpose of organizational processes and procedures.
+        <topic>Documentation
+          <topic>Physical vs. logical diagrams</topic>
+          <topic>Rack diagrams</topic>
+          <topic>Cable maps and diagrams</topic>
+          <topic>Network diagrams
+            <topic>Layer 1</topic>
+            <topic>Layer 2</topic>
+            <topic>Layer 3</topic>
+          </topic>
+          <topic>Asset inventory
+            <topic>Hardware</topic>
+            <topic>Software</topic>
+            <topic>Licensing</topic>
+            <topic>Warranty support</topic>
+          </topic>
+          <topic>IP address management (IPAM)</topic>
+          <topic>Service-level agreement (SLA)</topic>
+          <topic>Wireless survey/heat map</topic>
+        </topic>
+        <topic>Life-cycle management
+          <topic>End-of-life (EOL)</topic>
+          <topic>End-of-support (EOS)</topic>
+          <topic>Software management
+            <topic>Patches and bug fixes</topic>
+            <topic>Operating system (OS)</topic>
+            <topic>Firmware</topic>
+          </topic>
+          <topic>Decommissioning</topic>
+        </topic>
+        <topic>Change management
+          <topic>Request process tracking/service request</topic>
+        </topic>
+        <topic>Configuration management
+          <topic>Production configuration</topic>
+          <topic>Backup configuration</topic>
+          <topic>Baseline/golden configuration</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use network monitoring technologies.
+        <topic>Methods
+          <topic>SNMP
+            <topic>Traps
+              <topic>Management information base (MIB)</topic>
+              <topic>Versions
+                <topic>v2c</topic>
+                <topic>v3</topic>
+              </topic>
+            </topic>
+            <topic>Community strings</topic>
+            <topic>Authentication</topic>
+          </topic>
+          <topic>Flow data</topic>
+          <topic>Packet capture</topic>
+          <topic>Baseline metrics
+            <topic>Anomaly alerting/notification</topic>
+          </topic>
+          <topic>Log aggregation
+            <topic>Syslog collector</topic>
+            <topic>Security information and event management (SIEM)</topic>
+          </topic>
+          <topic>Application programming interface (API) integration</topic>
+          <topic>Port mirroring</topic>
+        </topic>
+        <topic>Solutions
+          <topic>Network discovery
+            <topic>Ad hoc</topic>
+            <topic>Scheduled</topic>
+          </topic>
+          <topic>Traffic analysis</topic>
+          <topic>Performance monitoring</topic>
+          <topic>Availability monitoring</topic>
+          <topic>Configuration monitoring</topic>
+        </topic>
+      </topic>
+      <topic>Explain disaster recovery (DR) concepts.
+        <topic>DR metrics
+          <topic>Recovery point objective (RPO)</topic>
+          <topic>Recovery time objective (RTO)</topic>
+          <topic>Mean time to repair (MTTR)</topic>
+          <topic>Mean time between failures (MTBF)</topic>
+        </topic>
+        <topic>DR sites
+          <topic>Cold site</topic>
+          <topic>Warm site</topic>
+          <topic>Hot site</topic>
+        </topic>
+        <topic>High-availability approaches
+          <topic>Active-active</topic>
+          <topic>Active-passive</topic>
+        </topic>
+        <topic>Testing
+          <topic>Tabletop exercises</topic>
+          <topic>Validation tests</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, implement IPv4 and IPv6 network services.
+        <topic>Dynamic addressing
+          <topic>DHCP
+            <topic>Reservations</topic>
+            <topic>Scope</topic>
+            <topic>Lease time</topic>
+            <topic>Options</topic>
+            <topic>Relay/IP helper</topic>
+            <topic>Exclusions</topic>
+          </topic>
+          <topic>Stateless address autoconfiguration (SLAAC)</topic>
+        </topic>
+        <topic>Name resolution
+          <topic>DNS
+            <topic>Domain Name Security Extensions (DNSSEC)</topic>
+            <topic>DNS over HTTPS (DoH) and DNS over TLS (DoT)</topic>
+            <topic>Record types
+              <topic>Address (A)</topic>
+              <topic>AAAA</topic>
+              <topic>Canonical name (CNAME)</topic>
+              <topic>Mail exchange (MX)</topic>
+              <topic>Text (TXT)</topic>
+              <topic>Nameserver (NS)</topic>
+              <topic>Pointer (PTR)</topic>
+            </topic>
+            <topic>Zone types
+              <topic>Forward</topic>
+              <topic>Reverse</topic>
+            </topic>
+            <topic>Authoritative vs. non-authoritative</topic>
+            <topic>Primary vs. secondary</topic>
+            <topic>Recursive</topic>
+          </topic>
+          <topic>Hosts file</topic>
+        </topic>
+        <topic>Time protocols
+          <topic>NTP</topic>
+          <topic>Precision Time Protocol (PTP)</topic>
+          <topic>Network Time Security (NTS)</topic>
+        </topic>
+      </topic>
+      <topic>Compare and contrast network access and management methods.
+        <topic>Site-to-site VPN</topic>
+        <topic>Client-to-site VPN
+          <topic>Clientless</topic>
+          <topic>Split tunnel vs. full tunnel</topic>
+        </topic>
+        <topic>Connection methods
+          <topic>SSH</topic>
+          <topic>Graphical user interface (GUI)</topic>
+          <topic>API</topic>
+          <topic>Console</topic>
+        </topic>
+        <topic>Jump box/host</topic>
+        <topic>In-band vs. out-of-band management</topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="Network Security"  id="4">
+      <topic>Explain the importance of basic network security concepts.
+        <topic>Logical security
+          <topic>Encryption
+            <topic>Data in transit</topic>
+            <topic>Data at rest</topic>
+          </topic>
+          <topic>Certificates
+            <topic>Public key infrastructure (PKI)</topic>
+            <topic>Self-signed</topic>
+          </topic>
+          <topic>Identity and access management (IAM)
+            <topic>Authentication
+              <topic>Multifactor authentication (MFA)</topic>
+              <topic>Single sign-on (SSO)</topic>
+              <topic>Remote Authentication Dial-in User Service (RADIUS)</topic>
+              <topic>LDAP</topic>
+              <topic>Security Assertion Markup Language (SAML)</topic>
+              <topic>Terminal Access Controller Access Control System Plus (TACACS+)</topic>
+              <topic>Time-based authentication</topic>
+            </topic>
+            <topic>Authorization
+              <topic>Least privilege</topic>
+              <topic>Role-based access control</topic>
+            </topic>
+          </topic>
+          <topic>Geofencing</topic>
+        </topic>
+        <topic>Physical security
+          <topic>Camera</topic>
+          <topic>Locks</topic>
+        </topic>
+        <topic>Deception technologies
+          <topic>Honeypot</topic>
+          <topic>Honeynet</topic>
+        </topic>
+        <topic>Common security terminology
+          <topic>Risk</topic>
+          <topic>Vulnerability</topic>
+          <topic>Exploit</topic>
+          <topic>Threat</topic>
+          <topic>Confidentiality, Integrity, and Availability (CIA) triad</topic>
+        </topic>
+        <topic>Audits and regulatory compliance
+          <topic>Data locality</topic>
+          <topic>Payment Card Industry Data Security Standards (PCI DSS)</topic>
+          <topic>General Data Protection Regulation (GDPR)</topic>
+        </topic>
+        <topic>Network segmentation enforcement
+          <topic>Internet of Things (IoT) and Industrial Internet of Things (IIoT)</topic>
+          <topic>Supervisory control and data acquisition (SCADA), industrial control System (ICS), operational technology (OT)</topic>
+          <topic>Guest</topic>
+          <topic>Bring your own device (BYOD)</topic>
+        </topic>
+      </topic>
+      <topic>Summarize various types of attacks and their impact to the network.
+        <topic>Denial-of-service (DoS)/distributed denial-of-service (DDoS)</topic>
+        <topic>VLAN hopping</topic>
+        <topic>Media Access Control (MAC) flooding</topic>
+        <topic>Address Resolution Protocol (ARP) poisoning</topic>
+        <topic>ARP spoofing</topic>
+        <topic>DNS poisoning</topic>
+        <topic>DNS spoofing</topic>
+        <topic>Rogue devices and services
+          <topic>DHCP</topic>
+          <topic>AP</topic>
+        </topic>
+        <topic>Evil twin</topic>
+        <topic>On-path attack</topic>
+        <topic>Social engineering
+          <topic>Phishing</topic>
+          <topic>Dumpster diving</topic>
+          <topic>Shoulder surfing</topic>
+          <topic>Tailgating</topic>
+        </topic>
+        <topic>Malware</topic>
+      </topic>
+      <topic>Given a scenario, apply network security features, defense techniques, and solutions.
+        <topic>Device hardening
+          <topic>Disable unused ports and services</topic>
+          <topic>Change default passwords</topic>
+        </topic>
+        <topic>Network access control (NAC)
+          <topic>Port security</topic>
+          <topic>802.1X</topic>
+          <topic>MAC filtering</topic>
+        </topic>
+        <topic>Key management</topic>
+        <topic>Security rules
+          <topic>Access control list (ACL)</topic>
+          <topic>Uniform Resource Locator (URL) filtering</topic>
+          <topic>Content filtering</topic>
+        </topic>
+        <topic>Zones
+          <topic>Trusted vs. untrusted</topic>
+          <topic>Screened subnet</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+  <knowledgeArea name="Network Troubleshooting"  id="5">
+      <topic>Explain the troubleshooting methodology.
+        <topic>Identify the problem
+          <topic>Gather information</topic>
+          <topic>Question users</topic>
+          <topic>Identify symptoms</topic>
+          <topic>Determine if anything has changed</topic>
+          <topic>Duplicate the problem, if possible</topic>
+          <topic>Approach multiple problems individually</topic>
+        </topic>
+        <topic>Establish a theory of probable cause
+          <topic>Question the obvious</topic>
+          <topic>Consider multiple approaches
+            <topic>Top-to-bottom/bottom-to-top OSI model</topic>
+            <topic>Divide and conquer</topic>
+          </topic>
+        </topic>
+        <topic>Test the theory to determine the cause
+          <topic>If theory is confirmed, determine next steps to resolve problem</topic>
+          <topic>If theory is not confirmed, establish a new theory or escalate</topic>
+        </topic>
+        <topic>Establish a plan of action to resolve the problem and identify potential effects</topic>
+        <topic>Implement the solution or escalate as necessary</topic>
+        <topic>Verify full system functionality and implement preventive measures if applicable</topic>
+        <topic>Document findings, actions, outcomes, and lessons learned throughout the process</topic>
+      </topic>
+      <topic>Given a scenario, troubleshoot common cabling and physical interface issues.
+        <topic>Cable issues
+          <topic>Incorrect cable
+            <topic>Single mode vs. multimode</topic>
+            <topic>Category 5/6/7/8</topic>
+            <topic>Shielded twisted pair (STP) vs. unshielded twisted pair (UTP)</topic>
+          </topic>
+          <topic>Signal degradation
+            <topic>Crosstalk</topic>
+            <topic>Interference</topic>
+            <topic>Attenuation</topic>
+          </topic>
+          <topic>Improper termination</topic>
+          <topic>Transmitter (TX)/Receiver (RX) transposed</topic>
+        </topic>
+        <topic>Interface issues
+          <topic>Increasing interface counters
+            <topic>Cyclic redundancy check (CRC)</topic>
+            <topic>Runts</topic>
+            <topic>Giants</topic>
+            <topic>Drops</topic>
+          </topic>
+          <topic>Port status
+            <topic>Error disabled</topic>
+            <topic>Administratively down</topic>
+            <topic>Suspended</topic>
+          </topic>
+        </topic>
+        <topic>Hardware issues
+          <topic>Power over Ethernet (PoE)
+            <topic>Power budget exceeded</topic>
+            <topic>Incorrect standard</topic>
+          </topic>
+          <topic>Transceivers
+            <topic>Mismatch
+              <topic>Signal strength</topic>
+            </topic>
+          </topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, troubleshoot common issues with network services.
+        <topic>Switching issues
+          <topic>STP
+            <topic>Network loops</topic>
+            <topic>Root bridge selection</topic>
+            <topic>Port roles</topic>
+            <topic>Port states</topic>
+          </topic>
+          <topic>Incorrect VLAN assignment</topic>
+          <topic>ACLs</topic>
+        </topic>
+        <topic>Route selection
+          <topic>Routing table</topic>
+          <topic>Default routes</topic>
+        </topic>
+        <topic>Address pool exhaustion</topic>
+        <topic>Incorrect default gateway</topic>
+        <topic>Incorrect IP address
+          <topic>Duplicate IP address</topic>
+        </topic>
+        <topic>Incorrect subnet mask</topic>
+      </topic>
+      <topic>Given a scenario, troubleshoot common performance issues.
+        <topic>Congestion/contention</topic>
+        <topic>Bottlenecking</topic>
+        <topic>Bandwidth
+          <topic>Throughput capacity</topic>
+        </topic>
+        <topic>Latency</topic>
+        <topic>Packet loss</topic>
+        <topic>Jitter</topic>
+        <topic>Wireless
+          <topic>Interference
+            <topic>Channel overlap</topic>
+          </topic>
+          <topic>Signal degradation or loss</topic>
+          <topic>Insufficient wireless coverage</topic>
+          <topic>Client disassociation issues</topic>
+          <topic>Roaming misconfiguration</topic>
+        </topic>
+      </topic>
+      <topic>Given a scenario, use the appropriate tool or protocol to solve networking issues.
+        <topic>Software tools
+          <topic>Protocol analyzer</topic>
+          <topic>Command line
+            <topic>ping</topic>
+            <topic>traceroute/tracert</topic>
+            <topic>nslookup</topic>
+            <topic>tcpdump</topic>
+            <topic>dig</topic>
+            <topic>netstat</topic>
+            <topic>ip/ifconfig/ipconfig</topic>
+            <topic>arp</topic>
+          </topic>
+          <topic>Nmap</topic>
+          <topic>Link Layer Discovery Protocol (LLDP)/Cisco Discovery Protocol (CDP)</topic>
+          <topic>Speed tester</topic>
+        </topic>
+        <topic>Hardware tools
+          <topic>Toner</topic>
+          <topic>Cable tester</topic>
+          <topic>Taps</topic>
+          <topic>Wi-Fi analyzer</topic>
+          <topic>Visual fault locator</topic>
+        </topic>
+        <topic>Basic networking device commands
+          <topic>show mac-address-table</topic>
+          <topic>show route</topic>
+          <topic>show interface</topic>
+          <topic>show config</topic>
+          <topic>show arp</topic>
+          <topic>show vlan</topic>
+          <topic>show power</topic>
+        </topic>
+      </topic>
+  </knowledgeArea>
+</curriculumStandard>

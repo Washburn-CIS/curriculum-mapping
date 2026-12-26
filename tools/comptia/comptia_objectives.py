@@ -32,7 +32,7 @@ import pymupdf
 # Bullet glyphs seen so far. "−" is U+2212; "գ" and "ը" are substituted-font glyphs (PT0-003);
 # any private-use character (U+E000-U+F8FF, e.g. Wingdings) is treated as a bullet too.
 # Keep "-" last: BULLET_CLASS is used inside regex character classes.
-BULLETS = "•o♦▪◦°−գը-"
+BULLETS = "•o♦▪◦°‣−գը-"
 BULLET_CLASS = BULLETS[:-1] + "\ue000-\uf8ff-"
 
 
@@ -196,6 +196,7 @@ def build(pdf):
         for k, (obj, ytop) in enumerate(segments):
             ybot = segments[k + 1][1] if k + 1 < len(segments) else 1e9
             seg = [it for it in p["items"] if ytop < it["y"] < ybot]
+            seg = extract_tables(seg)
             seg.sort(key=lambda it: (grid.get((round(it["x"]), it["glyph"]), (round(it["x"]), 0))[0] if it["new"]
                                      else nearest_col(grid, it["x"]), it["y"]))
             stack = []  # (level, node)
@@ -203,8 +204,8 @@ def build(pdf):
                 if obj is None:
                     continue
                 if it["new"]:
-                    lv = grid.get((round(it["x"]), it["glyph"]), (0, 0))[1]
-                    node = {"text": it["text"], "children": []}
+                    lv = 0 if it.get("table") else grid.get((round(it["x"]), it["glyph"]), (0, 0))[1]
+                    node = {"text": it["text"], "children": list(it.get("table") or [])}
                     while stack and stack[-1][0] >= lv:
                         stack.pop()
                     if stack:
@@ -223,11 +224,47 @@ def build(pdf):
                     if target is not None:
                         sep = "" if target["text"].endswith(("-", "/")) else " "
                         target["text"] = target["text"].rstrip() + sep + it["text"]
+                    else:
+                        print(f"warning: objective {obj[0]}.{obj[1]}: dropped text {it['text']!r}", file=sys.stderr)
             if obj is not None:
                 current = obj
         if bands:
             current = (bands[-1][0], bands[-1][1])
     return domains, objectives, tree
+
+
+def extract_tables(seg):
+    """Turn runs of 3+ consecutive rows of unmarked cells into one table node.
+
+    The first row is the header (its cells joined with " / "); each further row
+    becomes a child "cell1: cell2 ...". Used for the protocol/port table in
+    N10-009 objective 1.4.
+    """
+    rows = {}
+    for it in seg:
+        rows.setdefault(round(it["y"] / 3), []).append(it)
+    ys = sorted(k for k, cells in rows.items() if len(cells) >= 2 and not any(c["new"] for c in cells))
+    runs, cur = [], []
+    for k in ys:
+        if cur and k - cur[-1] > 5:  # rows more than ~15pt apart end a run
+            runs.append(cur)
+            cur = []
+        cur.append(k)
+    if cur:
+        runs.append(cur)
+    used = set()
+    tables = []
+    for run in runs:
+        if len(run) < 3:
+            continue
+        cells = [sorted(rows[k], key=lambda c: c["x"]) for k in run]
+        head = cells[0]
+        children = [{"text": clean(r[0]["text"]) + ": " + " ".join(clean(c["text"]) for c in r[1:]), "children": []}
+                    for r in cells[1:]]
+        tables.append(dict(head[0], text=" / ".join(clean(c["text"]) for c in head), new=True, glyph="",
+                           table=children))
+        used.update(id(c) for r in cells for c in r)
+    return [it for it in seg if id(it) not in used] + tables
 
 
 def nearest_col(grid, x):
