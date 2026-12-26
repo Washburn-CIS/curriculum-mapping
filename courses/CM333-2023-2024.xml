@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>333</number>
+  <title>Software Engineering</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Study of disciplined approaches to the production of quality software products and an examination of social and professional issues related to software production and use. Topics include software requirements and specifications, lifecycle models, design, validation and evolution of software, project management, CASE tools, as well as social and ethical considerations. Prerequisite: CM 307 or CM 335.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse><subject>CM</subject><number>307</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>CM</subject><number>335</number></prerequisiteCourse>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

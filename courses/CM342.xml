@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>342</number>
-  <title>Information Security Governance</title>
+  <title>Information Security: Managerial Issues</title>
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>An examination of the development, function, roles, and responsibilities of information security programs. Topics include policy development, risk management, incident response, compliance, monitoring, and disaster recovery. Current law, regulations, and case studies will be discussed. Prerequisite: Junior standing and (CM 105 or higher).</catalogDescription>
+  <catalogDescription>An in-depth examination of the administrative aspects of Information Security and Assurance. This course provides the foundation for understanding the key issues associated with protecting information assets, determining the levels of protection and response to security incidents, and designing a consistent reasonable information security system, with appropriate intrusion detection and reporting features. Prerequisite: Junior standing or consent of instructor.</catalogDescription>
   <prerequisites>
-    <prerequisiteGeneral>Junior standing</prerequisiteGeneral>
-    <prerequisiteGeneral>CM 105 or higher</prerequisiteGeneral>
+    <prerequisiteDisjunction>
+      <prerequisiteGeneral>Junior standing</prerequisiteGeneral>
+      <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
+    </prerequisiteDisjunction>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

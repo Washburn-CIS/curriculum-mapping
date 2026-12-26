@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>113</number>
+  <title>Visual Programming</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>This course will present the fundamentals of programming in a visual programming language. The syntax and semantics of a visual programming language will be presented. The fundamental concepts of the design and implementation of object oriented event driven programming and interactive graphic user interfaces will be covered. The particular visual programming language may vary from course offering to course offering but the language will be specified in the course title listed in the course schedule of the semester the course is offered. Prerequisite: CM 105 or CM 111.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse><subject>CM</subject><number>105</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

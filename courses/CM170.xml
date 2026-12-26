@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>170</number>
+  <title>FORTRAN Programming</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Analysis, design, documentation, coding, and testing structured programs written in the FORTRAN language. Prerequisites: CM 111 and MA 116.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
+    <prerequisiteCourse><subject>MA</subject><number>116</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

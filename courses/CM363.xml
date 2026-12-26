@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>363</number>
+  <title>Computer Networks</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lab</scheduleType>
+  <catalogDescription>Laboratory study of information and procedures needed to build and administer a TCP/IP network and preparation for the Certified Network Associate (CCNA) exam. Lab work on configuration of routing and switching equipment using routing and switching protocols. A knowledge of the basics of TCP/IP and desire to use that protocol to build and administer a operational network are assumed. Prerequisite: CM 261.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>261</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

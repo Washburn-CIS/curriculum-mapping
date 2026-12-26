@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>231</number>
+  <title>Computer Organization/Assembler Language</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to computer organization and architecture. Topics include data representation, digital circuits, instruction set architectures, assembler language, and memory organization. Prerequisite: CM 111.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

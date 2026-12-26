@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2022-2023" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>203</number>
+  <title>Digital Forensics I</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>An introductory course in digital forensics including an overview of computer and network architecture, security issues of Windows, Mac and Linux operating systems, use of command-line and open-source tools and the basics of cryptography. Prerequisite: A grade of C or better in MA 112 (or higher Math Class) or concurrent with MA 112 or an ACT Mathematics score at or above 22 or equivalent knowledge as determined by the CIS Department.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse minimumGrade="C"><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteCourse corequisite="true"><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteGeneral>A higher math class with a grade of C or better</prerequisiteGeneral>
+      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
+      <prerequisiteGeneral>Equivalent knowledge as determined by the CIS Department</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

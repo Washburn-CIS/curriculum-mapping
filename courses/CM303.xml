@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>303</number>
@@ -8,7 +8,7 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>A follow-up course in digital forensics. Topics include the investigative process, court testimony, mobile forensics, computer forensics, online investigations, case studies, and tools used by professional digital forensic investigators. Prerequisites: CM 203</catalogDescription>
+  <catalogDescription>A follow-up course in digital forensics using the tools used by professional digital forensic investigators. File system and networking forensics will be covered. Prerequisites: CM 203</catalogDescription>
   <prerequisites>
     <prerequisiteCourse><subject>CM</subject><number>203</number></prerequisiteCourse>
   </prerequisites>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>130</number>
@@ -8,8 +8,13 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Introduction to basic web development using HTML, cascading style sheets, frameworks, and elementary JavaScript. Emphasis on following the latest standards to create accessible, well-designed, and full-featured web pages that are easy to use and maintain. Prerequisites: None.</catalogDescription>
-  <prerequisites/>
+  <catalogDescription>An introduction to basic web development using HTML, cascading style sheets and elementary JavaScript. The emphasis will be on creating well-designed, full-featured web pages that are easy to use and maintain and follow the latest standards. Prerequisite: CM 101 or declared CIS major.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse><subject>CM</subject><number>101</number></prerequisiteCourse>
+      <prerequisiteGeneral>Declared CIS major</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>
   </objectives>

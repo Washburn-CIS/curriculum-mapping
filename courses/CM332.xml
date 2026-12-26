@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>332</number>
@@ -8,10 +8,15 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Problem solving through the analysis of data. Topics include ethical issues, collecting and transforming data, machine learning algorithms, statistical and linear models, and clustering techniques. Prerequisites: CM 307 and MA 140.</catalogDescription>
+  <catalogDescription>The study of problem solving through the analysis of data. Topics include ethical issues, input design, knowledge representation, and basic data mining algorithms including decision rules and trees, statistical and linear models, and clustering techniques. Prerequisites: CM 307 and MA 140 or consent.</catalogDescription>
   <prerequisites>
-    <prerequisiteCourse><subject>CM</subject><number>307</number></prerequisiteCourse>
-    <prerequisiteCourse><subject>MA</subject><number>140</number></prerequisiteCourse>
+    <prerequisiteDisjunction>
+      <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
+      <prerequisiteConjunction>
+        <prerequisiteCourse><subject>CM</subject><number>307</number></prerequisiteCourse>
+        <prerequisiteCourse><subject>MA</subject><number>140</number></prerequisiteCourse>
+      </prerequisiteConjunction>
+    </prerequisiteDisjunction>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

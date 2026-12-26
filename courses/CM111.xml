@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="3" creditHoursLab="1" contactHoursLab="2">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="3" creditHoursLab="1" contactHoursLab="2" startYear="2020-2021" endYear="2021-2022">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2021-2022. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>111</number>
@@ -8,12 +8,14 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Introduction to essential concepts of structured programming including sequence, selection, iteration, and function calls. These concepts are examined through learning the syntax and semantics of a popular programming language. Students will apply structured programming to problem solving through utilizing basic data structures, logic, algorithm development, and APIs (Application Programming Interfaces). This course will prepare students for more advanced programming techniques. Three credit hours of lecture and a weekly two-hour laboratory session. Prerequisites: MA 112 or higher, or an ACT Mathematics score at or above 22, or Math Diagnosis score at or above 75.</catalogDescription>
+  <catalogDescription>Establish the basic logic foundation for computer programming. Examine programming paradigms, algorithm development, and object-oriented techniques. Study the syntax and semantics of a higher level language. Design and implement algorithms to solve problems using structured data types. Three credit hours of lecture and a weekly two hour laboratory session. Prerequisite: A grade of C or better in MA 116 (or higher Math Class) or concurrent with MA 116 or an ACT Mathematics score at or above 25 or equivalent knowledge as determined by the CIS Department.</catalogDescription>
   <prerequisites>
     <prerequisiteDisjunction>
-      <prerequisiteGeneral>MA 112 or higher</prerequisiteGeneral>
-      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
-      <prerequisiteGeneral>Math Diagnosis score at or above 75</prerequisiteGeneral>
+      <prerequisiteCourse minimumGrade="C"><subject>MA</subject><number>116</number></prerequisiteCourse>
+      <prerequisiteCourse corequisite="true"><subject>MA</subject><number>116</number></prerequisiteCourse>
+      <prerequisiteGeneral>A higher math class with a grade of C or better</prerequisiteGeneral>
+      <prerequisiteGeneral>ACT Mathematics score at or above 25</prerequisiteGeneral>
+      <prerequisiteGeneral>Equivalent knowledge as determined by the CIS Department</prerequisiteGeneral>
     </prerequisiteDisjunction>
   </prerequisites>
   <objectives>

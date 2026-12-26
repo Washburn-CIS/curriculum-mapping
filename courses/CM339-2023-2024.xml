@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>339</number>
+  <title>Computer Information Science Research</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to conducting research in the CIS field. Students learn to form research questions, conduct literature reviews, collect data, use statistical techniques to analyze data, and write research papers for submission to a CIS journal or conference. Prerequisites: CIS major with Junior Standing or consent of the instructor.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteGeneral>CIS major with junior standing</prerequisiteGeneral>
+      <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

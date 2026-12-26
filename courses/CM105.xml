@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>105</number>
@@ -8,12 +8,13 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>A broad perspective of the field of Computer Science from core concepts to computing's most important application areas and their ethical issues. Core concepts include data, hardware, software, operating systems, communications, and programming. Application areas include software development, cybersecurity, and data science. Prerequisites: MA 112 or higher, or an ACT Mathematics score at or above 22, or Math Diagnosis score at or above 75.</catalogDescription>
+  <catalogDescription>This course is designed to provide students with a broad perspective of the field of Computer Science, from core issues and concepts inherent to the discipline of computing, to the various sub-disciplines of computer science, and the related ethical issues. Topics include coverage of the various layers of computing including: data, hardware, software, operation systems, applications, and communications. Prerequisite: MA 112 or MA 116, or concurrent enrollment. (General Ed Natural Science. Information Literacy and Tech.)</catalogDescription>
   <prerequisites>
     <prerequisiteDisjunction>
-      <prerequisiteGeneral>MA 112 or higher</prerequisiteGeneral>
-      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
-      <prerequisiteGeneral>Math Diagnosis score at or above 75</prerequisiteGeneral>
+      <prerequisiteCourse><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>MA</subject><number>116</number></prerequisiteCourse>
+      <prerequisiteCourse corequisite="true"><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteCourse corequisite="true"><subject>MA</subject><number>116</number></prerequisiteCourse>
     </prerequisiteDisjunction>
   </prerequisites>
   <objectives>

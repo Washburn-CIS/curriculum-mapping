@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>370</number>
+  <title>Information Technology Project Management</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to project management concepts and techniques with an emphasis on CIS projects. Students will gain experience with project management software and developing project management documents and artifacts. Upon completing the course, students will be prepared to pass industry recognized project management certification exams. Prerequisite: Junior standing and (CM 105 or higher).</catalogDescription>
+  <prerequisites>
+    <prerequisiteGeneral>Junior standing</prerequisiteGeneral>
+    <prerequisiteGeneral>CM 105 or higher</prerequisiteGeneral>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>322</number>
-  <title>Operating Systems</title>
+  <title>Operating System &amp; Networking Concepts</title>
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Introduction to the basic principles of the function and design of operating systems. Topics include processes and dispatching, kernels, resource management, scheduling, virtual memory, concurrency, inter-process communications, multiprocessing and multithreading, memory management, file systems, and virtualization. Prerequisite: CM 231.</catalogDescription>
+  <catalogDescription>The basic principles of operating system function and design and an in-depth study of the standard UNIX shells and shell scripting. Topics include: processes and dispatching, kernels, virtual memory, concurrence, multithreading, memory management, file systems and the UNIX shells. Prerequisite: CM 231.</catalogDescription>
   <prerequisites>
     <prerequisiteCourse><subject>CM</subject><number>231</number></prerequisiteCourse>
   </prerequisites>

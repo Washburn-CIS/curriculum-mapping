@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2024-2025">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2024-2025. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>341</number>
-  <title>Ethical Hacking</title>
+  <title>Information Security: Technical Issues</title>
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>In-depth exploration of penetration testing techniques through hands-on exercises, simulations, and case studies. Topics include rules of engagement, vulnerability assessment, malware, botnets, cryptanalysis, server attacks, application attacks, and social engineering. Prerequisites: CM 361.</catalogDescription>
+  <catalogDescription>In-depth examination of technical issues associated with information security. The tools and techniques necessary to provide information security will be discussed in class and investigated in the laboratory whenever possible. Risks and threats to information security will also be discussed. Prerequisites: CM 261 and CM 322.</catalogDescription>
   <prerequisites>
-    <prerequisiteCourse><subject>CM</subject><number>361</number></prerequisiteCourse>
+    <prerequisiteCourse><subject>CM</subject><number>261</number></prerequisiteCourse>
+    <prerequisiteCourse><subject>CM</subject><number>322</number></prerequisiteCourse>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

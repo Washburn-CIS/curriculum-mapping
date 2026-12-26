@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" gradingType="CR/F" repeatable="true" creditHoursLecture="6" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <!-- Variable credit: 1-6 hours (recorded at the maximum). -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>400</number>
+  <title>Internship in Computing</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>internship</scheduleType>
+  <catalogDescription>Practicum in the computing field that leverages computer science knowledge towards problem solving in the real world. The student will share internship experience in a public forum. Credit/No Credit Only. Repeatable. Prerequisites: A declared Major in CIS, an employment contract, and consent of the instructor.</catalogDescription>
+  <prerequisites>
+    <prerequisiteGeneral>Declared major in CIS</prerequisiteGeneral>
+    <prerequisiteGeneral>An employment contract</prerequisiteGeneral>
+    <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

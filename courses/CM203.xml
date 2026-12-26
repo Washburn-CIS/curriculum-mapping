@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2021-2022">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2021-2022. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>203</number>
@@ -8,13 +8,9 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Introduction to the field of digital forensics. Topics include data representation, file signatures, Windows artifacts, creating and using drive images, drive layout, partition tables, FAT32 and NTFS file systems, basic cryptography, and others as time permits. Prerequisites: MA 112 or higher, or an ACT Mathematics score at or above 22, or Math Diagnosis score at or above 75.</catalogDescription>
+  <catalogDescription>An introductory course in digital forensics including an overview of computer and network architecture, security issues of Windows, Mac and Linux operating systems, use of command-line and open-source tools and the basics of cryptography. Prerequisite: MA 116</catalogDescription>
   <prerequisites>
-    <prerequisiteDisjunction>
-      <prerequisiteGeneral>MA 112 or higher</prerequisiteGeneral>
-      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
-      <prerequisiteGeneral>Math Diagnosis score at or above 75</prerequisiteGeneral>
-    </prerequisiteDisjunction>
+    <prerequisiteCourse><subject>MA</subject><number>116</number></prerequisiteCourse>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

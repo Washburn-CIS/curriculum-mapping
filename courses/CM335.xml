@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>335</number>
@@ -8,7 +8,7 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Advanced topics in application programming and design using state of the art design techniques and implementation language. Topics include design of user interfaces, interacting with file systems, multi-threading, database programming, client-server programming, and basic web programming. Prerequisite: CM 245.</catalogDescription>
+  <catalogDescription>Advanced topics in application programming and design using state of the art design techniques and implementation language. Topics include design and implementation of alternative file structures and supporting data access methods; user interface design and implementation; exception handling. Prerequisite: CM 245.</catalogDescription>
   <prerequisites>
     <prerequisiteCourse><subject>CM</subject><number>245</number></prerequisiteCourse>
   </prerequisites>

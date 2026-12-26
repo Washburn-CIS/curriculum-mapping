@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2025-2026">
+  <!-- Source: Washburn University undergraduate catalog, 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>341</number>
+  <title>Ethical Hacking</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>In-depth exploration of penetration testing techniques through hands-on exercises, simulations, and case studies. Topics include rules of engagement, vulnerability assessment, malware, botnets, cryptanalysis, server attacks, application attacks, and social engineering. Prerequisites: CM 361.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>361</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

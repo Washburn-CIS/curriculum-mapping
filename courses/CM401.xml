@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="1" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>401</number>
+  <title>Systems Analysis Cooperative I</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>internship</scheduleType>
+  <catalogDescription>Systems analysis, design, and programming in an information processing environment. Evaluation of performance will be the joint responsibility of the college and user supervisors. Consent for enrollment will be granted only to those students who have shown real promise in the computer science area, have a minimum grade point average of 3.2 in computer science courses, and have a well-rounded background in computer science. Prerequisites: 12 hours in Computer Information Sciences earned at Washburn, declared Major in Computer Information Sciences, and consent of instructor.</catalogDescription>
+  <prerequisites>
+    <prerequisiteGeneral>12 hours in Computer Information Sciences earned at Washburn</prerequisiteGeneral>
+    <prerequisiteGeneral>Declared major in Computer Information Sciences</prerequisiteGeneral>
+    <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="4">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="4" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <!-- Variable credit: 1-4 hours (recorded at the maximum). -->
   <college>AS</college>
   <subject>CM</subject>
@@ -9,9 +9,10 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>other</scheduleType>
-  <catalogDescription>Special topics course or directed study in CIS at the upper-division level. This course may count toward the upper-division electives of any CIS degree. Prerequisites: Determined by instructor.</catalogDescription>
+  <catalogDescription>Directed study in an area of Computer Science or Information Systems. Prerequisites: Junior standing and consent of instructor.</catalogDescription>
   <prerequisites>
-    <prerequisiteGeneral>Determined by instructor</prerequisiteGeneral>
+    <prerequisiteGeneral>Junior standing</prerequisiteGeneral>
+    <prerequisiteGeneral>Consent of instructor</prerequisiteGeneral>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>306</number>
+  <title>File Structures Using COBOL</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Design and implementation of file structures commonly accessed in business application programming. Discussion of the function of theoretical data structures which can normally be accessed as pre-existing routines. Topics to be covered include: table and array processing; string processing; sequential, relative, and indexed sequential file organization; linked and inverted lists; stacks and queues; binary trees; full screen handling; embedded SQL for database access. Prerequisite: CM 121.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>121</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

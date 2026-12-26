@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="3" creditHoursLab="1" contactHoursLab="2" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>111</number>
+  <title>Introduction to Structured Programming</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to essential concepts of structured programming including sequence, selection, iteration, and function calls. These concepts are examined through learning the syntax and semantics of a popular programming language. Students will apply structured programming to problem solving through utilizing basic data structures, logic, algorithm development, and APIs (Application Programming Interfaces). This course will prepare students for more advanced programming techniques. Three credit hours of lecture and a weekly two-hour laboratory session. Prerequisites: MA 112 or higher, or an ACT Mathematics score at or above 22, or Math Diagnosis score at or above 75.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteGeneral>MA 112 or higher</prerequisiteGeneral>
+      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
+      <prerequisiteGeneral>Math Diagnosis score at or above 75</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

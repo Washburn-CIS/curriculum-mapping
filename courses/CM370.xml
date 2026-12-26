@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>370</number>
-  <title>Information Technology Project Management</title>
+  <title>Software Project Management</title>
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Introduction to project management concepts and techniques with an emphasis on CIS projects. Students will gain experience with project management software and developing project management documents and artifacts. Upon completing the course, students will be prepared to pass industry recognized project management certification exams. Prerequisite: Junior standing and (CM 105 or higher).</catalogDescription>
+  <catalogDescription>Exposure to project management software; review of speakers for business area as well as completion of multiple projects using project management software. Prerequisite: CM 307.</catalogDescription>
   <prerequisites>
-    <prerequisiteGeneral>Junior standing</prerequisiteGeneral>
-    <prerequisiteGeneral>CM 105 or higher</prerequisiteGeneral>
+    <prerequisiteCourse><subject>CM</subject><number>307</number></prerequisiteCourse>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

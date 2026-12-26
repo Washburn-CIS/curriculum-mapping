@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>307</number>
+  <title>Data Structures &amp; Algorithmic Analysis</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to algorithmic analysis and algorithmic strategies. Topics include mathematical analysis of algorithms such as linear and divide and conquer algorithms, recursive programming, use of array-based and linked lists, stacks, queues, priority queues, trees, graphs, and selection of data structures to solve common problems in computer science. Prerequisites: MA 206 and CM 245.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>MA</subject><number>206</number></prerequisiteCourse>
+    <prerequisiteCourse><subject>CM</subject><number>245</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

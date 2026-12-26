@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="3" creditHoursLab="1" contactHoursLab="2" startYear="2022-2023" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2022-2023. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>111</number>
+  <title>Introduction to Structured Programming</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Establish the basic logic foundation for computer programming. Examine programming paradigms, algorithm development, and object-oriented techniques. Study the syntax and semantics of a higher level language. Design and implement algorithms to solve problems using structured data types. Three credit hours of lecture and a weekly two hour laboratory session. Prerequisite: A grade of C or better in MA 112 (or higher Math Class) or concurrent with MA 112 or an ACT Mathematics score at or above 22 or equivalent knowledge as determined by the CIS Department.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse minimumGrade="C"><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteCourse corequisite="true"><subject>MA</subject><number>112</number></prerequisiteCourse>
+      <prerequisiteGeneral>A higher math class with a grade of C or better</prerequisiteGeneral>
+      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
+      <prerequisiteGeneral>Equivalent knowledge as determined by the CIS Department</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

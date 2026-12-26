@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>330</number>
@@ -8,12 +8,10 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
-  <catalogDescription>Advanced studies in web development using a scripting language and a database. The student will learn to develop web applications that display dynamic content. Advanced features of client-side scripting will be introduced. Prerequisite: CM 111 or CM 290.</catalogDescription>
+  <catalogDescription>A second course in web development using a scripting language and a database. The student will learn to develop web pages that display dynamic content (i.e. content from a database). More advanced features of JavaScript will be introduced as needed. Prerequisite: CM 111 and CM 130.</catalogDescription>
   <prerequisites>
-    <prerequisiteDisjunction>
-      <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
-      <prerequisiteCourse><subject>CM</subject><number>290</number></prerequisiteCourse>
-    </prerequisiteDisjunction>
+    <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
+    <prerequisiteCourse><subject>CM</subject><number>130</number></prerequisiteCourse>
   </prerequisites>
   <objectives>
     <objective>TODO: course objectives</objective>

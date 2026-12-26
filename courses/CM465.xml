@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<course xmlns="https://csmp.missouriwestern.edu" gradingType="CR/F">
-  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+<course xmlns="https://csmp.missouriwestern.edu" gradingType="CR/F" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <college>AS</college>
   <subject>CM</subject>
   <number>465</number>
@@ -8,7 +8,7 @@
   <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
   <offered>discretion</offered>
   <scheduleType>other</scheduleType>
-  <catalogDescription>Students will assimilate and synthesize knowledge and skills acquired during the course of study for the major to initiate and complete a functioning system through analysis, design, implementation, and testing. Students may choose to conduct a research project in the CIS field. Credit/No Credit Only. Prerequisites: CM 333 and CM 336 or (CM 307 and 90 hours).</catalogDescription>
+  <catalogDescription>This course is designed to provide closure for Computer Information Sciences majors. Group projects will be assigned which allow the student to analyze, design, and implement systems. The student will be provided an opportunity to assimilate and synthesize those skills acquired during the course of study for the major. In addition a couple of standardized tests will be administered. Credit/No Credit Only. Prerequisites: CM333 and CM336 or CM307 and 90 hour.</catalogDescription>
   <prerequisites>
     <prerequisiteDisjunction>
       <prerequisiteConjunction>
