@@ -10,6 +10,13 @@
     </xs:restriction>
   </xs:simpleType>
 
+  <!-- an academic year as it appears on a catalog, e.g. 2025-2026 -->
+  <xs:simpleType name="academicYear">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{4}-[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
   <xs:simpleType name="courseNumber">
     <xs:restriction base="xs:string">
       <xs:pattern value="[0-9][0-9][0-9]E?"/>
@@ -205,6 +212,9 @@
     <xs:attribute name="workloadHoursLab" type="xs:decimal" default="0"/>
     <xs:attribute name="workloadHoursOther" type="xs:decimal" default="0"/>
     <xs:attribute name="workloadHoursExpected" type="xs:decimal"/>
+    <!-- first and last academic-year catalogs that list this course; omit endYear while it is still listed -->
+    <xs:attribute name="startYear" type="academicYear"/>
+    <xs:attribute name="endYear" type="academicYear"/>
     </xs:complexType>
   </xs:element>
 
