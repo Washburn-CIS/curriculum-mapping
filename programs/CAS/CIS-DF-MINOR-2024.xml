@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DF-MINOR" name="Computer Information Science in Digital Forensics, Minor" type="minor" college="CAS" department="Computer Information Sciences" startYear="2024-2025" supersedes="CIS-DF-MINOR-2023" statedMinHours="16">
+  <!-- Source: Washburn University undergraduate catalog, 2024-2025 through 2025-2026. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Minor in Computer Information Science in Digital Forensics will provide students valuable computing skills including those used in digital forensics investigation.</description>
+  <section header="Minor Requirements">
+    <description>The Digital Forensics minor consists of 16 hours of Computer Information Science coursework, including at least six upper division hours. The courses must include:</description>
+    <requirement type="totalCredits" minCredits="16">16 hours of Computer Information Science coursework</requirement>
+    <requirement type="upperDivision" minCredits="6">At least six upper division hours</requirement>
+  </section>
+  <section header="Required Courses Inside Department">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>203</number></course>
+    <course><subject>CM</subject><number>303</number></course>
+    <choose label="Upper Division CM Course" minCredits="3" statedMinHours="3">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+</program>

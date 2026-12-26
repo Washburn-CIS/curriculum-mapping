@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CAS-AA" name="Associate Degrees (College of Arts and Sciences)" type="component" college="CAS" startYear="2021-2022" endYear="2023-2024" supersedes="CAS-AA-2020">
+  <!-- Source: Washburn University undergraduate catalog, 2021-2022 through 2023-2024. -->
+  <section header="Associate Degrees">
+    <description>The following Associate degrees are offered in the College of Arts and Sciences: Associate of Liberal Studies (ALS) Computer Information Systems (AA) Humanities and Creative and Performing Arts (AA) Laboratory Science (AA) Natural Science and Mathematics (AA) Engineering (AS) See requirements common to all Associate degrees. For specific requirements of the Associate degrees in Computer Information Sciences, contact the Computer Information Sciences department; for the remaining degrees, see appropriate academic department.</description>
+  </section>
+</program>

@@ -2,7 +2,7 @@
 University undergraduate catalog in references/.
 
 Usage (from the repo root):
-  python3 -P tools/washburn-catalog/make_programs.py references/ programs/CIS/ [--dump DIR]
+  python3 -P tools/washburn-catalog/make_programs.py references/ programs/CAS/ [--dump DIR]
 
 Catalogs are found by file name (references/YYYY-YYYY-undergraduate*.pdf). The
 programs that follow the department's course list (degrees, concentrations,
@@ -15,14 +15,20 @@ made up of courses from other departments are left out, with an XML comment
 saying what was left out. Electives such as "CM 3XX Upper Division CM
 electives" become choose/courseFilter rules; courses a footnote or paragraph
 says do not count are excluded from those filters. The paragraphs around the
-tables are kept as section descriptions, and the requirements they state
-(general education, degree, total and upper-division hours, residency, the BS
-science/math concentration) are also written as requirement rules.
+tables are kept as section descriptions. Requirements they state that other
+programs share become programRef rules to the components that
+make_components.py writes: general education hours -> GENED; "all requirements
+for a Bachelor of Arts/Science, Associate of Arts degree" and (2020-2023) "the
+Bachelor of Arts/Science University Requirements" -> CAS-BA, CAS-BS, CAS-AA;
+"minimum 120 (60) credit hours required for graduation" and "the Associate of
+Arts University Requirements" -> UNIV-BACHELOR (UNIV-ASSOCIATE). Requirements
+of the program itself (the BS science/math concentration, transfer residency,
+minor totals and upper-division hours) become requirement rules.
 
 Versions work as for courses (make_courses.py): a program gets a new file
 whenever its content changes from the previous catalog year, named for the fall
-year of the version's first catalog (programs/CIS/CIS-BS-2020.xml,
-programs/CIS/CIS-BS-2023.xml, ...), with startYear, endYear (unless current)
+year of the version's first catalog (programs/CAS/CIS-BS-2020.xml,
+programs/CAS/CIS-BS-2023.xml, ...), with startYear, endYear (unless current)
 and supersedes. Existing files are overwritten.
 
 --dump DIR writes each catalog's rebuilt rows to DIR for checking.
@@ -397,20 +403,27 @@ def word_num(w):
     return int(w) if w.isdigit() else NUMBERS.get(w.lower())
 
 
+DEGREE_COMPONENTS = {"Bachelor of Arts": "CAS-BA", "Bachelor of Science": "CAS-BS", "Associate of Arts": "CAS-AA"}
+
+
 def narrative_requirements(text):
     reqs = []
+    # requirements shared with other programs -> programRef to a component (make_components.py)
     m = re.search(r"(\d+)-(\d+) hours of General Education", text)
     if m:
-        reqs.append(("generalEducation", {"minCredits": m.group(1), "maxCredits": m.group(2)}, m.group(0)))
+        reqs.append(("ref", "GENED", m.group(0)))
     m = re.search(r"all requirements for an? (.+?) degree", text)
-    if m:
-        reqs.append(("degree", {}, f"All requirements for a{'n' if m.group(1)[0] in 'AEIOU' else ''} {m.group(1)} degree"))
+    if m and m.group(1) in DEGREE_COMPONENTS:
+        reqs.append(("ref", DEGREE_COMPONENTS[m.group(1)],
+                     f"All requirements for a{'n' if m.group(1)[0] in 'AEIOU' else ''} {m.group(1)} degree"))
     m = re.search(r"minimum (\d+) credit hours required for graduation", text)
     if m:
-        reqs.append(("totalCredits", {"minCredits": m.group(1)}, f"Minimum {m.group(1)} credit hours required for graduation"))
+        reqs.append(("ref", "UNIV-BACHELOR" if int(m.group(1)) >= 120 else "UNIV-ASSOCIATE",
+                     f"Minimum {m.group(1)} credit hours required for graduation"))
     m = re.search(r"Students must also meet the (.+?) University Requirements\.", text)
-    if m:
-        reqs.append(("degree", {}, m.group(0)))
+    if m and m.group(1) in DEGREE_COMPONENTS:
+        reqs.append(("ref", "UNIV-ASSOCIATE" if m.group(1).startswith("Associate") else DEGREE_COMPONENTS[m.group(1)],
+                     m.group(0)))
     m = re.search(r"A (\d+)-hour concentration in .+?(?= Transfer students|$)", text)
     if m:
         reqs.append(("concentration", {"minCredits": m.group(1)}, m.group(0).strip()))
@@ -505,7 +518,7 @@ def program_body(p):
     """Program XML without the version attributes; returns (attribute dict, body lines)."""
     code, ptype, degree, base = classify(p["name"])
     a = {"code": code, "name": p["name"], "type": ptype, "degree": degree, "base": base,
-         "college": "AS", "department": "Computer Information Sciences"}
+         "college": "CAS", "department": "Computer Information Sciences"}
     a.update(hours_attrs(p["total"]))
     texts = [s.description() or "" for s in p["sections"]] + list(p["footnotes"].values())
     excludes = excluded_courses(texts)
@@ -526,7 +539,10 @@ def program_body(p):
         if d:
             body.append(f"    <description>{escape(d)}</description>")
         for typ, ra, text in reqs:
-            body.append(f"    <requirement{attrs(type=typ, **ra)}>{escape(text)}</requirement>")
+            if typ == "ref":
+                body.append(f"    <programRef ref=\"{ra}\">{escape(text)}</programRef>")
+            else:
+                body.append(f"    <requirement{attrs(type=typ, **ra)}>{escape(text)}</requirement>")
         if omitted:
             body.append(f"    <!-- Outside the department, left out: {escape('; '.join(omitted))}. -->")
         for rule in rules:

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="UNIV-BACHELOR" name="University Requirements Common to All Bachelor Degrees" type="component" startYear="2023-2024" endYear="2023-2024" supersedes="UNIV-BACHELOR-2022">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024. -->
+  <section header="University Requirements Common to All Bachelor Degrees">
+    <description>Some baccalaureate degrees may require additional hours. See specific degree/major.</description>
+    <requirement type="totalCredits" minCredits="120">A minimum of 120 semester hours of credit.</requirement>
+    <requirement type="minimumGPA" minimumGPA="2.0">A cumulative grade average of at least C (2.0 grade point).</requirement>
+    <requirement type="upperDivision" minCredits="45">Forty-five hours of upper division work (300-400 numbered courses).</requirement>
+    <requirement type="upperDivision" minCredits="12">At least 12 hours in the major must be in the upper division courses.</requirement>
+    <allOf label="Nine hours of course-specific core coursework including EN 101 First Year Writing and EN 300 Advanced College Writing (Communication), and MA 112 Contemporary College Mathematics or higher (Quantitative and Scientific Reasoning and Literacy) further described under Core Requirements.">
+      <course><subject>EN</subject><number>101</number></course>
+      <course><subject>EN</subject><number>300</number></course>
+      <anyOf>
+        <course><subject>MA</subject><number>112</number></course>
+        <requirement type="other">A course above MA 112</requirement>
+      </anyOf>
+    </allOf>
+    <allOf label="Complete WU 101 The Washburn Experience (Information Literacy) or HN 101 Honors First Year Experience (conditional upon admittance into the Honors Program) with a minimum grade of C.">
+      <anyOf>
+        <course minimumGrade="C"><subject>WU</subject><number>101</number></course>
+        <course minimumGrade="C"><subject>HN</subject><number>101</number></course>
+      </anyOf>
+      <requirement type="other">Students transferring to Washburn University with 30 or more credit hours completed at an accredited post-secondary institution with a GPA of 2.0 or higher are exempt from the requirement to take WU 101 The Washburn Experience or HN 101 Honors First Year Experience. Notes: • Students entering Washburn University direct from high school enroll in WU 101 The Washburn Experience or HN 101 Honors First Year Experience (conditional upon admittance into the Honors Program). • Students not direct from high school entering Washburn University with less than 30 hours completed at an accredited post-secondary institution who have not completed a university success course with a minimum grade of C enroll in WU 101 The Washburn Experience or HN 101 Honors First Year Experience (conditional upon admittance into the Honors Program) as determined by their Academic Advisor. • Students transferring to Washburn University with 30 or more credit hours completed at an accredited post-secondary institution (after graduating from high school) with a GPA of 2.0 or higher are exempt from the requirement to take WU 101 The Washburn Experience or HN 101 Honors First Year Experience. They are strongly encouraged to complete a series of independent online modules introducing them to the Washburn University Community of Learning. • Students not falling in designated categories will be reviewed by Academic Advisors for applicable placement recommendations. • Students originally determined as being required to complete WU 101 The Washburn Experience or HN 101 Honors First Year Experience who advance beyond 24 hours of credit without fulfilling the requirement with a minimum grade of C are required to complete a 3-credit hour Directed Readings project (IS 110 Special Topics) administered by the FYE Lecturer/Coordinator.</requirement>
+    </allOf>
+    <allOf label="A minimum of nine hours in each of the distribution groupings of General Education (see General Education Distribution Groupings and Subject Areas) from courses outside the major selected from at least two disciplines in each distribution group. The number of hours in each distribution grouping will vary by degree. The individual student should check with the major department. Courses in the student’s major discipline cannot fulfill distribution requirements; however, in many cases, courses required by the major department in correlated areas will fulfill some of the general education distribution requirements.">
+      <choose label="Arts and Humanities" minCredits="9">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="9">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="9">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+    <requirement type="minimumGrade" minimumGrade="C">To count toward a major, minor, or required correlated area, work must be of C grade or better. A correlated area is defined as any course or courses outside the major discipline required for the completion of that major.</requirement>
+    <requirement type="other">A/Credit/Pass/Fail option cannot be taken in the major department or correlated area unless written permission is obtained from the head of the major department for that course and filed with the University Registrar’s Office.</requirement>
+    <requirement type="residency" minCredits="30">Of the last 45 hours required to complete the bachelor's degree, at least 30 must be earned from Washburn University OR at least 90 of the total overall hours required to complete the degree must be earned from Washburn University. In both cases, at least 25% of the credit hours required to fulfill the major (and at least 12 hours of the upper division credits in the major) must be earned from Washburn University. Programs with professional accreditation standards may have more stringent requirements. The academic residency requirement will be waived in the case of formal articulation agreements.</requirement>
+    <requirement type="other">At least 60 hours of the total credit hours required for the baccalaureate degree must be taken at a 4 year college or university.</requirement>
+    <requirement type="other">A student may be awarded a degree after completing the requirements for that degree in effect when he/she first enrolled or, if he/she chooses, in effect in any subsequent year except that no degree shall be awarded based upon requirements not in effect within six years of the date of graduation.</requirement>
+    <requirement type="other">A double major may be completed within the 120 hour total by meeting all the requirements of the two majors.</requirement>
+    <requirement type="other">Any candidate for a second baccalaureate degree must meet the specific requirements for both degrees and present an additional 30 credit hours beyond the first baccalaureate degree.</requirement>
+    <requirement type="distribution" maxCredits="10">For general elective credits for a baccalaureate degree, no more than a combined total of ten hours of credit in physical activity courses and music ensemble courses will count.</requirement>
+    <requirement type="distribution" maxCredits="12">No more than 12 hours of correspondence work may be offered toward any degree. This applies to correspondence courses only and not to extension courses. Courses failed by a student in residence may not be repeated by correspondence. Normally, courses offered on campus may not be taken by correspondence.</requirement>
+    <requirement type="other" minCredits="84">While there is no specific limit to the total number of semester hours that may be taken on a non-graded basis such as A/Credit/Pass/ Fail, credit by examination, advanced placement, and/or military service, a minimum of 84 hours presented for graduation must be on a graded basis. For international students presenting transfer credit from an international tertiary institution accredited by the Ministry of Education (or its equivalent) in that country, a minimum of 60 hours presented for graduation must be on a graded basis since Washburn converts grades earned in these transfer courses to CR, P and NC.</requirement>
+    <requirement type="distribution" maxCredits="21">Candidates for degrees other than the BBA degree are limited to a maximum of 21 hours of Accounting (AC) and Business (BU) courses within the 120 minimum required for graduation.</requirement>
+  </section>
+</program>

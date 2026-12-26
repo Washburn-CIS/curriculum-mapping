@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CAS-BS" name="Bachelor of Science (College of Arts and Sciences)" type="component" college="CAS" startYear="2020-2021" endYear="2023-2024">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2023-2024. -->
+  <section header="Bachelor of Science Degree">
+    <description>Each candidate is required to complete the following: In addition to offering the traditional Bachelor of Science Degree in Physics or Mathematics, Washburn University offers a 3-2 engineering program in cooperation with Kansas State University and the University of Kansas. Under this program a typical student will take three years of prescribed curriculum at Washburn and then transfer to Kansas State University or the University of Kansas. Upon completion of one year of prescribed work at either of the institutions named, the student will be awarded the Bachelor of Science degree from Washburn, and upon completion of the requirements of the selected school, the appropriate engineering degree will be awarded by that school. Bachelor of Science candidates should meet with the chairperson of their major department no later than their third semester to complete a declaration of major form.</description>
+    <requirement type="totalCredits" minCredits="120">A minimum of 120 hours, 84 of which must be graded and 45 of which must be at the 300-400 level.</requirement>
+    <requirement type="other" minCredits="30" maxCredits="48">A major consisting of at least 30 hours, and no more than 48 in one department, of which 12 must be at the upper division level.</requirement>
+    <requirement type="concentration" minCredits="30">A 30 hour concentration chosen from the Natural Sciences and Mathematics Division in departments other than the major, and with at least 20 of these hours in one department. The 30 hours must be approved by the student’s major department chairperson.</requirement>
+    <requirement type="distribution" minCredits="72">Seventy-two hours outside the major discipline, 30 of which must be allocated to the required concentration.</requirement>
+    <allOf label="Nine hours in each of the three distribution groups (Arts and Humanities, Social Sciences, and Natural Sciences and Mathematics) with courses selected from at least two disciplines in each group, to include 3 hours in Art, Music, or Theatre within the 9 hours of Arts and Humanities. Courses are selected in consultation with an advisor from the approved courses in each of the distribution groupings.">
+      <choose label="Arts and Humanities" minCredits="9">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="9">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="9">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+    <anyOf label="MA 116 College Algebra or a course with MA 116 College Algebra as a prerequisite with a grade of C or better.">
+      <course minimumGrade="C"><subject>MA</subject><number>116</number></course>
+      <requirement type="other">A course with MA 116 as a prerequisite</requirement>
+    </anyOf>
+    <allOf label="EN 101 First Year Writing (or EN 102 Freshman English Honors) and EN 300 Advanced College Writing.">
+      <anyOf>
+        <course><subject>EN</subject><number>101</number></course>
+        <course><subject>EN</subject><number>102</number></course>
+      </anyOf>
+      <course><subject>EN</subject><number>300</number></course>
+    </allOf>
+    <requirement type="minimumGPA" minimumGPA="2.0">Candidates must have a cumulative grade point average of at least 2.0 and a grade of C or better in each course in the major and concentration and in English Composition. See the Student Services and Academic Support section of this catalog concerning hours transferred to Washburn University.</requirement>
+  </section>
+</program>

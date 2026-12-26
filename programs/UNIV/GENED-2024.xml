@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="GENED" name="General Education" type="component" startYear="2024-2025" endYear="2024-2025" supersedes="GENED-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2024-2025. -->
+  <section header="General Education Requirements">
+    <description>Washburn’s General Education program provides all students with a breadth of knowledge across all the Student Learning Outcomes. Beginning in academic year 2024-25, Washburn’s General Education program aligns with the Kansas Board of Regents (KBOR) Systemwide General Education framework.</description>
+  </section>
+  <section header="For all baccalaureate, associate of science, associate of arts, and associate of liberal studies degrees, students will complete 34-35 hours of General Education, consisting of the following:" appliesTo="bachelor AS AA ALS">
+    <allOf label="EN 101 Introductory College Writing and EN 200 Intermediate College Writing (6 credit hours of English), and">
+      <course><subject>EN</subject><number>101</number></course>
+      <course><subject>EN</subject><number>200</number></course>
+    </allOf>
+    <anyOf label="CN 101 Introduction to Communication Studies or CN 150 Public Speaking or CN 151 Introduction to Interpersonal Communication or CN 351 Special Topics in Interpersonal Communication (3 credit hours of Communication Studies), and">
+      <course><subject>CN</subject><number>101</number></course>
+      <course><subject>CN</subject><number>150</number></course>
+      <course><subject>CN</subject><number>151</number></course>
+      <course><subject>CN</subject><number>351</number></course>
+    </anyOf>
+    <anyOf label="MA 112 Contemporary College Mathematics or higher (3 credit hours of Mathematics or Statistics), and">
+      <course><subject>MA</subject><number>112</number></course>
+      <requirement type="other">A course above MA 112</requirement>
+    </anyOf>
+    <choose label="4-5 credit hours of Natural Science with a laboratory component, and" minCredits="4" maxCredits="5">
+      <courseFilter courseAttribute="KSNS"/>
+    </choose>
+    <choose label="6 credit hours of Social Sciences courses, from at least two disciplines, and" minCredits="6">
+      <courseFilter courseAttribute="KSSS"/>
+    </choose>
+    <choose label="6 credit hours of Arts and Humanities courses, from at least two disciplines, and" minCredits="6">
+      <courseFilter courseAttribute="KSHU"/>
+    </choose>
+    <allOf label="6 credit hours of institutionally designated coursework, from at least two disciplines: • 3 credit hours from Inclusion and Belonging distribution area, and • 3 credit hours from Scientific Literacy distribution area.">
+      <choose label="3 credit hours from Inclusion and Belonging distribution area" minCredits="3">
+        <courseFilter courseAttribute="KSIB"/>
+      </choose>
+      <choose label="3 credit hours from Scientific Literacy distribution area" minCredits="3">
+        <courseFilter courseAttribute="KSSR"/>
+      </choose>
+    </allOf>
+    <requirement type="minimumGrade" minimumGrade="C">Courses in areas 1-3 above may not be taken as A/credit/pass/fail and a grade of ‘C’ or better must be earned.</requirement>
+  </section>
+  <section header="For associate of applied science degrees, students will complete 15 hours of General Education, consisting of the following:" appliesTo="AAS">
+    <description>Students should check with their major department; in some cases, courses required by the major department will also fulfill specific General Education requirements.</description>
+    <course><subject>EN</subject><number>101</number></course>
+    <anyOf label="MA 112 Contemporary College Mathematics or higher, and">
+      <course><subject>MA</subject><number>112</number></course>
+      <requirement type="other">A course above MA 112</requirement>
+    </anyOf>
+    <choose label="At least 9 hours of additional general education courses from three of the following areas, and from at least three different disciplines: • Communications • Natural Sciences • Social Sciences • Arts and Humanities • Inclusion and Belonging • Scientific Reasoning and Literacy." minCredits="9">
+      <courseFilter courseAttribute="KSCN"/>
+      <courseFilter courseAttribute="KSNS"/>
+      <courseFilter courseAttribute="KSSS"/>
+      <courseFilter courseAttribute="KSHU"/>
+      <courseFilter courseAttribute="KSIB"/>
+      <courseFilter courseAttribute="KSSR"/>
+    </choose>
+    <requirement type="minimumGrade" minimumGrade="C">Courses in areas 1 and 2 above may not be taken as A/credit/pass/fail and a ‘C’ or better must be earned.</requirement>
+  </section>
+</program>

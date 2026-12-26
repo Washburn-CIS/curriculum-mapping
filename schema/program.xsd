@@ -64,6 +64,15 @@
     <xs:list itemType="xs:token"/>
   </xs:simpleType>
 
+  <xs:simpleType name="degreeList">
+    <xs:annotation><xs:documentation>
+      Degrees a section applies to, by abbreviation (BA, BS, BSN, AA, AAS, ...); "bachelor" and
+      "associate" stand for every degree of that level. A section without appliesTo applies to all
+      programs that include it; e.g. general education rules that differ by degree.
+    </xs:documentation></xs:annotation>
+    <xs:list itemType="xs:token"/>
+  </xs:simpleType>
+
   <xs:simpleType name="subjectList">
     <xs:list itemType="courseSubject"/>
   </xs:simpleType>
@@ -245,6 +254,7 @@
       </xs:choice>
     </xs:sequence>
     <xs:attribute name="header" type="xs:string"/>
+    <xs:attribute name="appliesTo" type="degreeList"/>
     <xs:attribute name="statedMinHours" type="credits"/>
     <xs:attribute name="statedMaxHours" type="credits"/>
     <xs:attribute name="notes" type="noteRefs"/>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="UNIV-ASSOCIATE" name="University Requirements Common to All Associate Degrees" type="component" startYear="2024-2025" endYear="2024-2025" supersedes="UNIV-ASSOCIATE-2022">
+  <!-- Source: Washburn University undergraduate catalog, 2024-2025. -->
+  <section header="University Requirements Common to All Associate Degrees">
+    <description>Some associate degrees may require additional hours. See specific degree/major.</description>
+    <requirement type="totalCredits" minCredits="60">A minimum of 60 hours.</requirement>
+    <requirement type="minimumGPA" minimumGPA="2.0">A cumulative grade point average of at least 2.0.</requirement>
+    <requirement type="other">A/pass/fail option cannot be taken in courses required by the university (further explained in General Education Requirements) or specific courses required by a program unless written permission is obtained from the head of the major department for that course and filed with the Registrar’s Office.</requirement>
+    <requirement type="residency" minCredits="15">At least 15 of the last 30 hours required to complete the degree must be earned from Washburn University. Programs with professional accreditation standards may have more stringent requirements. The academic residency requirement will be waived in the case of formal articulation agreements.</requirement>
+    <requirement type="other" minCredits="42">Forty-two hours must be graded. Credit hours earned at Washburn University Institute of Technology count as graded. For international students presenting transfer credit from an international tertiary institution accredited by the Ministry of Education (or its equivalent) in that country, a minimum of 30 hours presented for graduation must be on a graded basis since Washburn converts grades earned in these transfer courses to CR, P and NC.</requirement>
+    <requirement type="other">A student may be awarded a degree after completing the requirements for that degree in effect when the student first enrolled or, if the student chooses, in effect in any subsequent year except that no degree shall be awarded based upon requirements not in effect within six years of the date of graduation.</requirement>
+    <requirement type="other">Other requirements vary by type of degree (associate of science, associate of art, associate of liberal studies, associate of applied science); please see additional requirements for associate degrees below, and general education requirements in the general education section of the catalog.</requirement>
+  </section>
+  <section header="Additional University Requirements Common to ASSOCIATE OF SCIENCE (AS), ASSOCIATE OF ART (AA), and ASSOCIATE OF LIBERAL STUDIES (ALS) Degrees" appliesTo="AS AA ALS">
+    <requirement type="generalEducation" minCredits="34" maxCredits="35">34-35 hours of general education courses, further described in General Education Requirements.</requirement>
+  </section>
+  <section header="Additional University Requirements Common to ASSOCIATE OF APPLIED SCIENCE (AAS) Degrees" appliesTo="AAS">
+    <requirement type="other">At least 30 credit hours in the area of specialized preparation are required, with at least 15 hours in each area of focus.</requirement>
+    <requirement type="other">Normally AAS degrees will not require more than 68 credit hours. External accreditation, licensing, or industry standards may make it necessary to exceed this limit.</requirement>
+    <requirement type="generalEducation" minCredits="15">15 hours of general education courses, further described in General Education Requirements.</requirement>
+  </section>
+</program>

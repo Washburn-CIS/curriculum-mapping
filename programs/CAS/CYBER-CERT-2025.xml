@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CYBER-CERT" name="Cybersecurity, Certificate" type="certificate" college="CAS" department="Computer Information Sciences" startYear="2025-2026" statedMinHours="15" statedMaxHours="16">
+  <!-- Source: Washburn University undergraduate catalog, 2025-2026. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Cybersecurity Certificate program offers interdisciplinary coursework aimed at broadening students’ technical knowledge and skills in cybersecurity. It provides a foundational understanding of cybersecurity concepts, critical legal and policy issues, and helps students develop a specialization within the field. The program consists of 15-16 credit hours across four categories: a technical course covering essential skills and techniques, a 6-hour core set of requirements focused on fundamental cybersecurity knowledge, a law and policy course related to cybersecurity, and a specialization course tailored to a specific area, with the option for advanced certification.</description>
+  <section header="Certificate Requirements">
+    <!-- Outside the department, left out: Choose one law &amp; policy course from the following: (3 hours): CJ 351, CJ 382, CJ 425, TA 340. -->
+    <choose label="Choose one technical foundation course from the following:" minCourses="1" statedMinHours="3" statedMaxHours="4">
+      <course><subject>CM</subject><number>105</number></course>
+      <course><subject>CM</subject><number>111</number></course>
+      <course><subject>CM</subject><number>290</number></course>
+      <course><subject>CM</subject><number>203</number><crossListed><subject>CJ</subject><number>290</number></crossListed></course>
+    </choose>
+    <allOf label="Take both of the following courses:" statedMinHours="6">
+      <course><subject>CM</subject><number>261</number></course>
+      <course><subject>CM</subject><number>361</number></course>
+    </allOf>
+    <choose label="Choose one cybersecurity specialization course from the following:" minCourses="1" statedMinHours="3">
+      <!-- Options outside the department left out: TA 410. -->
+      <course><subject>CM</subject><number>303</number><crossListed><subject>CJ</subject><number>390</number></crossListed></course>
+      <course><subject>CM</subject><number>341</number></course>
+      <course><subject>CM</subject><number>342</number></course>
+      <course><subject>CM</subject><number>370</number></course>
+    </choose>
+  </section>
+</program>

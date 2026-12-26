@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="GENED" name="General Education" type="component" startYear="2020-2021" endYear="2022-2023">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. -->
+  <section header="General Education Distribution Requirements">
+    <description>Washburn’s General Education Distribution program is designed to provide all students with a breadth of knowledge across all the Student Learning Outcomes and the traditional areas of Arts and Humanities; Natural Sciences, Mathematics and Statistics; and Social Sciences. Distribution of the remaining hours will be determined by the department/ program. The individual student should check with the major department; in many cases, courses required by the major department in correlated areas will fulfill some of the General Education Distribution requirements.</description>
+    <requirement type="generalEducation" minCredits="9">Completion of a minimum of nine hours (actual number depends on baccalaureate degree) is required in each of the three General Education Distribution groupings: Arts and Humanities, Natural Sciences and Mathematics, and Social Sciences to receive a baccalaureate degree (see Specific Degree Requirements below).</requirement>
+    <requirement type="other">For associate degrees other than the associate of science, completion of a minimum of six hours (actual number depends on associate degree) is required in each of the groupings to receive an associate degree.</requirement>
+    <allOf label="For the associate of science degree a student must complete a minimum of 3 hours from Arts and Humanities, minimum of six hours in Natural Sciences and Mathematics (which includes the university math requirement), and a minimum of three hours in the Social Sciences.">
+      <choose label="Arts and Humanities" minCredits="3">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="6">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="3">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+    <requirement type="generalEducation" minCredits="18">A student must have a total of 18 hours of general education from the distribution groups for the associate of science degree.</requirement>
+    <requirement type="other">Where an associate degree specifies two or more courses in a distribution grouping, at least two of those courses must be taken in different disciplines within the grouping.</requirement>
+  </section>
+  <section header="Bachelor of Arts" appliesTo="BA">
+    <description>Equivalents of the course work are defined as follows:</description>
+    <choose label="A student must have 15 hours in Arts and Humanities with at least 3 of those hours selected from the area of Art, Music, or Theatre and the remaining credit hours from at least two other disciplines." minCredits="15">
+      <courseFilter courseAttribute="GEHU"/>
+    </choose>
+    <choose label="The student must have 12 hours in Natural Sciences and Mathematics." minCredits="12">
+      <courseFilter courseAttribute="GENS"/>
+    </choose>
+    <requirement type="other">The credit hours must include courses from at least two disciplines other than Mathematics.</requirement>
+    <choose label="The student must have 15 hours in Social Sciences." minCredits="15">
+      <courseFilter courseAttribute="GESS"/>
+    </choose>
+    <requirement type="distribution" maxCredits="6">No more than 6 hours may be counted for General Education credit from any one discipline except in Biology, Chemistry, Physics, or Mathematics where up to 8 hours may be counted if earned in two separate General Education courses.</requirement>
+    <requirement type="proficiency">The student must also complete the 102 level course, or the equivalent, in one of the languages offered by the Department of Modern Languages.</requirement>
+    <requirement type="proficiency">Students must earn a D or better grade, or CR/P credit, in order to fulfill the foreign language requirement.</requirement>
+    <requirement type="other">Course work taken to fulfill this requirement may not be applied toward general education requirements for the BA degree.</requirement>
+    <requirement type="proficiency">Successful completion of a similar course of study in a foreign language taken at an accredited post-secondary institution.</requirement>
+    <requirement type="proficiency">Successfully challenging the departmentally administered 102 level examinations or a score of “4” or higher on the AP or CLEP foreign language examinations. Note: Native speakers of a language other than English may not receive credit for any 100 level courses in that language.</requirement>
+    <requirement type="other">Acceptance into a regular credit-bearing academic program of study by students whose native language is not English.</requirement>
+  </section>
+  <section header="Bachelor of Integrated Studies, Bachelor of Public Administration" appliesTo="BIS BPA">
+    <choose label="A student must have 15 hours in Arts and Humanities with at least 3 of those hours selected from the area of Art, Music, or Theatre and the remaining credit hours from at least two other disciplines." minCredits="15">
+      <courseFilter courseAttribute="GEHU"/>
+    </choose>
+    <choose label="The student must also have 12 hours in Natural Sciences and Mathematics." minCredits="12">
+      <courseFilter courseAttribute="GENS"/>
+    </choose>
+    <requirement type="other">The credit hours must include courses from at least two disciplines other than Mathematics.</requirement>
+    <choose label="The student must also have 15 hours in Social Sciences." minCredits="15">
+      <courseFilter courseAttribute="GESS"/>
+    </choose>
+    <requirement type="distribution" maxCredits="6">No more than 6 hours may be counted for General Education credit from any one discipline except in Biology, Chemistry, Physics, or Mathematics where up to 8 hours may be counted if earned in two separate General Education courses.</requirement>
+    <requirement type="other">Candidates for the Bachelor of Integrated Studies degree cannot use courses identified as satisfying the Individualized Study Program (ISP) or the Multi-disciplinary Study Program (MDSP) to fulfill their General Education distribution requirement.</requirement>
+  </section>
+  <section header="Bachelor of Applied Science, Bachelor of Business Administration, Bachelor of Criminal Justice, Bachelor of Fine Arts, Bachelor of Health Science, Bachelor of Legal Studies, Bachelor of Science, Bachelor of Science in Nursing, Bachelor of Music with a major in Education or Performance, or Bachelor of Musical Arts" appliesTo="BSN BS BAS BBA BCJ BFA BHS BLS BM BMA">
+    <description>The Bachelor of Science in Nursing has additional specified course requirements that fall within the distribution groups.</description>
+    <allOf label="A student must have 9 hours in each of the three distribution groups with courses selected from at least two disciplines in each group, to include 3 hours in Art, Music, or Theatre within the 9 hours of Arts and Humanities.">
+      <choose label="Arts and Humanities" minCredits="9">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="9">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="9">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+    <requirement type="distribution" maxCredits="6">No more than 6 hours may be counted for General Education credit from any one discipline except in Biology, Chemistry, Physics, or Mathematics where up to 8 hours may be counted if earned in two separate General Education courses.</requirement>
+    <requirement type="other">Candidates for the Bachelor of Business Administration degree cannot use Economics courses to fulfill the General Education social science requirement.</requirement>
+    <requirement type="concentration" minCredits="30">Note: Bachelor of Science Degree Requirement - A thirty hour concentration chosen from the Natural Sciences and Mathematics Division in departments other than the major, and with at least 20 of these hours in one department.</requirement>
+    <requirement type="minimumGrade" minimumGrade="C">All coursework taken to meet the concentration in Natural Sciences must be a grade of “C” or better.</requirement>
+  </section>
+  <section header="Bachelor of Education (majors in elementary education, physical education, biology, and mathematics)" appliesTo="BEd">
+    <description>A student should consult with the appropriate department for departmental and general education course requirements.</description>
+  </section>
+  <section header="Bachelor of Social Work" appliesTo="BSW">
+    <description>Please read the Social Work section of this catalog for further information.</description>
+    <allOf label="A student must have 12 hours in the Arts and Humanities, 3 hours of which must be in Art, Music, or Theatre, and 9 hours in Natural Sciences and Mathematics with some specified courses.">
+      <choose label="Arts and Humanities" minCredits="12">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="9">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+    </allOf>
+    <requirement type="other">Twelve hours are required in Social Sciences with specific course requirements.</requirement>
+    <requirement type="distribution" maxCredits="6">No more than 6 hours may be counted from any one discipline except in Biology, Chemistry, Physics, or Mathematics where up to 8 hours may be counted if earned in two separate General Education courses.</requirement>
+  </section>
+  <section header="Associate of Arts, Associate of Liberal Studies" appliesTo="AA ALS">
+    <allOf label="A student must complete 6 hours from the Arts and Humanities, 6 hours in Natural Sciences and Mathematics, and 6 hours in the Social Sciences, with courses selected from at least two disciplines in each distribution group.">
+      <choose label="Arts and Humanities" minCredits="6">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="6">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="6">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+  </section>
+  <section header="Associate of Science" appliesTo="AS">
+    <description>Distribution of the remaining hours will be determined by the department/program.</description>
+    <allOf label="A student must complete a minimum of 3 hours from Arts and Humanities, minimum of 6 hours in Natural Sciences and Mathematics (which includes the university math requirement), and a minimum of 3 hours in the Social Sciences.">
+      <choose label="Arts and Humanities" minCredits="3">
+        <courseFilter courseAttribute="GEHU"/>
+      </choose>
+      <choose label="Natural Sciences and Mathematics" minCredits="6">
+        <courseFilter courseAttribute="GENS"/>
+      </choose>
+      <choose label="Social Sciences" minCredits="3">
+        <courseFilter courseAttribute="GESS"/>
+      </choose>
+    </allOf>
+    <requirement type="generalEducation" minCredits="18">A student must have a total of 18 hours of general education from the distribution groups for the associate of science degree.</requirement>
+    <requirement type="other">Where an associate degree specifies two or more courses in a distribution grouping, at least two of those courses must be taken in different disciplines within the groupings.</requirement>
+  </section>
+</program>
