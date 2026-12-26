@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-AA" name="Computer Information Science, AA" type="degree" degree="AA" college="AS" department="Computer Information Sciences" startYear="2020-2021" endYear="2022-2023" statedMinHours="40">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <section header="Computer Information Science Requirements" statedMinHours="16">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+    <choose label="Select one of the following:" minCourses="1" statedMinHours="3">
+      <course><subject>CM</subject><number>307</number></course>
+      <course><subject>CM</subject><number>335</number></course>
+      <course><subject>CM</subject><number>361</number></course>
+    </choose>
+  </section>
+  <section header="Approved CM Electives" statedMinHours="6">
+    <choose label="CM electives" minCredits="6" statedMinHours="6" notes="1">
+      <courseFilter subject="CM"/>
+    </choose>
+  </section>
+  <!-- Section "Required Correlated Courses" (18 hours) left out: no CIS courses. -->
+  <section>
+    <description>Students must also meet the Associate of Arts University Requirements.</description>
+    <requirement type="degree">Students must also meet the Associate of Arts University Requirements.</requirement>
+  </section>
+  <footnote id="1">These courses should be selected in consultation with a departmental advisor. At least 3 of the 6 hours must be upper division.</footnote>
+</program>

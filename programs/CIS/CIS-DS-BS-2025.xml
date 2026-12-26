@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="Computer Information Science with Data Science Concentration, BS" type="concentration" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2025-2026" supersedes="CIS-DS-BS-2024" statedMinHours="78">
+  <!-- Source: Washburn University undergraduate catalog, 2025-2026. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Bachelor of Science with a concentration in Data Science is a variation of the Bachelor of Science degree with courses designed to train students in the field of big data and analytics. In this program you'll earn our flagship computer information science degree and add specialization in data science.</description>
+  <section header="Degree Requirements">
+    <description>In addition to the requirements stated below, students must complete 34-35 hours of General Education, all requirements for a Bachelor of Science degree, and any additional hours needed to reach the minimum 120 credit hours required for graduation. Some of the courses below may also fulfill general education or other degree requirements. Please see your advisor for more information.</description>
+    <requirement type="generalEducation" minCredits="34" maxCredits="35">34-35 hours of General Education</requirement>
+    <requirement type="degree">All requirements for a Bachelor of Science degree</requirement>
+    <requirement type="totalCredits" minCredits="120">Minimum 120 credit hours required for graduation</requirement>
+  </section>
+  <section header="Required Courses Inside Department" statedMinHours="46">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+    <course><subject>CM</subject><number>307</number></course>
+    <course><subject>CM</subject><number>322</number></course>
+    <anyOf>
+      <course><subject>CM</subject><number>331</number></course>
+      <course><subject>CM</subject><number>332</number></course>
+    </anyOf>
+    <course><subject>CM</subject><number>333</number></course>
+    <course><subject>CM</subject><number>334</number></course>
+    <course><subject>CM</subject><number>336</number></course>
+    <course><subject>CM</subject><number>465</number></course>
+    <choose label="CM electives" minCredits="6" statedMinHours="6" notes="1">
+      <courseFilter subject="CM">
+        <exclude><subject>CM</subject><number>101</number></exclude>
+        <exclude><subject>CM</subject><number>298</number></exclude>
+      </courseFilter>
+    </choose>
+    <choose label="Upper Division CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+  <!-- Section "Required Courses Outside Department" (32 hours) left out: no CIS courses. -->
+  <footnote id="1">CM 101 Computer Concepts and Applications and CM 298 Special Topics/Non-Majors do not count toward the major or minor.</footnote>
+</program>

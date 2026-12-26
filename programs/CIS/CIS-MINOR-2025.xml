@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-MINOR" name="Computer Information Science, Minor" type="minor" college="AS" department="Computer Information Sciences" startYear="2025-2026" supersedes="CIS-MINOR-2024" statedMinHours="16">
+  <!-- Source: Washburn University undergraduate catalog, 2025-2026. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Minor in Computer Information Science will provide students valuable computing skills in partnership with primary degrees. The minor could pair with every major, from Biology to English.</description>
+  <section header="Minor Requirements">
+    <description>The minor in Computer Information Science consists of 16 hours of Computer Information Science coursework, including at least six upper division hours. The courses must include:</description>
+    <requirement type="totalCredits" minCredits="16">16 hours of Computer Information Science coursework</requirement>
+    <requirement type="upperDivision" minCredits="6">At least six upper division hours</requirement>
+  </section>
+  <section header="Required Courses Inside Department">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <choose label="CM Course" minCredits="3" statedMinHours="3" notes="1">
+      <courseFilter subject="CM">
+        <exclude><subject>CM</subject><number>101</number></exclude>
+        <exclude><subject>CM</subject><number>298</number></exclude>
+      </courseFilter>
+    </choose>
+    <choose label="Upper Division CM Course" minCredits="3" statedMinHours="3">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+    <choose label="Upper Division CM Course" minCredits="3" statedMinHours="3">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+  <footnote id="1">CM 101 Computer Concepts and Applications and CM 298 Special Topics/Non-Majors do not count toward the minor.</footnote>
+</program>

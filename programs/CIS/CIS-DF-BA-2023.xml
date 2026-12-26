@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DF-BA" name="BA, Computer Information Science with Digital Forensics Concentration" type="concentration" degree="BA" base="CIS-BA" college="AS" department="Computer Information Sciences" startYear="2023-2024" endYear="2023-2024" supersedes="CIS-DF-BA-2020" statedMinHours="67" statedMaxHours="69">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Bachelor of Arts with a concentration in Digital Forensics is a variation of the Bachelor of Arts degree with courses designed to train students in digital forensics investigation. Washburn's partnership with the Kansas Bureau of Investigations Forensic Science Center provides the students the opportunity to understand criminal investigations and how crucial computer science is in solving today's crimes.</description>
+  <section header="Computer Information Science Core" statedMinHours="16">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>203</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+  </section>
+  <section header="Computer Information Science Required" statedMinHours="18">
+    <course><subject>CM</subject><number>303</number></course>
+    <course><subject>CM</subject><number>307</number></course>
+    <course><subject>CM</subject><number>322</number></course>
+    <anyOf>
+      <course><subject>CM</subject><number>331</number></course>
+      <course><subject>CM</subject><number>332</number></course>
+    </anyOf>
+    <course><subject>CM</subject><number>361</number></course>
+    <course><subject>CM</subject><number>465</number></course>
+  </section>
+  <section header="Computer Information Science Electives" statedMinHours="6">
+    <choose label="Upper Division CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+  <!-- Section "Correlated Courses" (27-29 hours) left out: no CIS courses. -->
+  <section>
+    <description>Students must also meet the Bachelor of Arts University Requirements. Transfer students must complete at least nine upper division hours in Computer Information Sciences from Washburn University.</description>
+    <requirement type="degree">Students must also meet the Bachelor of Arts University Requirements.</requirement>
+    <requirement type="residency" minCredits="9">Transfer students must complete at least nine upper division hours in Computer Information Sciences from Washburn University.</requirement>
+  </section>
+</program>

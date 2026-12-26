@@ -189,6 +189,8 @@
     <xs:attribute name="minCredits" type="credits"/>
     <xs:attribute name="maxCredits" type="credits"/>
     <xs:attribute name="label" type="xs:string"/>
+    <xs:attribute name="statedMinHours" type="credits"/> <!-- hours the catalog prints for the row -->
+    <xs:attribute name="statedMaxHours" type="credits"/>
     <xs:attribute name="notes" type="noteRefs"/>
   </xs:complexType>
 

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="BS, Computer Information Science with Data Science Concentration" type="concentration" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2023-2024" endYear="2023-2024" supersedes="CIS-DS-BS-2021" statedMinHours="92">
+  <!-- Source: Washburn University undergraduate catalog, 2023-2024. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Bachelor of Science with a concentration in Data Science is a variation of the Bachelor of Science degree with courses designed to train students in the field of big data and analytics. In this program you'll earn our flagship computer information science degree and add specialization in data science.</description>
+  <section header="Computer Information Science Core" statedMinHours="13">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+  </section>
+  <section header="Computer Information Science Required" statedMinHours="21">
+    <course><subject>CM</subject><number>307</number></course>
+    <course><subject>CM</subject><number>322</number></course>
+    <anyOf>
+      <course><subject>CM</subject><number>331</number></course>
+      <course><subject>CM</subject><number>332</number></course>
+    </anyOf>
+    <course><subject>CM</subject><number>333</number></course>
+    <course><subject>CM</subject><number>334</number></course>
+    <course><subject>CM</subject><number>336</number></course>
+    <course><subject>CM</subject><number>465</number></course>
+  </section>
+  <section header="Computer Information Science Electives" statedMinHours="12">
+    <choose label="Any CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM"/>
+    </choose>
+    <choose label="Upper Division CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+  <!-- Section "Correlated Courses" (46 hours) left out: no CIS courses. -->
+  <section>
+    <description>Students must also meet the Bachelor of Science University Requirements. A 30-hour concentration in the Division of Natural Sciences and Mathematics is required. If the concentration is in Math, the student must take MA 152 Calculus &amp; Analytic Geometry II. At least 20 of these hours must be selected from one discipline. Transfer students must complete at least nine upper division hours in computer information sciences from Washburn University.</description>
+    <requirement type="degree">Students must also meet the Bachelor of Science University Requirements.</requirement>
+    <requirement type="concentration" minCredits="30">A 30-hour concentration in the Division of Natural Sciences and Mathematics is required. If the concentration is in Math, the student must take MA 152 Calculus &amp; Analytic Geometry II. At least 20 of these hours must be selected from one discipline.</requirement>
+    <requirement type="residency" minCredits="9">Transfer students must complete at least nine upper division hours in computer information sciences from Washburn University.</requirement>
+  </section>
+</program>

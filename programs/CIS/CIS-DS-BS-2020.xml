@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="Computer Information Science (Data Science Concentration), BS" type="concentration" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2020-2021" endYear="2020-2021" statedMinHours="92">
+  <!-- Source: Washburn University undergraduate catalog, 2020-2021. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>Pending Washburn University Board of Regents approval</description>
+  <section header="Computer Information Sciences Core" statedMinHours="13">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+  </section>
+  <section header="Computer Information Sciences Required" statedMinHours="21">
+    <course><subject>CM</subject><number>307</number></course>
+    <course><subject>CM</subject><number>322</number></course>
+    <anyOf>
+      <course><subject>CM</subject><number>331</number></course>
+      <course><subject>CM</subject><number>332</number></course>
+    </anyOf>
+    <course><subject>CM</subject><number>333</number></course>
+    <course><subject>CM</subject><number>334</number></course>
+    <course><subject>CM</subject><number>336</number></course>
+    <course><subject>CM</subject><number>465</number></course>
+  </section>
+  <section header="Approved CM Electives">
+    <choose label="Approved CM Electives" minCredits="12" statedMinHours="12" notes="1">
+      <courseFilter subject="CM"/>
+    </choose>
+  </section>
+  <!-- Section "Correlated Coursework" (58 hours) left out: no CIS courses. -->
+  <section header="Additional Bachelor of Science Requirements">
+    <description>Students must also meet the Bachelor of Science University Requirements. A 30-hour concentration in the Division of Natural Sciences and Mathematics is required and must be approved by the department chairperson. At least 20 of these hours must be selected from one discipline. Transfer students must complete at least nine upper division hours in computer information sciences from Washburn University.</description>
+    <requirement type="degree">Students must also meet the Bachelor of Science University Requirements.</requirement>
+    <requirement type="concentration" minCredits="30">A 30-hour concentration in the Division of Natural Sciences and Mathematics is required and must be approved by the department chairperson. At least 20 of these hours must be selected from one discipline.</requirement>
+    <requirement type="residency" minCredits="9">Transfer students must complete at least nine upper division hours in computer information sciences from Washburn University.</requirement>
+  </section>
+  <footnote id="1">Selected in consultation with a departmental advisor with a minimum of 6 hours upper division</footnote>
+</program>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-BS" name="Computer Information Science, BS" type="degree" degree="BS" college="AS" department="Computer Information Sciences" startYear="2024-2025" endYear="2024-2025" supersedes="CIS-BS-2023" statedMinHours="69">
+  <!-- Source: Washburn University undergraduate catalog, 2024-2025. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
+  <description>The Bachelor of Science degree is for students who desire a strong mathematical or science foundation for their degree. This degree requires a 30-hour concentration in natural science or mathematics. Students planning on graduate study in Computer Science or a closely related field should choose this degree.</description>
+  <section header="Degree Requirements">
+    <description>In addition to the requirements stated below, students must complete 34-35 hours of General Education, all requirements for a Bachelor of Science degree, and any additional hours needed to reach the minimum 120 credit hours required for graduation. Some of the courses below may also fulfill general education or other degree requirements. Please see your advisor for more information.</description>
+    <requirement type="generalEducation" minCredits="34" maxCredits="35">34-35 hours of General Education</requirement>
+    <requirement type="degree">All requirements for a Bachelor of Science degree</requirement>
+    <requirement type="totalCredits" minCredits="120">Minimum 120 credit hours required for graduation</requirement>
+  </section>
+  <section header="Required Courses Inside Department" statedMinHours="46">
+    <course><subject>CM</subject><number>111</number></course>
+    <course><subject>CM</subject><number>231</number></course>
+    <course><subject>CM</subject><number>245</number></course>
+    <course><subject>CM</subject><number>261</number></course>
+    <course><subject>CM</subject><number>307</number></course>
+    <course><subject>CM</subject><number>322</number></course>
+    <anyOf>
+      <course><subject>CM</subject><number>331</number></course>
+      <course><subject>CM</subject><number>332</number></course>
+    </anyOf>
+    <course><subject>CM</subject><number>333</number></course>
+    <course><subject>CM</subject><number>336</number></course>
+    <course><subject>CM</subject><number>361</number></course>
+    <course><subject>CM</subject><number>465</number></course>
+    <choose label="Any CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM"/>
+    </choose>
+    <choose label="Upper Division CM electives" minCredits="6" statedMinHours="6">
+      <courseFilter subject="CM" minNumber="300" maxNumber="499"/>
+    </choose>
+  </section>
+  <!-- Section "Required Courses Outside Department" (23 hours) left out: no CIS courses. -->
+</program>
