@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="Computer Information Science (Data Science Concentration), BS" type="concentration" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2021-2022" endYear="2022-2023" supersedes="CIS-DS-BS-2020" statedMinHours="92">
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="Computer Information Science (Data Science Concentration), BS" type="degree" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2021-2022" endYear="2022-2023" supersedes="CIS-DS-BS-2020" statedMinHours="92">
   <!-- Source: Washburn University undergraduate catalog, 2021-2022 through 2022-2023. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
   <section header="Computer Information Sciences Core" statedMinHours="13">
     <course><subject>CM</subject><number>111</number></course>

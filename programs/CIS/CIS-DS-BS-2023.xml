@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="BS, Computer Information Science with Data Science Concentration" type="concentration" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2023-2024" endYear="2023-2024" supersedes="CIS-DS-BS-2021" statedMinHours="92">
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DS-BS" name="BS, Computer Information Science with Data Science Concentration" type="degree" degree="BS" base="CIS-BS" college="AS" department="Computer Information Sciences" startYear="2023-2024" endYear="2023-2024" supersedes="CIS-DS-BS-2021" statedMinHours="92">
   <!-- Source: Washburn University undergraduate catalog, 2023-2024. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
   <description>The Bachelor of Science with a concentration in Data Science is a variation of the Bachelor of Science degree with courses designed to train students in the field of big data and analytics. In this program you'll earn our flagship computer information science degree and add specialization in data science.</description>
   <section header="Computer Information Science Core" statedMinHours="13">

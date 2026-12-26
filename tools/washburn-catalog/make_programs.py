@@ -446,9 +446,9 @@ def classify(name):
         return ("CIS-DF-MINOR" if "Forensics" in name else "CIS-MINOR"), "minor", None, None
     d = deg.group(1)
     if "Forensics" in name:
-        return f"CIS-DF-{d}", "concentration", d, f"CIS-{d}"
+        return f"CIS-DF-{d}", "degree", d, f"CIS-{d}"
     if "Data Science" in name:
-        return f"CIS-DS-{d}", "concentration", d, f"CIS-{d}"
+        return f"CIS-DS-{d}", "degree", d, f"CIS-{d}"
     return f"CIS-{d}", "degree", d, None
 
 

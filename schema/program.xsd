@@ -20,7 +20,9 @@
                     range, e.g. "CM 3XX", minus exclusions
     requirement     a rule stated in words (gen ed, GPA,     freeformText, minimumGrade, averageGrade
                     residency, exams, juries, ...)
-    programRef      complete (or follow) another program     (CTDL targetCredential)
+    programRef      complete a component (or another         (CTDL targetCredential)
+                    program): general education, BA/BS
+                    requirements, a track
 
   Courses are named by subject and number; a course with no file in courses/
   can carry its title and credit hours here.
@@ -67,15 +69,19 @@
   </xs:simpleType>
 
   <xs:simpleType name="programType">
+    <xs:annotation><xs:documentation>
+      degree, minor and certificate are what a student earns. A concentration is a degree
+      with @base naming the program it varies. A component is never earned by itself: it is
+      a reusable set of requirements that other programs include with programRef, such as
+      general education, the university requirements for all bachelor's degrees, the BA or
+      BS degree requirements (foreign language, the BS science/math concentration), or a
+      track or emphasis chosen inside a degree.
+    </xs:documentation></xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:enumeration value="degree"/>        <!-- a degree with its major, e.g. Computer Information Science, BS -->
-      <xs:enumeration value="major"/>         <!-- a major offered within several degrees -->
-      <xs:enumeration value="concentration"/> <!-- a variation of another program (see @base) -->
-      <xs:enumeration value="emphasis"/>
-      <xs:enumeration value="track"/>
+      <xs:enumeration value="degree"/>
       <xs:enumeration value="minor"/>
       <xs:enumeration value="certificate"/>
-      <xs:enumeration value="other"/>
+      <xs:enumeration value="component"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -212,7 +218,9 @@
 
   <xs:complexType name="programRef">
     <xs:annotation><xs:documentation>
-      Another program (by its code) whose requirements must be met, with the catalog wording as text.
+      A component (or other program), by its code, whose requirements must be met, with the
+      catalog wording as text. The version used is the one in effect in the referring
+      program's catalog year.
     </xs:documentation></xs:annotation>
     <xs:simpleContent>
       <xs:extension base="xs:string">

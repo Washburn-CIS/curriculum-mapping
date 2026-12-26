@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DF-BA" name="Computer Information Science (Digital Forensics Concentration), BA" type="concentration" degree="BA" base="CIS-BA" college="AS" department="Computer Information Sciences" startYear="2020-2021" endYear="2022-2023" statedMinHours="67" statedMaxHours="69">
+<program xmlns="https://csmp.missouriwestern.edu" code="CIS-DF-BA" name="Computer Information Science (Digital Forensics Concentration), BA" type="degree" degree="BA" base="CIS-BA" college="AS" department="Computer Information Sciences" startYear="2020-2021" endYear="2022-2023" statedMinHours="67" statedMaxHours="69">
   <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. CIS (AI and CM) courses only: requirements met with other departments' courses are left out. -->
   <section header="Computer Information Sciences Core" statedMinHours="16">
     <course><subject>CM</subject><number>111</number></course>
