@@ -7,10 +7,11 @@ Usage (from the repo root):
 Catalogs are found by file name (references/YYYY-YYYY-undergraduate*.pdf) and
 read with extract_catalog.py. A course gets a new version whenever its title,
 credit hours or catalog description (which carries the prerequisites, grading
-and lab component) differs from the previous catalog year. The first version is
-courses/CM105.xml; each later version is named for the year of the change,
-e.g. courses/CM105-2023-2024.xml. Every file records startYear and, unless it
-is the version in the newest catalog, endYear.
+and lab component) differs from the previous catalog year. Every file is named
+for the fall year of the first catalog its version appears in: a course that
+never changed has one file (courses/AI108-2025.xml), one that changed has one
+per version (courses/CM105-2020.xml, courses/CM105-2023.xml, ...). Every file
+records startYear and, unless it is the version in the newest catalog, endYear.
 
 Taken from the catalog: subject, number, title, credit hours, description,
 prerequisites, Credit/No Credit grading, repeatability, the lab component of
@@ -233,7 +234,7 @@ def main():
     for key, vs in sorted(vers.items()):
         for i, (c, ys) in enumerate(vs):
             end = None if ys[-1] == years[-1] else ys[-1]
-            name = key if i == 0 else f"{key}-{ys[0]}"
+            name = f"{key}-{ys[0][:4]}"  # fall year of the version's first catalog
             path = os.path.join(a.outdir, name + ".xml")
             if os.path.exists(path) and not a.force:
                 skipped += 1
