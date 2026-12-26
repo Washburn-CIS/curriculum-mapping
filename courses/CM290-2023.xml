@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <course xmlns="https://csmp.missouriwestern.edu" startYear="2023-2024">
   <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>290</number>
   <title>Introduction to Python Programming</title>

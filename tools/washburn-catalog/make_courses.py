@@ -6,8 +6,8 @@ Usage (from the repo root):
 
 Catalogs are found by file name (references/YYYY-YYYY-undergraduate*.pdf) and
 read with extract_catalog.py. A course gets a new version whenever its title,
-credit hours or catalog description (which carries the prerequisites, grading
-and lab component) differs from the previous catalog year. Every file is named
+credit hours, catalog description (which carries the prerequisites, grading
+and lab component) or general education designations differ from the previous catalog year. Every file is named
 for the fall year of the first catalog its version appears in: a course that
 never changed has one file (courses/AI108-2025.xml), one that changed has one
 per version (courses/CM105-2020.xml, courses/CM105-2023.xml, ...). Every file
@@ -15,7 +15,9 @@ records startYear and, unless it is the version in the newest catalog, endYear.
 
 Taken from the catalog: subject, number, title, credit hours, description,
 prerequisites, Credit/No Credit grading, repeatability, the lab component of
-CM 111. Everything the catalog does not give is a placeholder marked TODO
+CM 111, and general education designations as courseAttribute codes (from the
+courses' attribute lists from 2024-2025 on, from the general education course
+lists before that). Everything the catalog does not give is a placeholder marked TODO
 (offered terms, objectives, outline).
 
 Prerequisites are encoded by hand in PREREQS below, keyed by the catalog's
@@ -33,7 +35,7 @@ import sys
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from extract_catalog import extract  # noqa: E402
+from extract_catalog import ATTRIBUTE_NAMES, attribute_codes, extract, gened_list_codes  # noqa: E402
 
 # Prerequisite structures, keyed by the catalog's prerequisite sentence (trailing
 # period and gen-ed note removed). A string "XX 123" is a course, "XX 123 (C)" a
@@ -167,7 +169,7 @@ def course_xml(c, start, end, years_seen):
            f"  <!-- Source: Washburn University undergraduate catalog, {span}. Placeholders to fill in are marked TODO. -->"]
     if c["minHours"] != c["maxHours"]:
         out.append(f"  <!-- Variable credit: {c['minHours']}-{hours} hours (recorded at the maximum). -->")
-    out += ["  <college>AS</college>",
+    out += ["  <college>CAS</college>",
             f"  <subject>{c['subject']}</subject>",
             f"  <number>{c['number']}</number>",
             f"  <title>{escape(c['title'])}</title>",
@@ -175,6 +177,7 @@ def course_xml(c, start, end, years_seen):
             "  <offered>discretion</offered>",
             f"  <scheduleType>{SCHEDULE.get(key, 'lecture')}</scheduleType>",
             f"  <catalogDescription>{escape(desc)}</catalogDescription>"]
+    out += [f'  <courseAttribute code="{code}">{escape(ATTRIBUTE_NAMES[code])}</courseAttribute>' for code in c["codes"]]
     pre = PREREQS[prereq_key(desc)] if prereq_key(desc) is not None else []
     if pre:
         out.append("  <prerequisites>")
@@ -192,7 +195,7 @@ def course_xml(c, start, end, years_seen):
     return "\n".join(out) + "\n"
 
 
-TRACKED = ("title", "minHours", "maxHours", "description")
+TRACKED = ("title", "minHours", "maxHours", "description", "codes")
 
 
 def versions(catalogs):
@@ -221,7 +224,13 @@ def main():
     for pdf in sorted(glob.glob(os.path.join(a.references, "*.pdf"))):
         m = re.match(r"^(\d{4}-\d{4})-.*undergraduate.*\.pdf$", os.path.basename(pdf), re.I)
         if m:
-            catalogs[m.group(1)] = extract(pdf)
+            courses = extract(pdf)
+            # general education designations: the courses' attribute lists (2024-2025 on),
+            # otherwise the catalog's general education course lists
+            lists = {} if any(c["attributes"] for c in courses) else gened_list_codes(pdf)
+            for c in courses:
+                c["codes"] = attribute_codes(c["attributes"]) or lists.get(c["subject"] + c["number"], [])
+            catalogs[m.group(1)] = courses
     if not catalogs:
         sys.exit("no catalogs found")
     unknown = {(c["subject"] + c["number"], prereq_key(c["description"]))

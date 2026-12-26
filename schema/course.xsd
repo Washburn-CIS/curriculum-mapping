@@ -89,7 +89,9 @@
             <xs:enumeration value="PS"/>
             <xs:enumeration value="WI"/>
             <xs:enumeration value="GR"/>
-            <xs:enumeration value="AS"/> <!-- Washburn: College of Arts and Sciences -->
+            <xs:enumeration value="CAS"/> <!-- Washburn: College of Arts and Sciences -->
+            <xs:enumeration value="SAS"/> <!-- Washburn: School of Applied Studies -->
+            <xs:enumeration value="SOB"/> <!-- Washburn: School of Business -->
           </xs:restriction>
         </xs:simpleType>
       </xs:element>
@@ -134,6 +136,18 @@
       </xs:element>
 
       <xs:element name="catalogDescription" type="xs:string"/>
+
+      <!-- catalog designations such as general education areas; programs select
+           courses by code with courseFilter/@courseAttribute -->
+      <xs:element name="courseAttribute" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:string">
+              <xs:attribute name="code" type="xs:token" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
 
       <xs:element name="prerequisites">
         <xs:complexType>

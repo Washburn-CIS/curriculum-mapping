@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <course xmlns="https://csmp.missouriwestern.edu" startYear="2024-2025">
   <!-- Source: Washburn University undergraduate catalog, 2024-2025 through 2025-2026. Placeholders to fill in are marked TODO. -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>101</number>
   <title>Computer Concepts and Applications</title>
@@ -9,6 +9,9 @@
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
   <catalogDescription>Overview of computer hardware, software, applications, and social implications. Emphasis on computer literacy, basic tools and applications to access resources on the Internet, and hands-on experience. The course provides an introduction to word processing, spreadsheet, database, presentation software, and emerging technologies. This course does not apply toward CIS departmental major requirements. Prerequisite: None.</catalogDescription>
+  <courseAttribute code="KSSR">KBOR general education: Scientific Reasoning and Literacy</courseAttribute>
+  <courseAttribute code="GENS">General education distribution (before 2024-2025): Natural Science</courseAttribute>
+  <courseAttribute code="QSR">University student learning outcome: Quantitative and Scientific Reasoning and Literacy</courseAttribute>
   <prerequisites/>
   <objectives>
     <objective>TODO: course objectives</objective>

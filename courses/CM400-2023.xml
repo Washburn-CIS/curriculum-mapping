@@ -2,7 +2,7 @@
 <course xmlns="https://csmp.missouriwestern.edu" gradingType="CR/F" repeatable="true" creditHoursLecture="6" startYear="2023-2024">
   <!-- Source: Washburn University undergraduate catalog, 2023-2024 through 2025-2026. Placeholders to fill in are marked TODO. -->
   <!-- Variable credit: 1-6 hours (recorded at the maximum). -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>400</number>
   <title>Internship in Computing</title>

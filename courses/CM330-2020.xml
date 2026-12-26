@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
   <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>330</number>
   <title>Web Development II</title>

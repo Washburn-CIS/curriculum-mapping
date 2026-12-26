@@ -2,7 +2,7 @@
 <course xmlns="https://csmp.missouriwestern.edu" creditHoursLecture="6" startYear="2020-2021" endYear="2022-2023">
   <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
   <!-- Variable credit: 1-6 hours (recorded at the maximum). -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>400</number>
   <title>Systems Analysis Internship</title>

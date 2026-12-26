@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <course xmlns="https://csmp.missouriwestern.edu" startYear="2020-2021" endYear="2022-2023">
   <!-- Source: Washburn University undergraduate catalog, 2020-2021 through 2022-2023. Placeholders to fill in are marked TODO. -->
-  <college>AS</college>
+  <college>CAS</college>
   <subject>CM</subject>
   <number>105</number>
   <title>Introduction to Computer Science</title>
@@ -9,6 +9,8 @@
   <offered>discretion</offered>
   <scheduleType>lecture</scheduleType>
   <catalogDescription>This course is designed to provide students with a broad perspective of the field of Computer Science, from core issues and concepts inherent to the discipline of computing, to the various sub-disciplines of computer science, and the related ethical issues. Topics include coverage of the various layers of computing including: data, hardware, software, operation systems, applications, and communications. Prerequisite: MA 112 or MA 116, or concurrent enrollment. (General Ed Natural Science. Information Literacy and Tech.)</catalogDescription>
+  <courseAttribute code="GENS">General education distribution (before 2024-2025): Natural Science</courseAttribute>
+  <courseAttribute code="ILT">University student learning outcome: Information Literacy and Technology</courseAttribute>
   <prerequisites>
     <prerequisiteDisjunction>
       <prerequisiteCourse><subject>MA</subject><number>112</number></prerequisiteCourse>
