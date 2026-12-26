@@ -6,7 +6,7 @@
 
   <xs:simpleType name="courseSubject">
     <xs:restriction base="xs:string">
-      <xs:pattern value="[A-Z][A-Z][A-Z]"/>
+      <xs:pattern value="[A-Z]{2,3}"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -82,6 +82,7 @@
             <xs:enumeration value="PS"/>
             <xs:enumeration value="WI"/>
             <xs:enumeration value="GR"/>
+            <xs:enumeration value="AS"/> <!-- Washburn: College of Arts and Sciences -->
           </xs:restriction>
         </xs:simpleType>
       </xs:element>

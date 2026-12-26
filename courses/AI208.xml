@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>AI</subject>
+  <number>208</number>
+  <title>AI Methods: From Concepts to Applications</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>A hands-on approach to Artificial Intelligence (AI) from a non-programming perspective. Topics include prompt engineering, APIs for large language models (LLMs), and no-code AI. Students will explore AI tools such as ChatGPT, Gemini, and DALL-E and discuss ethical considerations and emerging trends. This course does not apply toward CIS departmental major requirements. Prerequisites: AI 108</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>AI</subject><number>108</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

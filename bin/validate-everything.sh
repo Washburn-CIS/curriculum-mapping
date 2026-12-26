@@ -33,6 +33,15 @@ do
   done  
 done  
 
+for f in courses/*.xml
+do
+	xmllint --schema schema/course.xsd --noout $f
+	if [ $? -ne 0 ]; then
+	    	echo "*** $f failed to validate"
+		exit
+	fi
+done  
+
 for f in standards/*.xml
 do
 	xmllint --schema schema/standard.xsd --noout $f

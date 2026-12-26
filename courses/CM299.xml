@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <!-- Variable credit: 1-3 hours (recorded at the maximum). -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>299</number>
+  <title>Special Topics/CIS</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>other</scheduleType>
+  <catalogDescription>Special topics course or directed study in CIS at the lower-division level. This course may count toward the lower-division electives of a CIS degree. Prerequisite: Determined by instructor.</catalogDescription>
+  <prerequisites>
+    <prerequisiteGeneral>Determined by instructor</prerequisiteGeneral>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

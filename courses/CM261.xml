@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>261</number>
+  <title>Networked Systems</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to the theory and practice of networking. Topics include network standards, ISO and TCP/IP reference models, routing and switching techniques, SDN, services, and protocols. Prerequisite: CM105 or CM111 or CM203 or CM290.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteCourse><subject>CM</subject><number>105</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>CM</subject><number>111</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>CM</subject><number>203</number></prerequisiteCourse>
+      <prerequisiteCourse><subject>CM</subject><number>290</number></prerequisiteCourse>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

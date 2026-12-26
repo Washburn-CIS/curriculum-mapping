@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>105</number>
+  <title>Introduction to Computer Science</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>A broad perspective of the field of Computer Science from core concepts to computing's most important application areas and their ethical issues. Core concepts include data, hardware, software, operating systems, communications, and programming. Application areas include software development, cybersecurity, and data science. Prerequisites: MA 112 or higher, or an ACT Mathematics score at or above 22, or Math Diagnosis score at or above 75.</catalogDescription>
+  <prerequisites>
+    <prerequisiteDisjunction>
+      <prerequisiteGeneral>MA 112 or higher</prerequisiteGeneral>
+      <prerequisiteGeneral>ACT Mathematics score at or above 22</prerequisiteGeneral>
+      <prerequisiteGeneral>Math Diagnosis score at or above 75</prerequisiteGeneral>
+    </prerequisiteDisjunction>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

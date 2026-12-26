@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>CM</subject>
+  <number>322</number>
+  <title>Operating Systems</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to the basic principles of the function and design of operating systems. Topics include processes and dispatching, kernels, resource management, scheduling, virtual memory, concurrency, inter-process communications, multiprocessing and multithreading, memory management, file systems, and virtualization. Prerequisite: CM 231.</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>CM</subject><number>231</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>

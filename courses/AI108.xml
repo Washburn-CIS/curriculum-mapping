@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<course xmlns="https://csmp.missouriwestern.edu">
+  <!-- Source: Washburn University 2025-2026 Undergraduate Catalog. Placeholders to fill in are marked TODO. -->
+  <college>AS</college>
+  <subject>AI</subject>
+  <number>108</number>
+  <title>AI Fundamentals: Machines, Minds, and Society</title>
+  <!-- TODO: placeholder; the catalog does not give the terms this course is offered. -->
+  <offered>discretion</offered>
+  <scheduleType>lecture</scheduleType>
+  <catalogDescription>Introduction to AI from a non-programming perspective. Topics include AI history, foundational concepts, and applications such as natural language processing, computer vision, image recognition, robotics, autonomous systems, and generative AI (e.g., LLMs). Students will also examine AI's transformative impact on industries and academia, along with its social and ethical implications. This course does not apply toward CIS departmental major requirements. Prerequisites: EN 101</catalogDescription>
+  <prerequisites>
+    <prerequisiteCourse><subject>EN</subject><number>101</number></prerequisiteCourse>
+  </prerequisites>
+  <objectives>
+    <objective>TODO: course objectives</objective>
+  </objectives>
+  <outline>
+    <topic>TODO: course outline</topic>
+  </outline>
+</course>
