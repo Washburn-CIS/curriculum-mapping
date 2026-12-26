@@ -1,20 +1,107 @@
 <?xml version="1.0"?>
+<!--
+  Academic programs (degrees, majors, minors, certificates, concentrations)
+  as described in an undergraduate catalog.
+
+  A program is a list of sections; each section holds requirement rules.
+  The rule vocabulary follows Coursedog's requirement model (completedAllOf,
+  completedAnyOf, completedAtLeastXOf, minimumCredits, variable courses and
+  credits, minimumGrade, freeformText); version fields follow CTDL
+  (Credential Engine): startYear/endYear play the part of dateEffective/
+  expirationDate, supersedes points at the previous version.
+
+    rule            meaning                                  Coursedog / CTDL
+    course          complete this course                     completedAllOf / targetLearningOpportunity
+    allOf           complete every rule inside               allOf
+    anyOf           complete one of the rules inside         completedAnyOf, anyOf / alternativeCondition
+    choose          N courses and/or N credit hours from     completedAtLeastXOf, minimumCredits,
+                    the courses and filters inside           completeVariableCoursesAndVariableCredits / requiredNumber, creditValue
+    courseFilter    courses picked by subject and number     (Coursedog subject filter; our extension)
+                    range, e.g. "CM 3XX", minus exclusions
+    requirement     a rule stated in words (gen ed, GPA,     freeformText, minimumGrade, averageGrade
+                    residency, exams, juries, ...)
+    programRef      complete (or follow) another program     (CTDL targetCredential)
+
+  Courses are named by subject and number; a course with no file in courses/
+  can carry its title and credit hours here.
+-->
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
   targetNamespace="https://csmp.missouriwestern.edu"
   xmlns="https://csmp.missouriwestern.edu"
   elementFormDefault="qualified">
 
+  <!-- ===== simple types ===== -->
+
   <xs:simpleType name="courseSubject">
     <xs:restriction base="xs:string">
-      <xs:pattern value="[A-Z][A-Z][A-Z]"/>
+      <xs:pattern value="[A-Z]{2,4}"/>
     </xs:restriction>
   </xs:simpleType>
 
   <xs:simpleType name="courseNumber">
+    <xs:annotation><xs:documentation>Three digits, optionally followed by a letter (CM 111, ARMY 101L).</xs:documentation></xs:annotation>
     <xs:restriction base="xs:string">
-      <xs:pattern value="[0-9]{3}E?"/>
+      <xs:pattern value="[0-9]{3}[A-Z]?"/>
     </xs:restriction>
   </xs:simpleType>
+
+  <xs:simpleType name="academicYear">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{4}-[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="credits">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="noteRefs">
+    <xs:annotation><xs:documentation>Footnote ids (see footnote/@id) that apply, e.g. "1 2".</xs:documentation></xs:annotation>
+    <xs:list itemType="xs:token"/>
+  </xs:simpleType>
+
+  <xs:simpleType name="subjectList">
+    <xs:list itemType="courseSubject"/>
+  </xs:simpleType>
+
+  <xs:simpleType name="programType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="degree"/>        <!-- a degree with its major, e.g. Computer Information Science, BS -->
+      <xs:enumeration value="major"/>         <!-- a major offered within several degrees -->
+      <xs:enumeration value="concentration"/> <!-- a variation of another program (see @base) -->
+      <xs:enumeration value="emphasis"/>
+      <xs:enumeration value="track"/>
+      <xs:enumeration value="minor"/>
+      <xs:enumeration value="certificate"/>
+      <xs:enumeration value="other"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="requirementType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="generalEducation"/>   <!-- hours or areas of general education -->
+      <xs:enumeration value="degree"/>             <!-- university requirements for the degree (e.g. BA foreign language) -->
+      <xs:enumeration value="totalCredits"/>       <!-- minimum hours for graduation or for the program -->
+      <xs:enumeration value="upperDivision"/>      <!-- minimum upper-division (300+) hours -->
+      <xs:enumeration value="residency"/>          <!-- hours that must be earned at the institution -->
+      <xs:enumeration value="minimumGrade"/>       <!-- grade floor for some or all courses -->
+      <xs:enumeration value="minimumGPA"/>
+      <xs:enumeration value="distribution"/>       <!-- spread across disciplines/areas, caps per subject -->
+      <xs:enumeration value="concentration"/>      <!-- an outside concentration, e.g. BS 30 hours of science or math -->
+      <xs:enumeration value="proficiency"/>        <!-- language, piano, writing proficiency -->
+      <xs:enumeration value="examination"/>        <!-- exit exams, licensure exams, juries -->
+      <xs:enumeration value="performance"/>        <!-- recitals, ensembles, exhibitions -->
+      <xs:enumeration value="portfolio"/>
+      <xs:enumeration value="experience"/>         <!-- internships, practica, clinical hours -->
+      <xs:enumeration value="admission"/>          <!-- admission to the program -->
+      <xs:enumeration value="approval"/>           <!-- advisor or chair approval -->
+      <xs:enumeration value="other"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===== courses ===== -->
 
   <xs:complexType name="courseName">
     <xs:sequence>
@@ -23,45 +110,184 @@
     </xs:sequence>
   </xs:complexType>
 
-  <xs:complexType name="conjunction">
+  <xs:complexType name="courseRef">
+    <xs:annotation><xs:documentation>
+      A course. crossListed names the same course under other subjects (CM 203/CJ 290).
+      title and the credit attributes are for courses that have no course file.
+    </xs:documentation></xs:annotation>
     <xs:sequence>
-      <xs:element name="course" type="courseName" maxOccurs="unbounded"/>
+      <xs:element name="subject" type="courseSubject"/>
+      <xs:element name="number" type="courseNumber"/>
+      <xs:element name="crossListed" type="courseName" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="title" type="xs:string" minOccurs="0"/>
     </xs:sequence>
+    <xs:attribute name="minCredits" type="credits"/>
+    <xs:attribute name="maxCredits" type="credits"/>
+    <xs:attribute name="minimumGrade" type="xs:string"/>
+    <xs:attribute name="concurrent" type="xs:boolean" default="false"/> <!-- may be taken with the courses it accompanies -->
+    <xs:attribute name="notes" type="noteRefs"/>
   </xs:complexType>
 
-  <xs:complexType name="disjunction">
+  <xs:complexType name="courseFilter">
+    <xs:annotation><xs:documentation>
+      Any course matching every given attribute: subject (one or more), number range,
+      catalog attribute (e.g. a general-education designation). Excluded courses do not count.
+      "CM 3XX" is subject="CM" minNumber="300" maxNumber="399"; "upper-division CM" is
+      minNumber="300" maxNumber="499".
+    </xs:documentation></xs:annotation>
     <xs:sequence>
-      <xs:choice maxOccurs="unbounded">
-        <xs:element name="conjunction" type="conjunction"/>
-        <xs:element name="course" type="courseName"/>
+      <xs:element name="exclude" type="courseName" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="subject" type="subjectList"/>
+    <xs:attribute name="minNumber" type="xs:integer"/>
+    <xs:attribute name="maxNumber" type="xs:integer"/>
+    <xs:attribute name="courseAttribute" type="xs:string"/>
+    <xs:attribute name="notes" type="noteRefs"/>
+  </xs:complexType>
+
+  <!-- ===== rules ===== -->
+
+  <xs:group name="rule">
+    <xs:choice>
+      <xs:element name="course" type="courseRef"/>
+      <xs:element name="allOf" type="group"/>
+      <xs:element name="anyOf" type="group"/>
+      <xs:element name="choose" type="choose"/>
+      <xs:element name="requirement" type="requirement"/>
+      <xs:element name="programRef" type="programRef"/>
+    </xs:choice>
+  </xs:group>
+
+  <xs:complexType name="group">
+    <xs:annotation><xs:documentation>
+      allOf: complete every rule inside (e.g. a sequence offered as one alternative).
+      anyOf: complete exactly one of the rules inside (catalog "or" rows, "Select one track").
+    </xs:documentation></xs:annotation>
+    <xs:sequence>
+      <xs:group ref="rule" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="label" type="xs:string"/>
+    <xs:attribute name="statedMinHours" type="credits"/>
+    <xs:attribute name="statedMaxHours" type="credits"/>
+    <xs:attribute name="notes" type="noteRefs"/>
+  </xs:complexType>
+
+  <xs:complexType name="choose">
+    <xs:annotation><xs:documentation>
+      Complete at least minCourses courses and/or minCredits credit hours (at most the max values,
+      if given) from the courses, groups and filters inside. "Select two of the following",
+      "Select 9 hours from", "Upper Division CM electives (6)". label holds the catalog wording.
+    </xs:documentation></xs:annotation>
+    <xs:sequence>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:group ref="rule"/>
+        <xs:element name="courseFilter" type="courseFilter"/>
       </xs:choice>
     </xs:sequence>
+    <xs:attribute name="minCourses" type="xs:nonNegativeInteger"/>
+    <xs:attribute name="maxCourses" type="xs:nonNegativeInteger"/>
+    <xs:attribute name="minCredits" type="credits"/>
+    <xs:attribute name="maxCredits" type="credits"/>
+    <xs:attribute name="label" type="xs:string"/>
+    <xs:attribute name="notes" type="noteRefs"/>
   </xs:complexType>
 
   <xs:complexType name="requirement">
-    <xs:sequence>
-      <xs:choice maxOccurs="unbounded">
-        <xs:element name="disjunction" type="disjunction"/>
-        <xs:element name="course" type="courseName"/>
-      </xs:choice>
-    </xs:sequence>
+    <xs:annotation><xs:documentation>
+      A requirement stated in words. Numeric attributes carry whatever the text quantifies.
+    </xs:documentation></xs:annotation>
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="type" type="requirementType" use="required"/>
+        <xs:attribute name="minCredits" type="credits"/>
+        <xs:attribute name="maxCredits" type="credits"/>
+        <xs:attribute name="minimumGrade" type="xs:string"/>
+        <xs:attribute name="minimumGPA" type="xs:decimal"/>
+        <xs:attribute name="notes" type="noteRefs"/>
+      </xs:extension>
+    </xs:simpleContent>
   </xs:complexType>
 
+  <xs:complexType name="programRef">
+    <xs:annotation><xs:documentation>
+      Another program (by its code) whose requirements must be met, with the catalog wording as text.
+    </xs:documentation></xs:annotation>
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="ref" type="xs:token" use="required"/>
+        <xs:attribute name="notes" type="noteRefs"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- ===== structure ===== -->
+
   <xs:complexType name="section">
+    <xs:annotation><xs:documentation>
+      A headed part of a program (e.g. "Required Courses Inside Department"); all of its rules
+      apply. statedMinHours/statedMaxHours record the catalog's subtotal.
+    </xs:documentation></xs:annotation>
     <xs:sequence>
-      <xs:element name="requirement" type="requirement" minOccurs="0" maxOccurs="unbounded"/>
-      <xs:element name="blank" type="xs:integer" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="description" type="xs:string" minOccurs="0"/>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:group ref="rule"/>
+        <xs:element name="section" type="section"/>
+      </xs:choice>
     </xs:sequence>
     <xs:attribute name="header" type="xs:string"/>
+    <xs:attribute name="statedMinHours" type="credits"/>
+    <xs:attribute name="statedMaxHours" type="credits"/>
+    <xs:attribute name="notes" type="noteRefs"/>
+  </xs:complexType>
+
+  <xs:complexType name="term">
+    <xs:sequence>
+      <xs:group ref="rule" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="year" type="xs:positiveInteger" use="required"/>
+    <xs:attribute name="name" type="xs:string" use="required"/> <!-- Fall, Spring, Summer -->
+    <xs:attribute name="statedHours" type="credits"/>
+  </xs:complexType>
+
+  <xs:complexType name="footnote">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="id" type="xs:token" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
   </xs:complexType>
 
   <xs:element name="program">
     <xs:complexType>
       <xs:sequence>
+        <xs:element name="description" type="xs:string" minOccurs="0"/>
         <xs:element name="section" type="section" maxOccurs="unbounded"/>
+        <xs:element name="planOfStudy" minOccurs="0">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="term" type="term" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="footnote" type="footnote" minOccurs="0" maxOccurs="unbounded"/>
       </xs:sequence>
-      <xs:attribute name="parent" type="xs:string" default=""/>
-      <xs:attribute name="name" type="xs:string"/>
+      <!-- identity -->
+      <xs:attribute name="code" type="xs:token"/>   <!-- stable across versions, e.g. CIS-BS -->
+      <xs:attribute name="name" type="xs:string"/>  <!-- catalog name, e.g. Computer Information Science, BS -->
+      <xs:attribute name="type" type="programType"/>
+      <xs:attribute name="degree" type="xs:string"/> <!-- degree abbreviation: BA, BS, BBA, AA, ... -->
+      <xs:attribute name="college" type="xs:string"/>
+      <xs:attribute name="department" type="xs:string"/>
+      <!-- relationships -->
+      <xs:attribute name="parent" type="xs:string" default=""/> <!-- program whose requirements this one adds to -->
+      <xs:attribute name="base" type="xs:token"/>   <!-- program this one is a variation of (stands alone) -->
+      <!-- versions (CTDL dateEffective / expirationDate / supersedes) -->
+      <xs:attribute name="startYear" type="academicYear"/> <!-- first catalog listing this version -->
+      <xs:attribute name="endYear" type="academicYear"/>   <!-- last catalog listing it; omit while current -->
+      <xs:attribute name="supersedes" type="xs:token"/>    <!-- file name (no .xml) of the previous version -->
+      <!-- the catalog's stated total -->
+      <xs:attribute name="statedMinHours" type="credits"/>
+      <xs:attribute name="statedMaxHours" type="credits"/>
     </xs:complexType>
   </xs:element>
 
