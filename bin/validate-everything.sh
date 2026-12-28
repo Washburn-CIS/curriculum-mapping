@@ -1,4 +1,7 @@
 #!/bin/bash
+# run from the repository root
+shopt -s nullglob  # folders with no files (rosters/, schedules/) are skipped
+
 for f in schema/*
 do
 	xmllint --noout $f
@@ -19,18 +22,6 @@ do
 	    	echo "*** $f failed to validate"
 		exit
 	fi
-done  
-
-for dir in syllabi/*
-do
-  for f in $dir/*
-  do
-	xmllint --schema schema/course.xsd --noout $f
-	if [ $? -ne 0 ]; then
-	    	echo "*** $f failed to validate"
-		exit
-	fi
-  done  
 done  
 
 for f in courses/*.xml
@@ -69,16 +60,13 @@ do
 	fi
 done  
 
-for dir in programs/*
+for f in programs/*/*.xml
 do
-  for f in $dir/*
-  do
 	xmllint --schema schema/program.xsd --noout $f
 	if [ $? -ne 0 ]; then
 	    	echo "*** $f failed to validate"
 		exit
 	fi
-  done  
-done  
+done
 
 pytest-3 -v

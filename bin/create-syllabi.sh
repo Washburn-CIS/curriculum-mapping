@@ -1,7 +1,7 @@
 #!/bin/bash
-#scripts/validate-everything.sh
+# writes output/<course file>.html for every course file; run from the repository root
 mkdir -p output
-for f in syllabi/*
+for f in courses/*.xml
 do
 	course=`basename "$f"`
 	course="${course%.*}"

@@ -10,8 +10,10 @@ setup(name='curriculumstandards',
       author_email='Joseph.Kendall-Morwick@washburn.edu',
       license='GPL',
       packages=['curriculumstandards'],  
-      package_dir={'curriculumstandards': 'curriculumstandards'}, 
+      package_dir={'curriculumstandards': '.'},
       package_data={'curriculumstandards': ['schema/*.xsd', \
                                         'transformations/*.xsl', \
-                                        'standards/*.xml']},
+                                        'standards/*.xml', \
+                                        'courses/*.xml', \
+                                        'programs/*/*.xml']},
       zip_safe=False)
